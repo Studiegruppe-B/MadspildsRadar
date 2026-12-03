@@ -1,0 +1,106 @@
+@startuml
+hide empty members
+class WasteRadar{
+- List<Store> stores
+- User user
+}
+
+class User{
+- String name
+- int zipcode
+- ShoppingList shoppingList
++ User()
+
+
+}
+
+class ShoppingList{
+- List<ShoppingListEntry> entries
+
+}
+
+class ShoppingListEntry{
+- Product product
+- String date
+}
+
+class Store{
+- String name
+- String id
+- String city
+- String street
+- int zipcode
++ Store()
+- Map<String, Product> products
+}
+
+class Product{
++ Product()
+- String EAN
+- String name
+- double normalPrice
+- double price
+- double discount
+- Store store
+
+}
+
+class PriceHistory{
+- Map<String, List<PriceObservation>>
++ void record(PriceObservation)
++ getProductPriceHistory(String)
+
+}
+
+class PriceObservation{
+- String EAN
+- String productName
+- int price
+- String date
+- String storeId
++ PriceObservation(Store, Product)
+}
+
+Package JavaFX{
+class App{
++ launch()
+
+}
+
+class MainController{
+
+}
+}
+
+Package util{
+class DBConnector{
+
+}
+
+class API{
+
+}
+
+
+}
+
+App *-- WasteRadar
+WasteRadar *-- User
+User *-- "1"ShoppingList
+
+ShoppingList *-- ShoppingListEntry
+ShoppingListEntry *--"1" Product
+
+WasteRadar *-- Store
+Store "1"*--"0..*" Product
+
+WasteRadar *-- PriceHistory
+
+PriceHistory *-- PriceObservation
+
+WasteRadar *-- DBConnector
+WasteRadar *-- API
+
+
+
+@enduml
