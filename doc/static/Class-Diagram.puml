@@ -84,13 +84,14 @@ class Product{
 + double getOriginalPrice()
 + double getDiscount()
 + String getImageURL()
++ Store getParent()
 
 }
 
 class PriceHistory{
 - Map<String, List<PriceObservation>>
 + void record(PriceObservation)
-+ getProductPriceHistory(String)
++ List<PriceObservation> (String)
 
 }
 
@@ -99,7 +100,13 @@ class PriceObservation{
 - int price
 - String observedAt
 - String storeId
+
 + PriceObservation(String, String)
+
++ String getEAN()
++ int getPrice()
++ String getObservedAt
++ String getStoreId
 }
 
 Package JavaFX{
