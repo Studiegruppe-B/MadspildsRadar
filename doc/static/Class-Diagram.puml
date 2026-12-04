@@ -16,7 +16,7 @@ class User{
 + void saveProduct(Product)
 + void unsaveProduct(Product)
 
-+ List<ShoppingList> getShoppingList()
++ ShoppingList getShoppingList()
 + void setZip(int)
 }
 
@@ -25,8 +25,8 @@ class ShoppingList{
 
 + void add(ShoppingListEntry)
 + void remove(ShoppingListEntry)
-+ boolean contains(EAN: String)
-+ void clear()
+- boolean contains(EAN: String)
+- void clear()
 
 + List<ShoppingListEntry> getEntries()
 
@@ -38,6 +38,10 @@ class ShoppingListEntry{
 - String date
 
 + ShoppingListEntry(String, String)
+
++ String getEAN()
++ String getStoreId()
++ String getDate()
 }
 
 class Store{
