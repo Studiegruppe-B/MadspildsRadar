@@ -7,21 +7,37 @@ class WasteRadar{
 
 class User{
 - String name
-- int zipcode
+- int zip
 - ShoppingList shoppingList
-+ User()
 
++ User(String, int)
++ User(String, int, List<Product>)
 
++ void saveProduct(Product)
++ void unsaveProduct(Product)
+
++ List<ShoppingList> getShoppingList()
++ void setZip(int)
 }
 
 class ShoppingList{
 - List<ShoppingListEntry> entries
 
++ void add(ShoppingListEntry)
++ void remove(ShoppingListEntry)
++ boolean contains(EAN: String)
++ void clear()
+
++ List<ShoppingListEntry> getEntries()
+
 }
 
 class ShoppingListEntry{
-- Product product
+- String EAN
+- String storeId
 - String date
+
++ ShoppingListEntry(String, String)
 }
 
 class Store{
@@ -29,19 +45,41 @@ class Store{
 - String id
 - String city
 - String street
-- int zipcode
-+ Store()
+- int zip
 - Map<String, Product> products
+
++ Store(String , String, String, String, int)
++ Store(String, String, String, String, int, List<Product>)
+
++ Product getProduct(EAN: String)
++ void addProduct(Product)
++ List<Product> getProducts()
++ boolean hasProduct(EAN: String)
+
++ String getAddress()
++ String getName()
++ String getId()
++ String getCity()
++ String getStreet()
++ int getZip()
 }
 
 class Product{
-+ Product()
 - String EAN
-- String name
-- double normalPrice
-- double price
-- double discount
-- Store store
+- String DESCRIPTION
+- double ORIGINAL_PRICE
+- double PRICE
+- double DISCOUNT
+- String IMAGE_URL
+- Store parent
+
++ Product(String, String, double, double, double, String)
+
++ String getDescription()
++ String getEAN()
++ double getOriginalPrice()
++ double getDiscount()
++ String getImageURL()
 
 }
 
@@ -54,11 +92,10 @@ class PriceHistory{
 
 class PriceObservation{
 - String EAN
-- String productName
 - int price
-- String date
+- String observedAt
 - String storeId
-+ PriceObservation(Store, Product)
++ PriceObservation(String, String)
 }
 
 Package JavaFX{
@@ -89,7 +126,7 @@ WasteRadar *-- User
 User *-- "1"ShoppingList
 
 ShoppingList *-- ShoppingListEntry
-ShoppingListEntry *--"1" Product
+
 
 WasteRadar *-- Store
 Store "1"*--"0..*" Product
