@@ -1,12 +1,12 @@
 public class ShoppingListEntry {
     private final String EAN;
     private String storeId;
-    private String date;
+    private String DATE;
 
-    public ShoppingListEntry(String EAN, String storeId, String date){
+    public ShoppingListEntry(String EAN, String storeId, String DATE){
         this.EAN = EAN;
         this.storeId = storeId;
-        this.date = date;
+        this.DATE = DATE;
     }
 
     public String getEAN(){
@@ -17,7 +17,7 @@ public class ShoppingListEntry {
         return this.storeId;
     }
 
-    public String getDate(){
-        return this.date;
+    public String getDATE(){
+        return this.DATE;
     }
 }
