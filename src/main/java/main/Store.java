@@ -5,14 +5,12 @@ import java.util.List;
 import java.util.Map;
 
 public class Store {
-    private String name;
-    private String id;
-    private String city;
-    private String street;
+    private final String name;
+    private final String id;
+    private final String city;
+    private final String street;
     private int zip;
     private Map<String, Offer> offers;
-
-
 
     public Store(String name, String id, String city, String street, int zip){
         this.name = name;
