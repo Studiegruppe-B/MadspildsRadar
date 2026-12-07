@@ -10,6 +10,7 @@ public class MainController {
 
     @FXML
     protected void onHelloButtonClick() {
-        welcomeText.setText("Velkommen til MadspildsRadar!");
+        new SallingClient().saveFoodWaste();
+        welcomeText.setText("Hillerød data hentet!");
     }
 }
