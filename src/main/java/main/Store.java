@@ -9,7 +9,8 @@ public class Store {
     private final String id;
     private final String city;
     private final String street;
-    private int zip;
+    private final int zip;
+
     private Map<String, Offer> offers;
 
     public Store(String name, String id, String city, String street, int zip){
@@ -27,11 +28,9 @@ public class Store {
         }
     }
 
-    public void addOffer(Offer offers){
-        this.offers.put(offers.getEan(),offers);
+    public void addOffer(Offer offer){
+        this.offers.put(offer.getEan(), offer);
     }
-
-    //Smider et product i Store Map for hvert product i List. Er træt, men kan pt ikke lige se hvorfor det er smart.
 
     public Offer getOffer(String ean){
         return offers.get(ean);
