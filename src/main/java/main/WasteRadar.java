@@ -1,19 +1,37 @@
 package main;
 
+import util.DBConnector;
 import util.DataRepository;
 import util.SallingAPI;
 
-import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.Map;
 
 public class WasteRadar  {
+    private final User user = new User(3450);
+    private final SallingAPI sallingAPI = new SallingAPI();
+    private final DataRepository dataRepository = new DBConnector();
 
-    private User user = new User();
-    private Map<String, Store> stores = new ArrayList<>();
-    private Map<String, Product> productsByEAN;
-    private SallingAPI sallingAPI;
-    private DataRepository dataRepository;
+    private final Map<String, Store> stores = new HashMap<>();
+    private final Map<String, Product> productsByEAN = new HashMap<>();
 
-    public WasteRadar(User user, Map<Store> stores, )
+    public User getUser() {
+        return user;
+    }
 
+    public SallingAPI getSallingAPI() {
+        return sallingAPI;
+    }
+
+    public DataRepository getDataRepository() {
+        return dataRepository;
+    }
+
+    public Map<String, Store> getStores() {
+        return stores;
+    }
+
+    public Map<String, Product> getProductsByEAN() {
+        return productsByEAN;
+    }
 }

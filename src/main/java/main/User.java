@@ -19,19 +19,11 @@ public class User {
     }
 
     public void saveProduct(Product product){
-        ShoppingListEntry entry = new ShoppingListEntry(
-                product.getEan(), product.getParent().getId(),
-                product.getDate()
-        );
-        shoppingList.add(entry);
+        shoppingList.add(new ShoppingListEntry(product));
     }
 
     public void unsaveProduct(Product product){
-        ShoppingListEntry entry = new ShoppingListEntry(
-                product.getEan(), product.getParent().getId(),
-                product.getDate()
-        );
-        shoppingList.remove(entry);
+        shoppingList.remove(new ShoppingListEntry(product));
     }
 
     public ShoppingList getShoppingList(){
