@@ -32,4 +32,18 @@ public class Product {
         return this.imageUrl;
     }
 
+    @Override
+    public boolean equals(Object o) {
+        return o instanceof Product other && ean.equals(other.ean);
+    }
+
+    @Override
+    public int hashCode() {
+        return ean.hashCode();
+    }
+
+    @Override
+    public String toString() {
+        return description + " (" + ean + ")";
+    }
 }
