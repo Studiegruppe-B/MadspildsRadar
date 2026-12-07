@@ -1,8 +1,9 @@
 @startuml
 hide empty members
 class WasteRadar{
-- List<Store> stores
 - User user
+- Map<String, Store> storesByID
+- Map<String, Product> productsByEAN
 }
 
 class User{
@@ -33,11 +34,10 @@ class ShoppingList{
 }
 
 class ShoppingListEntry{
-- String EAN
-- String storeId
+- Product product
 - String date
 
-+ ShoppingListEntry(String, String)
++ ShoppingListEntry(Product)
 
 + String getEAN()
 + String getStoreId()
@@ -50,15 +50,15 @@ class Store{
 - String city
 - String street
 - int zip
-- Map<String, Product> products
+- Map<String, Offer> Offers
 
 + Store(String , String, String, String, int)
 + Store(String, String, String, String, int, List<Product>)
 
-+ Product getProduct(EAN: String)
-+ void addProduct(Product)
-+ List<Product> getProducts()
-+ boolean hasProduct(EAN: String)
++ Offer getOffer(EAN: String)
++ void addOffer(Ofer)
++ List<Offer> getOffers()
++ boolean hasOffer(EAN: String)
 
 + String getAddress()
 + String getName()
@@ -68,14 +68,23 @@ class Store{
 + int getZip()
 }
 
+class Offer{
+- String EAN
+- double price
+- Product product
+- Store store
+
++ Product getProduct()
++ double getPrice()
+
+}
+
 class Product{
 - String EAN
 - String DESCRIPTION
 - double ORIGINAL_PRICE
-- double PRICE
-- double DISCOUNT
 - String IMAGE_URL
-- Store parent
+- PriceHistory priceHistory
 
 + Product(String, String, double, double, double, String)
 
@@ -89,14 +98,13 @@ class Product{
 }
 
 class PriceHistory{
-- Map<String, List<PriceObservation>>
+- List<PriceObservation>
 + void record(PriceObservation)
-+ List<PriceObservation> (String)
++ List<PriceObservation> getObservations()
 
 }
 
 class PriceObservation{
-- String EAN
 - int price
 - String observedAt
 - String storeId
@@ -105,8 +113,7 @@ class PriceObservation{
 
 + String getEAN()
 + int getPrice()
-+ String getObservedAt
-+ String getStoreId
++ String getObservedAt()
 }
 
 Package JavaFX{
@@ -140,9 +147,12 @@ ShoppingList *-- ShoppingListEntry
 
 
 WasteRadar *-- Store
-Store "1"*--"0..*" Product
+Store *-- Offer
+Offer *-- Product
+Product *-- PriceHistory
 
-WasteRadar *-- PriceHistory
+
+WasteRadar *-- Product
 
 PriceHistory *-- PriceObservation
 
