@@ -1,28 +1,25 @@
 package util;
 
-import main.Product;
-import main.ShoppingList;
+import java.sql.*;
+import java.util.ArrayList;
+import java.util.List;
 
-import java.util.Map;
 
-public class DBConnector implements DataRepository {
-    @Override
-    public void saveProducts(Map<String, Product> productsByEan) {
+public class DBConnector implements AutoCloseable{
+    private Connection conn;
 
+    public void connect(String url) throws SQLException {
+        conn = DriverManager.getConnection(url);
+    }
+
+    public Connection getConnection() {
+        return this.conn;
     }
 
     @Override
-    public void saveShoppingList(ShoppingList shoppingList) {
-
-    }
-
-    @Override
-    public Map<String, Product> loadProducts() {
-        return Map.of();
-    }
-
-    @Override
-    public ShoppingList loadShoppingList() {
-        return null;
+    public void close() throws SQLException {
+        if (conn != null) {
+            conn.close();
+        }
     }
 }
