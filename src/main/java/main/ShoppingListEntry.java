@@ -1,3 +1,5 @@
+package main;
+
 public class ShoppingListEntry {
     private Product product;
     private String date;

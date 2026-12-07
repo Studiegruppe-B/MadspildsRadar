@@ -1,3 +1,5 @@
+package main;
+
 public class PriceObservation {
     private final String EAN;
     private int price;

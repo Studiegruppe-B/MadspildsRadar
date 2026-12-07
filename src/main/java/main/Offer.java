@@ -1,3 +1,5 @@
+package main;
+
 public class Offer {
     private final Store parent;
     private final String ean;
