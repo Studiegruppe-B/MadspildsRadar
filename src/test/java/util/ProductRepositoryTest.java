@@ -10,6 +10,7 @@ class ProductRepositoryTest {
     void loadProducts() {
         WasteRadar wasteRadar = new WasteRadar();
         wasteRadar.loadProducts();
+        wasteRadar.loadStores();
 
         for (Product p : wasteRadar.getProductsByEAN().values()) {
             System.out.println(p.getDescription());

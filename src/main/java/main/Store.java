@@ -1,6 +1,7 @@
 package main;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -19,6 +20,7 @@ public class Store {
         this.city = city;
         this.street = street;
         this.zip = zip;
+        this.offers = new HashMap<>();
     }
 
     public Store(String name, String id, String city, String street, int zip, List<Offer> offers){
