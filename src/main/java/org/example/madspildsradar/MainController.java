@@ -2,6 +2,7 @@ package org.example.madspildsradar;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
+import util.SallingAPI;
 
 public class MainController {
 
@@ -10,7 +11,7 @@ public class MainController {
 
     @FXML
     protected void onHelloButtonClick() {
-        new SallingClient().saveFoodWaste();
+        new SallingAPI().saveFoodWaste(3400);
         welcomeText.setText("Hillerød data hentet!");
     }
 }
