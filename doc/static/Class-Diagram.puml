@@ -2,6 +2,8 @@
 hide empty members
 class WasteRadar{
 - User user
+- StoreSource storeSource
+- DataRepository dataRepository
 - Map<String, Store> storesByID
 - Map<String, Product> productsByEAN
 }
@@ -128,15 +130,29 @@ class MainController{
 }
 
 Package util{
+interface DataRepository{
++ void saveProducts(Map<String, Products>)
++ void saveShoppingList(ShoppingList)
++ Map<String, Product> loadProducts()
++ ShoppingList loadShoppingList()
+
+}
+
+interface StoreSource{
++ Map<String, Store> fetchStores(zip : int)
+}
+
 class DBConnector{
 
 }
 
-class API{
+class SallingAPI{
 
 }
 
+class FakeSource{
 
+}
 }
 
 App *-- WasteRadar
@@ -156,8 +172,14 @@ WasteRadar *-- Product
 
 PriceHistory *-- PriceObservation
 
-WasteRadar *-- DBConnector
-WasteRadar *-- API
+WasteRadar *-- StoreSource
+WasteRadar *-- DataRepository
+
+StoreSource <|.. SallingAPI
+StoreSource <|.. FakeSource
+
+DataRepository <|.. DBConnector
+
 
 
 
