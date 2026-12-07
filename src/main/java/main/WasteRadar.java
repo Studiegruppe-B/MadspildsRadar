@@ -1,15 +1,14 @@
 package main;
 
-import util.DataRepository;
-import util.ProductRepository;
-import util.SallingAPI;
+import util.*;
 
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 public class WasteRadar  {
     private final User user = new User(3450);
-    private final SallingAPI sallingAPI = new SallingAPI();
+    private final StoreSource sallingAPI = new FakeSource();
     private final DataRepository dataRepository = new ProductRepository();
 
     private Map<String, Store> stores = new HashMap<>();
@@ -19,12 +18,26 @@ public class WasteRadar  {
         productsByEAN = dataRepository.loadProducts();
     }
 
-    public User getUser() {
-        return user;
+    public void loadStores() {
+        List<StoreData> storeData = sallingAPI.fetchStores(user.getZip()); // Get store data from source.
+
+        for (StoreData sData : storeData) { // Iterate through each set of StoreData
+            String storeId = sData.id();
+            Store store = new Store(storeId, sData.name(), sData.city(), sData.street(), sData.zip());
+            stores.put(storeId, store);
+
+            for (ClearanceData oData : sData.offers()) {
+                store.addOffer(new Offer(oData.ean(), oData.price(), oData.date(), getOrCreateProduct(oData.ean(), oData.description(), oData.imageUrl()), store));
+            }
+        }
     }
 
-    public SallingAPI getSallingAPI() {
-        return sallingAPI;
+    public Product getOrCreateProduct(String ean, String description, String imageUrl) {
+        return productsByEAN.computeIfAbsent(ean, e -> new Product(e, description, imageUrl));
+    }
+
+    public User getUser() {
+        return user;
     }
 
     public DataRepository getDataRepository() {

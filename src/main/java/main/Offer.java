@@ -2,17 +2,15 @@ package main;
 
 public class Offer {
     private final Store parent;
-    private final String ean;
     private final double price;
-    private final double discount;
     private final String date;
-    private Product product;
+    private final String ean;
+    private final Product product;
 
-    public Offer (Store parent, String ean, double price, double discount, String date, Product product){
-        this.parent = parent;
+    public Offer (String ean, double price, String date, Product product, Store parent) {
         this.ean = ean;
+        this.parent = parent;
         this.price = price;
-        this.discount = discount;
         this.date = date;
         this.product = product;
     }
@@ -22,15 +20,11 @@ public class Offer {
     }
 
     public String getEan(){
-        return this.ean;
+        return this.product.getEan();
     }
 
     public double getprice() {
         return this.price;
-    }
-
-    public double getdiscount(){
-        return this.discount;
     }
 
     public String getdate(){

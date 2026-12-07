@@ -30,6 +30,10 @@ public class User {
         return this.shoppingList;
     }
 
+    public int getZip() {
+        return zip;
+    }
+
     public void setZip(int zip){
         this.zip = zip;
     }

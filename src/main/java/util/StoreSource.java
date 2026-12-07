@@ -1,8 +1,6 @@
 package util;
-import main.Store;
-
-import java.util.Map;
+import java.util.List;
 
 public interface StoreSource {
-    Map<String, Store> fetchStores(int zip);
+    List<StoreData> fetchStores(int zip);
 }
