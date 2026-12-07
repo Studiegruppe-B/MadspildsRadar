@@ -5,18 +5,18 @@ public class ShoppingList {
     private List<ShoppingListEntry> entries = new ArrayList<>();
 
     public void add(ShoppingListEntry entry) {
-        if (!this.contains(entry.getEAN())) {
+        if (!this.contains(entry.getEan())) {
             this.entries.add(entry);
         }
     }
 
     public void remove(ShoppingListEntry entry) {
-        this.entries.removeIf(e -> e.getEAN().equals(entry.getEAN()));
+        this.entries.removeIf(e -> e.getEan().equals(entry.getEan()));
     }
 
     private boolean contains(String EAN){
         for (ShoppingListEntry entry : entries ){
-            if (entry.getEAN().equals(EAN)){
+            if (entry.getEan().equals(EAN)){
                 return true;
             }
         }

@@ -1,17 +1,17 @@
 public class Offer {
     private final Store parent;
-    private final String EAN;
-    private final double PRICE;
-    private final double DISCOUNT;
-    private final String DATE;
+    private final String ean;
+    private final double price;
+    private final double discount;
+    private final String date;
     private Product product;
 
-    public Offer (Store parent, String EAN, double PRICE, double DISCOUNT, String DATE, Product product){
+    public Offer (Store parent, String ean, double price, double discount, String date, Product product){
         this.parent = parent;
-        this.EAN = EAN;
-        this.PRICE = PRICE;
-        this.DISCOUNT = DISCOUNT;
-        this.DATE = DATE;
+        this.ean = ean;
+        this.price = price;
+        this.discount = discount;
+        this.date = date;
         this.product = product;
     }
 
@@ -19,20 +19,20 @@ public class Offer {
         return this.parent;
     }
 
-    public String getEAN(){
-        return this.EAN;
+    public String getEan(){
+        return this.ean;
     }
 
-    public double getPRICE() {
-        return this.PRICE;
+    public double getprice() {
+        return this.price;
     }
 
-    public double getDISCOUNT(){
-        return this.DISCOUNT;
+    public double getdiscount(){
+        return this.discount;
     }
 
-    public String getDATE(){
-        return this.DATE;
+    public String getdate(){
+        return this.date;
     }
 
     public Product getProduct() {

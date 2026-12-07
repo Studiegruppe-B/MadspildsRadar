@@ -20,7 +20,7 @@ public class User {
 
     public void saveProduct(Product product){
         ShoppingListEntry entry = new ShoppingListEntry(
-                product.getEAN(), product.getPARENT().getId(),
+                product.getEan(), product.getParent().getId(),
                 product.getDate()
         );
         shoppingList.add(entry);
@@ -28,7 +28,7 @@ public class User {
 
     public void unsaveProduct(Product product){
         ShoppingListEntry entry = new ShoppingListEntry(
-                product.getEAN(), product.getPARENT().getId(),
+                product.getEan(), product.getParent().getId(),
                 product.getDate()
         );
         shoppingList.remove(entry);

@@ -27,21 +27,22 @@ public class Store {
         }
     }
 
-    public void addOffer(Offer offers){this.offers.put(offers.getEAN(),offers);
+    public void addOffer(Offer offers){
+        this.offers.put(offers.getEan(),offers);
     }
 
     //Smider et product i Store Map for hvert product i List. Er træt, men kan pt ikke lige se hvorfor det er smart.
 
-    public Offer getOffer(String EAN){
-        return offers.get(EAN);
+    public Offer getOffer(String ean){
+        return offers.get(ean);
     }
 
     public List<Offer> getOffers(){
         return new ArrayList<>(this.offers.values());
     }
 
-    public boolean hasOffer(String EAN){
-        return this.offers.containsKey(EAN);
+    public boolean hasOffer(String ean){
+        return this.offers.containsKey(ean);
     }
 
     public String getAdresse(){

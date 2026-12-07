@@ -1,38 +1,38 @@
 public class Product {
 
 
-    private final String EAN;
-    private final String DESCRIPTION;
-    private final double ORIGINAL_PRICE;
-    private final String IMAGE_URL;
+    private final String ean;
+    private final String describtion;
+    private final double originalPrice;
+    private final String imageUrl;
     private final PriceHistory priceHistory;
 
 
-    public Product(Store PARENT,String EAN, String DESCRIPTION, double ORIGINAL_PRICE, String IMAGE_URL,
+    public Product(Store PARENT,String ean, String describtion, double originalPrice, String imageUrl,
                    PriceHistory priseHistory) {
 
-        this.EAN = EAN;
-        this.DESCRIPTION = DESCRIPTION;
-        this.ORIGINAL_PRICE = ORIGINAL_PRICE;
-        this.IMAGE_URL = IMAGE_URL;
+        this.ean = ean;
+        this.describtion = describtion;
+        this.originalPrice = originalPrice;
+        this.imageUrl = imageUrl;
         this.priceHistory = priseHistory;
 
     }
 
-    public String getEAN(){
-        return this.EAN;
+    public String getEan(){
+        return this.ean;
     }
 
-    public String getDESCRIPTION(){
-        return this.DESCRIPTION;
+    public String getdescribtion(){
+        return this.describtion;
     }
 
-    public  double getORIGINAL_PRICE(){
-        return this.ORIGINAL_PRICE;
+    public  double getoriginalPrice(){
+        return this.originalPrice;
     }
 
-    public String getIMAGE_URL() {
-        return this.IMAGE_URL;
+    public String getimageUrl() {
+        return this.imageUrl;
     }
 
 }

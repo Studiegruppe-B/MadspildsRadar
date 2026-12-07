@@ -1,23 +1,17 @@
 public class ShoppingListEntry {
-    private final String EAN;
-    private String storeId;
-    private String DATE;
+    private Product product;
+    private String date;
 
-    public ShoppingListEntry(String EAN, String storeId, String DATE){
-        this.EAN = EAN;
-        this.storeId = storeId;
-        this.DATE = DATE;
+    public ShoppingListEntry(Product product){
+        this.product = product;
+        this.date = date;
     }
 
-    public String getEAN(){
-        return this.EAN;
+    public Product getProduct() {
+        return this.product;
     }
 
-    public String getStoreId(){
-        return this.storeId;
-    }
-
-    public String getDATE(){
-        return this.DATE;
+    public String getdate(){
+        return this.date;
     }
 }
