@@ -3,18 +3,16 @@ package main;
 import java.util.List;
 
 public class User {
-    private String name;
     private int zip;
     private ShoppingList shoppingList;
 
-    public User(String name, int zip){
-        this.name = name;
+    public User(int zip){
         this.zip = zip;
         this.shoppingList = new ShoppingList();
     }
 
-    public User(String name, int zip, List<Product> products){
-        this(name,zip);
+    public User(int zip, List<Product> products){
+        this(zip);
         for (Product p : products){
             this.saveProduct(p);
         }
