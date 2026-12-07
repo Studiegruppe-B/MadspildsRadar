@@ -1,6 +1,8 @@
 package util;
 
+import main.Offer;
 import main.Product;
+import main.Store;
 import main.WasteRadar;
 import org.junit.jupiter.api.Test;
 
@@ -14,6 +16,12 @@ class ProductRepositoryTest {
 
         for (Product p : wasteRadar.getProductsByEAN().values()) {
             System.out.println(p.getDescription());
+        }
+
+        for (Store s : wasteRadar.getStores().values()) {
+            for (Offer o : s.getOffers()) {
+                System.out.println(o.getProduct().getImageUrl() + o.getProduct().getDescription());
+            }
         }
     }
 }
