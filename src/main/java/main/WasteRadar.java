@@ -8,7 +8,7 @@ import java.util.Map;
 
 public class WasteRadar  {
     private final User user = new User(3450);
-    private final StoreSource sallingAPI = new FakeSource();
+    private final StoreSource storeSource = new FakeSource();
     private final DataRepository dataRepository = new ProductRepository();
 
     private Map<String, Store> stores = new HashMap<>();
@@ -19,7 +19,7 @@ public class WasteRadar  {
     }
 
     public void loadStores() {
-        List<StoreData> storeData = sallingAPI.fetchStores(user.getZip()); // Get store data from source.
+        List<StoreData> storeData = storeSource.fetchStores(user.getZip()); // Get store data from source.
 
         for (StoreData sData : storeData) { // Iterate through each set of StoreData
             String storeId = sData.id();
