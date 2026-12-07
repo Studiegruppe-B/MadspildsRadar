@@ -1,0 +1,32 @@
+@startuml
+actor User as U
+usecase AssignZipcode as UC1
+usecase MenuChoice as UC2
+usecase SelectOffer as UC3
+usecase SelectShoppingList as UC4
+usecase SelectSettings as UC5
+usecase AddOfferToShoppingList as UC6
+usecase EndApplication as UC7
+
+
+U --> UC1
+
+UC1 --> UC2
+
+UC2 --> UC3
+UC2 --> UC4
+UC2 --> UC5
+UC2 --> UC7
+
+UC2 <-- UC3
+UC2 <-- UC4
+UC2 <-- UC5
+
+UC3 --> UC6
+UC3 <-- UC6
+
+
+
+
+
+@enduml
