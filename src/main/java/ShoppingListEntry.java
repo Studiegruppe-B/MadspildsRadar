@@ -14,4 +14,9 @@ public class ShoppingListEntry {
     public String getdate(){
         return this.date;
     }
+
+    @Override
+    public int hashCode() { // ShoppingListEntry hashCode, stays the same, if it has the same product.
+        return product.hashCode();
+    }
 }

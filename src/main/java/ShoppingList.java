@@ -1,22 +1,24 @@
-import java.util.ArrayList;
-import java.util.List;
+import java.util.HashMap;
+import java.util.Map;
 
 public class ShoppingList {
-    private List<ShoppingListEntry> entries = new ArrayList<>();
+    private final Map<ShoppingListEntry, Integer> entries = new HashMap<>();
 
     public void add(ShoppingListEntry entry) {
-        if (!this.contains(entry.getEan())) {
-            this.entries.add(entry);
-        }
+        entries.merge(entry, 1, Integer::sum);
     }
 
     public void remove(ShoppingListEntry entry) {
-        this.entries.removeIf(e -> e.getEan().equals(entry.getEan()));
+        if (entries.get(entry) > 1) {
+            entries.merge(entry, -1, Integer::sum);
+        } else {
+            entries.remove(entry);
+        }
     }
 
-    private boolean contains(String EAN){
-        for (ShoppingListEntry entry : entries ){
-            if (entry.getEan().equals(EAN)){
+    private boolean contains(Product product){
+        for (ShoppingListEntry entry : entries.keySet() ){
+            if (entry.getProduct().getEan().equals(product.getEan())){
                 return true;
             }
         }
@@ -27,7 +29,7 @@ public class ShoppingList {
         this.entries.clear();
     }
 
-    public List<ShoppingListEntry> getEntries() {
+    public Map<ShoppingListEntry, Integer> getEntries() {
         return this.entries;
     }
 
