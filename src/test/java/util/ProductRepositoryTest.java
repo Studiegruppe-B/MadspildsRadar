@@ -19,7 +19,9 @@ class ProductRepositoryTest {
         }
 
         for (Store s : wasteRadar.getStores().values()) {
+            System.out.println(s.getName());
             for (Offer o : s.getOffers()) {
+                System.out.println(o.getEan());
                 System.out.println(o.getProduct().getImageUrl() + o.getProduct().getDescription());
             }
         }

@@ -8,8 +8,8 @@ public class FakeSource implements StoreSource {
     private static final List<StoreData> STORES = List.of(
             new StoreData("netto-1", "Netto Lindebakken", "Allerød", "Lindebakken 2", 3450, List.of(
                     clearance("5700000000001", "Letmælk 1L",                12.95, "Date1"),
-                    clearance("5700000000005", "Hakket oksekød 8-12% 500g", 49.95, "Date1"),
-                    clearance("5700000000011", "Laksefilet 250g",           54.00, "Date1")
+                    clearance("5700000000008", "Hakket oksekød 8-12% 500g", 49.95, "Date1"),
+                    clearance("5700000000008", "Laksefilet 250g",           54.00, "Date1")
             )),
             new StoreData("netto-2", "Netto Kongevejen", "Allerød", "Kongevejen 14", 3450, List.of(
                     clearance("5700000000001", "Letmælk 1L",                12.95, "Date1"),
