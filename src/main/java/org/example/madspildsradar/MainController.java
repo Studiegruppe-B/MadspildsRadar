@@ -2,14 +2,11 @@ package org.example.madspildsradar;
 
 import com.gluonhq.charm.glisten.control.Icon;
 import javafx.application.Platform;
-import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
-import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
-import javafx.stage.Stage;
 import org.controlsfx.control.GridView;
 
 import java.io.IOException;
@@ -33,26 +30,36 @@ public class MainController {
         try {
             FXMLLoader loader = new FXMLLoader(App.class.getResource(FXMLFile));
             Parent root = loader.load();
-            App.getStage().setScene(new Scene(root, 335, 600));
+            App.stage.getScene().setRoot(root);
         } catch (IOException e){
             System.out.println(e + "Couldn't load FXML File");
         }
     }
 
-    @FXML
-    private void onSavedButtonClick() {
-        showMessage("Saved er ikke lavet endnu");
+    public void onContinueButtonClick() {
+        switchTo("HomeScreen.fxml");
     }
 
+    @FXML
+    private void onShoppingListButtonClick(){
+        switchTo("ShoppingListScreen.fxml");
+    }
     @FXML
     private void onSettingsButtonClick() {
-        showMessage("Indstillinger er ikke lavet endnu");
+        switchTo("SettingsScreen.fxml");
+    }
+    @FXML
+    private void onHomeScreenButtonClick(){
+        switchTo("HomeScreen.fxml");
+    }
+    @FXML
+    private void onProductButtonClick(){
+        switchTo("ProductScreen.fxml");
     }
 
-    @FXML
-    private void onExitButtonClick() {
-        Platform.exit();
-    }
+
+
+
 
     private void showMessage(String text) {
         Alert alert = new Alert(Alert.AlertType.INFORMATION, text);
@@ -60,11 +67,16 @@ public class MainController {
         alert.showAndWait();
     }
 
-    public void onContinueButtonClick(ActionEvent actionEvent) {
-        switchTo("HomeScreen.fxml");
+
+
+
+    @FXML
+    private void onSavedButtonClick() {
+        showMessage("Saved not made yet");
     }
 
-    public void onHelloButtonClick(){
-
+    @FXML
+    private void onExitButtonClick() {
+        Platform.exit();
     }
 }

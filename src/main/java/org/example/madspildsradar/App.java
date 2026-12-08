@@ -19,13 +19,9 @@ public class App extends Application {
 
     public static Stage stage;
 
-    public static Stage getStage(){
-        return stage;
-    }
-
     @Override
     public void start(Stage stage) throws IOException {
-        this.stage = stage;
+        App.stage = stage;
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 
