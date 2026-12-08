@@ -11,10 +11,9 @@ class SQLRepositoryTest {
     @Test
     void loadProducts() {
         WasteRadar wasteRadar = new WasteRadar();
-        wasteRadar.loadProducts();
-        wasteRadar.loadStores();
+        wasteRadar.load();
 
-        for (Product p : wasteRadar.getProductsByEAN().values()) {
+        for (Product p : wasteRadar.getProductCatalog().all()) {
             System.out.println(p.getDescription());
         }
 
