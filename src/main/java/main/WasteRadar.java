@@ -9,7 +9,7 @@ import java.util.Map;
 public class WasteRadar  {
     private final User user = new User(3450);
     private final StoreSource storeSource = new FakeSource();
-    private final DataRepository dataRepository = new ProductRepository();
+    private final DataRepository dataRepository = new SQLRepository();
 
     private Map<String, Store> stores = new HashMap<>();
     private Map<String, Product> productsByEAN = new HashMap<>();

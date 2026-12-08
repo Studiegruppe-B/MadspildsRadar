@@ -6,7 +6,7 @@ import main.Store;
 import main.WasteRadar;
 import org.junit.jupiter.api.Test;
 
-class ProductRepositoryTest {
+class SQLRepositoryTest {
 
     @Test
     void loadProducts() {
@@ -22,7 +22,7 @@ class ProductRepositoryTest {
             System.out.println(s.getName());
             for (Offer o : s.getOffers()) {
                 System.out.println(o.getEan());
-                System.out.println(o.getProduct().getImageUrl() + o.getProduct().getDescription());
+                System.out.println(o.getProduct().getImageUrl() + " " + o.getProduct().getDescription() + " " + o.getprice());
             }
         }
     }

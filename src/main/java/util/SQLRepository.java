@@ -9,7 +9,7 @@ import java.sql.SQLException;
 import java.util.HashMap;
 import java.util.Map;
 
-public class ProductRepository implements DataRepository {
+public class SQLRepository implements DataRepository {
     public static final String DATABASE_URL = "jdbc:sqlite:ProductRepository.sqlite";
 
     @Override
