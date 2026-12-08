@@ -1,0 +1,3989 @@
+[
+  {
+    "clearances": [
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8,
+          "ean": "5712580333557",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T12:11:19.000Z",
+          "newPrice": 10,
+          "originalPrice": 18,
+          "percentDiscount": 44.44,
+          "startTime": "2026-11-27T08:09:32.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Dessert & snacks",
+            "en": "Dairy And Cold Storage>Dairy>Desserts Snacks"
+          },
+          "description": "CHEESECAKE OREO",
+          "ean": "7312930009279",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11.5,
+          "ean": "5712580333113",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T12:56:47.000Z",
+          "newPrice": 16,
+          "originalPrice": 27.5,
+          "percentDiscount": 41.82,
+          "startTime": "2026-11-27T07:05:43.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "JULESYLTE STRYHNS",
+          "ean": "5704000519252",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/e435b2efffe248929c62662612977234"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2,
+          "ean": "5712580333106",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T12:56:47.000Z",
+          "newPrice": 8,
+          "originalPrice": 10,
+          "percentDiscount": 20,
+          "startTime": "2026-11-27T07:04:16.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "BACON POSTEJ TULIP",
+          "ean": "5707196356717",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/35f2acf84f647e27192510bcb9912f14"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 12.95,
+          "ean": "5712580336176",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T13:11:54.000Z",
+          "newPrice": 13,
+          "originalPrice": 25.95,
+          "percentDiscount": 49.9,
+          "startTime": "2026-11-29T19:34:53.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Boller",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Light Dark Buns"
+          },
+          "description": "POWER PROTEIN BOLLE LEVEBRØD",
+          "ean": "5701205010287",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/9b3fb62f072b93c7115095bc684f03d0"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 14.5,
+          "ean": "5712580336206",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:27:00.000Z",
+          "newPrice": 12,
+          "originalPrice": 26.5,
+          "percentDiscount": 54.72,
+          "startTime": "2026-11-29T19:40:26.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "FANØ BRØD SIGNATURBRØD",
+          "ean": "5701205009939",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/695cd25f4ef04a794a7410a5554c8242"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.25,
+          "ean": "5712580336251",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:27:40.000Z",
+          "newPrice": 22,
+          "originalPrice": 28.25,
+          "percentDiscount": 22.12,
+          "startTime": "2026-11-30T14:27:16.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Mad- & specialbrød>Pizzabunde",
+            "en": "Bread And Cakes>Bread Specialities>Pizza Crusts"
+          },
+          "description": "PIZZABUNDE FONTANA",
+          "ean": "7316150980615",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/4595257cb082ab2d38ed756f3743f7bc"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 9,
+          "ean": "5712580333847",
+          "endTime": "2026-12-31T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T15:12:11.000Z",
+          "newPrice": 21,
+          "originalPrice": 30,
+          "percentDiscount": 30,
+          "startTime": "2026-11-27T08:47:56.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Drikkevarer>Juice & smoothies>Æblejuice",
+            "en": "Beverages>Juice Smoothies>Apple Juices"
+          },
+          "description": "ÆBLEJUICE INNOCENT",
+          "ean": "5038862135351",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/5c061ddb-cbe4-425d-b1c6-45c04626ecaa"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 19.95,
+          "ean": "5712580336756",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:53:17.000Z",
+          "newPrice": 15,
+          "originalPrice": 34.95,
+          "percentDiscount": 57.08,
+          "startTime": "2026-12-01T05:52:51.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "PAPRIKAGRYDE DANISH CROWN",
+          "ean": "5707196346596",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/cf47833a606427780c6b1a1829fa3da9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 18.95,
+          "ean": "5712580336749",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:53:17.000Z",
+          "newPrice": 16,
+          "originalPrice": 34.95,
+          "percentDiscount": 54.22,
+          "startTime": "2026-12-01T05:52:42.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Koteletter, flæsk & schnitzler",
+            "en": "Meat Fish>Pork>Pork Chops Pork Schnitzels"
+          },
+          "description": "GOURMETSALT. KOTELET DANISH CROWN",
+          "ean": "5712878608664",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580333762",
+          "endTime": "2026-12-31T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T18:12:35.000Z",
+          "newPrice": 7,
+          "originalPrice": 10,
+          "percentDiscount": 30,
+          "startTime": "2026-11-27T08:44:37.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Personlig pleje>Helse & kosttilskud>Proteinbarer & -shakes>Proteinshakes",
+            "en": "Personal Care>Health Supplements>Protein Shakes Protein Bars>Protein Shake"
+          },
+          "description": "POUCH JORDBÆR ARLA PROTEIN",
+          "ean": "8718166007628",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/dd195465cd5f8232fcd7806668d1c66a"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580333779",
+          "endTime": "2026-12-31T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T18:12:35.000Z",
+          "newPrice": 7,
+          "originalPrice": 10,
+          "percentDiscount": 30,
+          "startTime": "2026-11-27T08:45:05.000Z",
+          "stock": 5,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Personlig pleje>Helse & kosttilskud>Proteinbarer & -shakes>Proteinshakes",
+            "en": "Personal Care>Health Supplements>Protein Shakes Protein Bars>Protein Shake"
+          },
+          "description": "POUCH MANGO ARLA PROTEIN",
+          "ean": "8718166007635",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/74bceff913ee4d839d8cc0660b767f16"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580336244",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T19:27:52.000Z",
+          "newPrice": 7,
+          "originalPrice": 13.95,
+          "percentDiscount": 49.82,
+          "startTime": "2026-11-30T10:12:36.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "GROVHK. POSTEJ STRYHNS",
+          "ean": "5704000001023",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.5,
+          "ean": "5712580333298",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T20:28:02.000Z",
+          "newPrice": 11,
+          "originalPrice": 16.5,
+          "percentDiscount": 33.33,
+          "startTime": "2026-11-27T07:27:16.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Skinke",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Cold Cuts Ham"
+          },
+          "description": "HONNINGSKINKE MINIMUM",
+          "ean": "5712875648755",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4,
+          "ean": "5712580309460",
+          "endTime": "2026-12-27T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T20:43:01.000Z",
+          "newPrice": 6,
+          "originalPrice": 10,
+          "percentDiscount": 40,
+          "startTime": "2026-11-10T12:23:40.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Kiks & knækbrød>Kiks>Riskiks & majskiks",
+            "en": "Bread And Cakes>Crackers Crisp Bread>Crackers>Rice Crackers Corn Crackers"
+          },
+          "description": "RISKKIKS MANGO NORDTHY",
+          "ean": "5711070904079",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/7a7a358bec520e6addd0295f672af028"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580336541",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:31:27.000Z",
+          "newPrice": 22,
+          "originalPrice": 29.95,
+          "percentDiscount": 26.54,
+          "startTime": "2026-12-01T05:30:48.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Hakket grisekød",
+            "en": "Meat Fish>Pork>Minced Pork"
+          },
+          "description": "HK. GRISEKØD 4-7% VELSMAG",
+          "ean": "5707196301632",
+          "image": null
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4,
+          "ean": "5712580336565",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:31:27.000Z",
+          "newPrice": 15,
+          "originalPrice": 19,
+          "percentDiscount": 21.05,
+          "startTime": "2026-12-01T05:31:00.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Hakket grisekød",
+            "en": "Meat Fish>Pork>Minced Pork"
+          },
+          "description": "HK. GRIS 8-12% VELSMAG",
+          "ean": "5712877485419",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/46d0b3e186c609c1a1009f747cbb7ea4"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 13.95,
+          "ean": "5712580336718",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:53:17.000Z",
+          "newPrice": 21,
+          "originalPrice": 34.95,
+          "percentDiscount": 39.91,
+          "startTime": "2026-12-01T05:52:15.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Middagsretter",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Meals"
+          },
+          "description": "NUDELRET DC BRAND",
+          "ean": "5707196387223",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580336732",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:53:17.000Z",
+          "newPrice": 27,
+          "originalPrice": 34.95,
+          "percentDiscount": 22.75,
+          "startTime": "2026-12-01T05:52:36.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Koteletter, flæsk & schnitzler",
+            "en": "Meat Fish>Pork>Pork Chops Pork Schnitzels"
+          },
+          "description": "BBQ/HVIDL. KOT. VELSMAG",
+          "ean": "5712877670808",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c124ebc09b9378d4e395240c663eafd9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 22.95,
+          "ean": "5712580336763",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T05:56:48.000Z",
+          "newPrice": 43,
+          "originalPrice": 65.95,
+          "percentDiscount": 34.8,
+          "startTime": "2026-12-01T05:56:07.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Stege & hele kødstykker>Flæskesteg & ribbenssteg",
+            "en": "Meat Fish>Pork>Roasted Whole Pork Pieces>Roasted Pork"
+          },
+          "description": "FLÆSKESTEG NETTO",
+          "ean": "5712878609562",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580333502",
+          "endTime": "2026-12-18T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:24:37.000Z",
+          "newPrice": 7,
+          "originalPrice": 10,
+          "percentDiscount": 30,
+          "startTime": "2026-11-27T08:05:29.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Yoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Yoghurt"
+          },
+          "description": "RØDE BÆR & CHIA ACTIVIA",
+          "ean": "7350000553635",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.5,
+          "ean": "5712580336831",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:35:22.000Z",
+          "newPrice": 10,
+          "originalPrice": 13.5,
+          "percentDiscount": 25.93,
+          "startTime": "2026-12-01T07:34:42.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Mælk>Letmælk",
+            "en": "Dairy And Cold Storage>Dairy>Milk>Skimmed Milk"
+          },
+          "description": "LETMÆLK 1L ESL NORA",
+          "ean": "5706911027369",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.5,
+          "ean": "5712580336886",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:36:21.000Z",
+          "newPrice": 10,
+          "originalPrice": 13.5,
+          "percentDiscount": 25.93,
+          "startTime": "2026-12-01T08:35:55.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Mælk>Minimælk",
+            "en": "Dairy And Cold Storage>Dairy>Milk>Semiskimmed Milk"
+          },
+          "description": "MINIMÆLK 1L ESL NORA",
+          "ean": "5706911027352",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 12,
+          "ean": "5712580331492",
+          "endTime": "2026-12-31T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:54:48.000Z",
+          "newPrice": 13,
+          "originalPrice": 25,
+          "percentDiscount": 48,
+          "startTime": "2026-11-26T10:17:04.000Z",
+          "stock": 33,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Spegepølse",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Salami"
+          },
+          "description": "STJERNEHAPS 3-STJERNET",
+          "ean": "5704080956428",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/2925a8dc-27ed-4ed2-9ddc-388558b08003"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580336862",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:54:48.000Z",
+          "newPrice": 10,
+          "originalPrice": 16.95,
+          "percentDiscount": 41,
+          "startTime": "2026-12-01T07:47:22.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Skinke",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Cold Cuts Ham"
+          },
+          "description": "HONNINGSKINKE NETTO",
+          "ean": "5712878977647",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.95,
+          "ean": "5712580336909",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:57:34.000Z",
+          "newPrice": 9,
+          "originalPrice": 11.95,
+          "percentDiscount": 24.69,
+          "startTime": "2026-12-01T08:57:06.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Ost>Mozzarella",
+            "en": "Dairy And Cold Storage>Dairy>Cheese>Mozarella"
+          },
+          "description": "MINI MOZZARELLA FELLINO",
+          "ean": "5712871209196",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/8e95eb85-9420-4305-86ea-9afc155f624d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.35,
+          "ean": "5712580336893",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:39:45.000Z",
+          "newPrice": 9,
+          "originalPrice": 15.35,
+          "percentDiscount": 41.37,
+          "startTime": "2026-12-01T08:36:42.000Z",
+          "stock": 5,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Mælk>Skummetmælk",
+            "en": "Dairy And Cold Storage>Dairy>Milk>Nonfat Milk"
+          },
+          "description": "ØKO SKUMMETMÆLK LØGISMOSE",
+          "ean": "5710328002864",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/fb2b2729-a8c5-41b9-bcb6-1b37987787ac"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6,
+          "ean": "5712580336572",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:54:57.000Z",
+          "newPrice": 14,
+          "originalPrice": 20,
+          "percentDiscount": 30,
+          "startTime": "2026-12-01T05:31:28.000Z",
+          "stock": 18,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "HK. GRIS/KALV 8-12% NETTO",
+          "ean": "5712878625876",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/133ad0deb8368410ce19cc412ac89b80"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5,
+          "ean": "5712580336855",
+          "endTime": "2026-12-21T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T10:10:26.000Z",
+          "newPrice": 14,
+          "originalPrice": 19,
+          "percentDiscount": 26.32,
+          "startTime": "2026-12-01T07:46:20.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Skyr",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Skyr"
+          },
+          "description": "SKYR FERSKEN/H. EGELYKKE",
+          "ean": "5712877908147",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      }
+    ],
+    "store": {
+      "id": "5730e993-bb7c-40fb-bbb1-0d1114584813",
+      "address": {
+        "city": "Allerød",
+        "country": "DK",
+        "extra": null,
+        "street": "Poppelgården 1",
+        "zip": "3450"
+      },
+      "brand": "netto",
+      "coordinates": [
+        12.3534501,
+        55.8777836
+      ],
+      "hours": [
+        {
+          "date": "2026-12-01",
+          "type": "store",
+          "open": "2026-12-01T07:00:00",
+          "close": "2026-12-01T22:00:00",
+          "closed": false,
+          "customerFlow": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.01,
+            0.14,
+            0.23,
+            0.23,
+            0.25,
+            0.35,
+            0.33,
+            0.38,
+            0.47,
+            0.64,
+            0.66,
+            0.55,
+            0.31,
+            0.27,
+            0.21,
+            0.17,
+            0.01,
+            0
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "type": "store",
+          "open": "2026-12-02T07:00:00",
+          "close": "2026-12-02T22:00:00",
+          "closed": false,
+          "customerFlow": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.21,
+            0.29,
+            0.2,
+            0.21,
+            0.33,
+            0.38,
+            0.36,
+            0.53,
+            0.57,
+            0.68,
+            0.5,
+            0.41,
+            0.31,
+            0.24,
+            0.19,
+            0.01,
+            0
+          ]
+        }
+      ],
+      "name": "Netto Allerød",
+      "type": "Point"
+    }
+  },
+  {
+    "clearances": [
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 10.5,
+          "ean": "5712580278940",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:03:23.000Z",
+          "newPrice": 7,
+          "originalPrice": 17.5,
+          "percentDiscount": 60,
+          "startTime": "2026-12-01T06:02:40.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Boller",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Light Dark Buns"
+          },
+          "description": "SOLSIKKESTYKKER GAMLE MØLLE",
+          "ean": "5712875381836",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/e4df6857c5aaf57a07c4cc2af4460977"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 10.95,
+          "ean": "5712580278964",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:03:23.000Z",
+          "newPrice": 17,
+          "originalPrice": 27.95,
+          "percentDiscount": 39.18,
+          "startTime": "2026-12-01T06:02:59.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Toastbrød",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Toast Breads"
+          },
+          "description": "STENOVNS LIMPA SALLING PRINCIP",
+          "ean": "5712878117197",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8,
+          "ean": "5712580278629",
+          "endTime": "2027-01-25T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:16:29.000Z",
+          "newPrice": 12,
+          "originalPrice": 20,
+          "percentDiscount": 40,
+          "startTime": "2026-11-30T14:15:32.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Specialpålæg",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Cold Cuts Specialities"
+          },
+          "description": "CHORIZO SNACK SPICY SERRANO",
+          "ean": "8411030041185",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1fef6145d520a05dc0873ff6fecd86cb"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 15.95,
+          "ean": "5712580278988",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:18:03.000Z",
+          "newPrice": 10,
+          "originalPrice": 25.95,
+          "percentDiscount": 61.46,
+          "startTime": "2026-12-01T06:17:14.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "KERNEGROV SCHULSTAD",
+          "ean": "5701205002015",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/3b6ec812c6050437587f350be2e626c0"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580276793",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T12:49:38.000Z",
+          "newPrice": 9,
+          "originalPrice": 16.95,
+          "percentDiscount": 46.9,
+          "startTime": "2026-11-29T12:48:27.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Øvrigt pålæg",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Sliced Lunch Meats"
+          },
+          "description": "RØGET MØRBRAD SMAGEN AARHU",
+          "ean": "5705522022893",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6,
+          "ean": "5712580278612",
+          "endTime": "2027-01-25T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:16:29.000Z",
+          "newPrice": 4,
+          "originalPrice": 10,
+          "percentDiscount": 60,
+          "startTime": "2026-11-30T14:15:22.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Ost>Revet ost & topping",
+            "en": "Dairy And Cold Storage>Dairy>Cheese>Shredded Cheese Toppings"
+          },
+          "description": "PIZZATOPPING FALENGREEN",
+          "ean": "5703855111901",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/2140025fb78a3cf46b04b1e51ee871e6"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 20.95,
+          "ean": "5712580279459",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:22:44.000Z",
+          "newPrice": 14,
+          "originalPrice": 34.95,
+          "percentDiscount": 59.94,
+          "startTime": "2026-12-01T07:22:04.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "PAPRIKAGRYDE DANISH CROWN",
+          "ean": "5707196346596",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/cf47833a606427780c6b1a1829fa3da9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8.95,
+          "ean": "5712580276601",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T13:21:41.000Z",
+          "newPrice": 11,
+          "originalPrice": 19.95,
+          "percentDiscount": 44.86,
+          "startTime": "2026-11-29T11:56:15.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Pesto & hummus",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Pesto Hummus"
+          },
+          "description": "TRIO HUMMUS LA CAMPAGNA",
+          "ean": "5712876159991",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/049828bd1c094e95c6d6fadf786d4c34"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.5,
+          "ean": "5712580276816",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T13:21:41.000Z",
+          "newPrice": 16,
+          "originalPrice": 21.5,
+          "percentDiscount": 25.58,
+          "startTime": "2026-11-29T12:51:31.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Tilberedt kylling",
+            "en": "Dairy And Cold Storage>Lunch Meats>Prepared Chicken"
+          },
+          "description": "KYL.STRIMLER NÆMT",
+          "ean": "5712877168565",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/7f3e80f7bd35a6103875e605366361f0"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580278698",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:18:18.000Z",
+          "newPrice": 7,
+          "originalPrice": 13.95,
+          "percentDiscount": 49.82,
+          "startTime": "2026-11-30T14:17:40.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Hamburgerryg",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Smoked Saddle Of Pork"
+          },
+          "description": "HAMBURGERRYG EGELYKKE",
+          "ean": "5712875464775",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/d926efca8fb780f9f15e6453db5932fe"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.5,
+          "ean": "5712580279091",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:25:41.000Z",
+          "newPrice": 3,
+          "originalPrice": 5.5,
+          "percentDiscount": 45.45,
+          "startTime": "2026-12-01T06:24:33.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "SCHWARZBROT GAMLE MØLLE",
+          "ean": "5701012824183",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/9cb1a0eada144aa0afa8e49b2f464d0c"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11,
+          "ean": "5712580277189",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:47:03.000Z",
+          "newPrice": 44,
+          "originalPrice": 55,
+          "percentDiscount": 20,
+          "startTime": "2026-11-30T07:22:02.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "HK. GRIS/KALV VELSMAG",
+          "ean": "5712878255721",
+          "image": null
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580279855",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:50:05.000Z",
+          "newPrice": 22,
+          "originalPrice": 29.95,
+          "percentDiscount": 26.54,
+          "startTime": "2026-12-01T07:49:39.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "HK. GRIS/KALV 4-7% NETTO",
+          "ean": "5712878625999",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/4ca1da63479c583b479e2affbfd5d910"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580253244",
+          "endTime": "2027-01-15T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T15:47:04.000Z",
+          "newPrice": 12,
+          "originalPrice": 15,
+          "percentDiscount": 20,
+          "startTime": "2026-11-17T08:47:50.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "BUTERDEJSSTÆNGE LA FABRIQUE",
+          "ean": "7610216370687",
+          "image": null
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 1.95,
+          "ean": "5712580276984",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:32:15.000Z",
+          "newPrice": 4,
+          "originalPrice": 5.95,
+          "percentDiscount": 32.77,
+          "startTime": "2026-11-30T06:25:07.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "MØRKT RUGBRØD GAMLE MØLLE",
+          "ean": "5701012523789",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/7e7dc20b-ddc1-43a6-a6a8-39e9b753637e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 15.5,
+          "ean": "5712580278995",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:18:03.000Z",
+          "newPrice": 11,
+          "originalPrice": 26.5,
+          "percentDiscount": 58.49,
+          "startTime": "2026-12-01T06:17:23.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "FANØ BRØD SIGNATURBRØD",
+          "ean": "5701205009939",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/695cd25f4ef04a794a7410a5554c8242"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8.95,
+          "ean": "5712580279046",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:23:13.000Z",
+          "newPrice": 7,
+          "originalPrice": 15.95,
+          "percentDiscount": 56.11,
+          "startTime": "2026-12-01T06:22:14.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Toastbrød",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Toast Breads"
+          },
+          "description": "SANDWICH FULDKORN GAMLE MØLLE",
+          "ean": "5712871306697",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1ec70a1f631eb6203bc754ffe39f0856"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 14.75,
+          "ean": "5712580278933",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:03:23.000Z",
+          "newPrice": 10,
+          "originalPrice": 24.75,
+          "percentDiscount": 59.6,
+          "startTime": "2026-12-01T06:02:28.000Z",
+          "stock": 7,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Boller",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Light Dark Buns"
+          },
+          "description": "JAVISST PÅGEN",
+          "ean": "7311070032161",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/6968e07d4c403222c1cc21477f9179ff"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 14.95,
+          "ean": "5712580279794",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:46:52.000Z",
+          "newPrice": 24,
+          "originalPrice": 38.95,
+          "percentDiscount": 38.38,
+          "startTime": "2026-12-01T07:46:30.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Middagsretter",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Meals"
+          },
+          "description": "BAMI GORENG NÆMT",
+          "ean": "5712878713603",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580278896",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:02:05.000Z",
+          "newPrice": 14,
+          "originalPrice": 21.95,
+          "percentDiscount": 36.22,
+          "startTime": "2026-12-01T06:01:41.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "BAGERENS BEDSTE KOHBERG",
+          "ean": "5701246016743",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1a505359-5b07-4401-987b-23ffdadd0542"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11.75,
+          "ean": "5712580278919",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:03:23.000Z",
+          "newPrice": 13,
+          "originalPrice": 24.75,
+          "percentDiscount": 47.47,
+          "startTime": "2026-12-01T06:02:06.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "LINGON GROVA PÅGEN",
+          "ean": "5710405067922",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/e25f5c0a015fa2c6c9791015d2b4d321"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.5,
+          "ean": "5712580278926",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:03:23.000Z",
+          "newPrice": 8,
+          "originalPrice": 10.5,
+          "percentDiscount": 23.81,
+          "startTime": "2026-12-01T06:02:20.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Solsikkerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Sun Flower Seeded Rye Breads"
+          },
+          "description": "SOLSIKKERUGBRØD ØGO",
+          "ean": "5712878239035",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11.95,
+          "ean": "5712580279008",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:18:25.000Z",
+          "newPrice": 13,
+          "originalPrice": 24.95,
+          "percentDiscount": 47.9,
+          "startTime": "2026-12-01T06:17:48.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Boller",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Light Dark Buns"
+          },
+          "description": "SOLSKINSBOLLER KOHBERG",
+          "ean": "5701246006195",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/b3f02680-2166-42ba-971c-b08179c1b1d9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 13.5,
+          "ean": "5712580279015",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:20:41.000Z",
+          "newPrice": 14,
+          "originalPrice": 27.5,
+          "percentDiscount": 49.09,
+          "startTime": "2026-12-01T06:20:04.000Z",
+          "stock": 9,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "BARBARASRUGBRØD SIGNATUR",
+          "ean": "5701205010140",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/32175838baddaa592b6e06ba8d2150a9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.75,
+          "ean": "5712580279039",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:22:29.000Z",
+          "newPrice": 6,
+          "originalPrice": 13.75,
+          "percentDiscount": 56.36,
+          "startTime": "2026-12-01T06:22:06.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Solsikkerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Sun Flower Seeded Rye Breads"
+          },
+          "description": "DET GODE SOL RUGBRØD SCHULSTAD",
+          "ean": "5701205001582",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/9858b501-789c-4f4e-9889-281daf32df73"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 12.5,
+          "ean": "5712580279077",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:23:13.000Z",
+          "newPrice": 14,
+          "originalPrice": 26.5,
+          "percentDiscount": 47.17,
+          "startTime": "2026-12-01T06:22:45.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Solsikkerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Sun Flower Seeded Rye Breads"
+          },
+          "description": "DET GODE SOL RUGBRØD SCHULSTAD",
+          "ean": "5701205001568",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/d70a98f5-599f-4599-94b2-0a6f4cbffbad"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 9.5,
+          "ean": "5712580279114",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:25:41.000Z",
+          "newPrice": 7,
+          "originalPrice": 16.5,
+          "percentDiscount": 57.58,
+          "startTime": "2026-12-01T06:24:53.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "GILLELEJE HAVN SCHULSTAD",
+          "ean": "5701205009823",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/100e851d0af8d16ecf82b0e3e792a7e8"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 15.5,
+          "ean": "5712580278957",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:24:33.000Z",
+          "newPrice": 11,
+          "originalPrice": 26.5,
+          "percentDiscount": 58.49,
+          "startTime": "2026-12-01T06:02:51.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "PROTEINBRØD KOHBERG",
+          "ean": "5726866108500",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/ec6a45e8-cae0-40c3-af14-63ec6a4bb793"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.5,
+          "ean": "5712580279121",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:25:41.000Z",
+          "newPrice": 10,
+          "originalPrice": 15.5,
+          "percentDiscount": 35.48,
+          "startTime": "2026-12-01T06:25:05.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Toastbrød",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Toast Breads"
+          },
+          "description": "SANDWICH RUGBRØ LEVEBRØD",
+          "ean": "5701205010096",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/bde61e3c304e94c4563f1a31a0a5a789"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580279176",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:35:52.000Z",
+          "newPrice": 12,
+          "originalPrice": 15,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T06:35:21.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Mad- & specialbrød>Naan- & fladbrød",
+            "en": "Bread And Cakes>Bread Specialities>Naan Breads Flat Breads"
+          },
+          "description": "MAJS FLADBRØD ATHENA",
+          "ean": "5706911029646",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/2eb424a7bb1748b98d7c7f3881bd4225"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7,
+          "ean": "5712580279183",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:37:15.000Z",
+          "newPrice": 7,
+          "originalPrice": 14,
+          "percentDiscount": 50,
+          "startTime": "2026-12-01T06:36:43.000Z",
+          "stock": 8,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Mad- & specialbrød>Naan- & fladbrød",
+            "en": "Bread And Cakes>Bread Specialities>Naan Breads Flat Breads"
+          },
+          "description": "ORIGINALE LOMPER BUER",
+          "ean": "7037421069142",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580279220",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:03:35.000Z",
+          "newPrice": 5,
+          "originalPrice": 9.95,
+          "percentDiscount": 49.75,
+          "startTime": "2026-12-01T07:03:18.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Mad- & specialbrød>Naan- & fladbrød",
+            "en": "Bread And Cakes>Bread Specialities>Naan Breads Flat Breads"
+          },
+          "description": "FLADBRØD LIBA",
+          "ean": "5712875439957",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/135146dbdfd97f2917218fed438d8598"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5,
+          "ean": "5712580279282",
+          "endTime": "2027-01-29T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:10:52.000Z",
+          "newPrice": 19,
+          "originalPrice": 24,
+          "percentDiscount": 20.83,
+          "startTime": "2026-12-01T07:10:29.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Ost>Feta & salatost",
+            "en": "Dairy And Cold Storage>Dairy>Cheese>Salat Cheese"
+          },
+          "description": "SALATOST BLOK PUCK",
+          "ean": "5760466761550",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/933c6737461e1871df40ee596516b85a"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5,
+          "ean": "5712580279374",
+          "endTime": "2027-01-29T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:19:47.000Z",
+          "newPrice": 20,
+          "originalPrice": 25,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T07:19:20.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Kiks & knækbrød>Knækbrød",
+            "en": "Bread And Cakes>Crackers Crisp Bread>Crisp Bread"
+          },
+          "description": "KNÆKBRØD SPORT SIGDAL",
+          "ean": "5712871048962",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/cdb25be6-ce4f-476a-9442-2fdad5b9be13"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6,
+          "ean": "5712580279398",
+          "endTime": "2027-01-29T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:20:05.000Z",
+          "newPrice": 24,
+          "originalPrice": 30,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T07:19:40.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Kiks & knækbrød>Knækbrød",
+            "en": "Bread And Cakes>Crackers Crisp Bread>Crisp Bread"
+          },
+          "description": "RUNDT KNÆKBRØD LEKSAND",
+          "ean": "5712872944294",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/ce2321eb-b967-46f3-9986-1cf8c74e8b73"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 13.95,
+          "ean": "5712580279442",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:22:44.000Z",
+          "newPrice": 21,
+          "originalPrice": 34.95,
+          "percentDiscount": 39.91,
+          "startTime": "2026-12-01T07:21:56.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Middagsretter",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Meals"
+          },
+          "description": "NUDELRET DC BRAND",
+          "ean": "5707196387223",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 13,
+          "ean": "5712580279497",
+          "endTime": "2027-01-28T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:29:57.000Z",
+          "newPrice": 22,
+          "originalPrice": 35,
+          "percentDiscount": 37.14,
+          "startTime": "2026-12-01T07:29:22.000Z",
+          "stock": 5,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Ost>Snackost",
+            "en": "Dairy And Cold Storage>Dairy>Cheese>Snack Cheese"
+          },
+          "description": "CHEEZ DIPPERS LEENDE KO",
+          "ean": "3073781189919",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/cc86acee77fdb26b7a487345943b6db6"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580279572",
+          "endTime": "2027-01-29T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:34:08.000Z",
+          "newPrice": 12,
+          "originalPrice": 15,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T07:33:28.000Z",
+          "stock": 5,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Kiks & knækbrød>Knækbrød",
+            "en": "Bread And Cakes>Crackers Crisp Bread>Crisp Bread"
+          },
+          "description": "CRISP'N WHEAT WASA",
+          "ean": "7300400127103",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 15.95,
+          "ean": "5712580279626",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:38:21.000Z",
+          "newPrice": 24,
+          "originalPrice": 39.95,
+          "percentDiscount": 39.92,
+          "startTime": "2026-12-01T07:37:54.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Spareribs & barbecuekød",
+            "en": "Meat Fish>spareribs Barbecue Meat"
+          },
+          "description": "KYLLINGEKEBAB SUPER KRÆS",
+          "ean": "7350090456038",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/8c8e6d65fbc76cd2d239ea6a2500d60c"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580279664",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:42:09.000Z",
+          "newPrice": 30,
+          "originalPrice": 37.95,
+          "percentDiscount": 20.95,
+          "startTime": "2026-12-01T07:41:43.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Måltidssalater",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Salads"
+          },
+          "description": "PESTO CHICKEN TPK",
+          "ean": "5713307002107",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/3c5bdb3a9febf689b30598291fbab88d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 29.95,
+          "ean": "5712580279695",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:43:45.000Z",
+          "newPrice": 50,
+          "originalPrice": 79.95,
+          "percentDiscount": 37.46,
+          "startTime": "2026-12-01T07:42:54.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Lammekød",
+            "en": "Meat Fish>Lamb"
+          },
+          "description": "LAMMECULOTTE PREMIEUR",
+          "ean": "5710405641603",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/66c59e9e-fdb0-4901-bf03-9dea0d4fe8c9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580279879",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:50:36.000Z",
+          "newPrice": 23,
+          "originalPrice": 29.95,
+          "percentDiscount": 23.21,
+          "startTime": "2026-12-01T07:50:11.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Hakket grisekød",
+            "en": "Meat Fish>Pork>Minced Pork"
+          },
+          "description": "HK. GRISEKØD 4-7% VELSMAG",
+          "ean": "5707196301632",
+          "image": null
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.5,
+          "ean": "5712580280110",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:32:23.000Z",
+          "newPrice": 10,
+          "originalPrice": 13.5,
+          "percentDiscount": 25.93,
+          "startTime": "2026-12-01T08:31:59.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Mælk>Minimælk",
+            "en": "Dairy And Cold Storage>Dairy>Milk>Semiskimmed Milk"
+          },
+          "description": "MINIMÆLK 1L ESL NORA",
+          "ean": "5706911027352",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11,
+          "ean": "5712580280141",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:38:13.000Z",
+          "newPrice": 11,
+          "originalPrice": 22,
+          "percentDiscount": 50,
+          "startTime": "2026-12-01T08:37:36.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>A38, tykmælk & ymer",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Soured Milk"
+          },
+          "description": "A38 NATURAL 1KG ARLA CULTURA",
+          "ean": "5700426219097",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/aa22021ac6a182c3c2d61b8ed35d681e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2,
+          "ean": "5712580280172",
+          "endTime": "2026-12-11T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:43:53.000Z",
+          "newPrice": 5,
+          "originalPrice": 7,
+          "percentDiscount": 28.57,
+          "startTime": "2026-12-01T08:43:26.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Drikke- & børneyoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Drinking Yoghurt Kids Yoghurt"
+          },
+          "description": "DRIK YOG FER/MA EGELYKKE",
+          "ean": "5712877397804",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/67890b14dfdc1ced3dc6035f453bd801"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2,
+          "ean": "5712580280196",
+          "endTime": "2026-12-11T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:44:41.000Z",
+          "newPrice": 5,
+          "originalPrice": 7,
+          "percentDiscount": 28.57,
+          "startTime": "2026-12-01T08:44:16.000Z",
+          "stock": 18,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Drikke- & børneyoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Drinking Yoghurt Kids Yoghurt"
+          },
+          "description": "DRIK YOG CITRON EGELYKKE",
+          "ean": "5712877397828",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1ff4b5647adb59826be402e0a6e824fc"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580280202",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:45:08.000Z",
+          "newPrice": 16,
+          "originalPrice": 20.95,
+          "percentDiscount": 23.63,
+          "startTime": "2026-12-01T08:44:33.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Yoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Yoghurt"
+          },
+          "description": "ØKO YOGHURT NATUREL LØGISMOSE",
+          "ean": "5710328002307",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/60910ad59877298f2dc925e11d43c833"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 9.95,
+          "ean": "5712580280400",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:23:19.000Z",
+          "newPrice": 11,
+          "originalPrice": 20.95,
+          "percentDiscount": 47.49,
+          "startTime": "2026-12-01T09:22:57.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Yoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Yoghurt"
+          },
+          "description": "YOGHURT PÆRE YOGGI",
+          "ean": "5700426221045",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/92ea3453-2d9e-44a1-9d92-1ac46b1c818a"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6,
+          "ean": "5712580279022",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:09:59.000Z",
+          "newPrice": 4,
+          "originalPrice": 10,
+          "percentDiscount": 60,
+          "startTime": "2026-12-01T06:21:58.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "KERNERIGT RUGBRØD GAMLE MØLLE",
+          "ean": "5712877969254",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 10,
+          "ean": "5712580280417",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:25:21.000Z",
+          "newPrice": 10,
+          "originalPrice": 20,
+          "percentDiscount": 50,
+          "startTime": "2026-12-01T09:24:56.000Z",
+          "stock": 18,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Yoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Yoghurt"
+          },
+          "description": "YOGHURT TROPISK YOGGI",
+          "ean": "5711953172502",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/0b19e6f77e631bed0b383a219caad957"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 10.95,
+          "ean": "5712580280424",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:27:47.000Z",
+          "newPrice": 11,
+          "originalPrice": 21.95,
+          "percentDiscount": 49.89,
+          "startTime": "2026-12-01T09:27:23.000Z",
+          "stock": 36,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>A38, tykmælk & ymer",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Soured Milk"
+          },
+          "description": "A38 ØKO 1KG ARLA CULTURA",
+          "ean": "5760466870306",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/950733da79a4a77a10477bf2fbed3ae9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580276830",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:40:02.000Z",
+          "newPrice": 9,
+          "originalPrice": 16.95,
+          "percentDiscount": 46.9,
+          "startTime": "2026-11-29T12:55:34.000Z",
+          "stock": 7,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Pålægssalater>Skinkesalat",
+            "en": "Dairy And Cold Storage>Lunch Meats>Mayo Salads>Pork Mayo Salads"
+          },
+          "description": "SKINKESALAT NETTO",
+          "ean": "5712878896641",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      }
+    ],
+    "store": {
+      "id": "bb4e3258-5558-4a3f-a9be-e2cc09b7d9db",
+      "address": {
+        "city": "Allerød",
+        "country": "DK",
+        "extra": null,
+        "street": "Kongevejen 32",
+        "zip": "3450"
+      },
+      "brand": "netto",
+      "coordinates": [
+        12.3828636,
+        55.8680352
+      ],
+      "hours": [
+        {
+          "date": "2026-12-01",
+          "type": "store",
+          "open": "2026-12-01T07:00:00",
+          "close": "2026-12-01T22:00:00",
+          "closed": false,
+          "customerFlow": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.16,
+            0.24,
+            0.29,
+            0.21,
+            0.33,
+            0.33,
+            0.4,
+            0.49,
+            0.74,
+            0.74,
+            0.55,
+            0.38,
+            0.35,
+            0.29,
+            0.24,
+            0.01,
+            0
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "type": "store",
+          "open": "2026-12-02T07:00:00",
+          "close": "2026-12-02T22:00:00",
+          "closed": false,
+          "customerFlow": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.12,
+            0.29,
+            0.21,
+            0.23,
+            0.38,
+            0.3,
+            0.34,
+            0.45,
+            0.62,
+            0.65,
+            0.56,
+            0.38,
+            0.29,
+            0.25,
+            0.18,
+            0.01,
+            0
+          ]
+        }
+      ],
+      "name": "Netto Blovstrød",
+      "type": "Point"
+    }
+  },
+  {
+    "clearances": [
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 18.5,
+          "ean": "5712580942889",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:11:06.000Z",
+          "newPrice": 8,
+          "originalPrice": 26.5,
+          "percentDiscount": 69.81,
+          "startTime": "2026-11-30T16:10:46.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "PROTEINBRØD KOHBERG",
+          "ean": "5726866108500",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/ec6a45e8-cae0-40c3-af14-63ec6a4bb793"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 1.95,
+          "ean": "5712580942995",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:14:09.000Z",
+          "newPrice": 4,
+          "originalPrice": 5.95,
+          "percentDiscount": 32.77,
+          "startTime": "2026-11-30T16:13:51.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Solsikkerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Sun Flower Seeded Rye Breads"
+          },
+          "description": "SOLSIKKERUGBRØD GAMLE MØLLE",
+          "ean": "5701012408499",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/bad911a5-a712-4dcc-b4ac-eb3e7c9d5a65"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.5,
+          "ean": "5712580941356",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T12:02:54.000Z",
+          "newPrice": 12,
+          "originalPrice": 17.5,
+          "percentDiscount": 31.43,
+          "startTime": "2026-11-29T14:18:11.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Boller",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Light Dark Buns"
+          },
+          "description": "SOLSIKKESTYKKER GAMLE MØLLE",
+          "ean": "5712875381836",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/e4df6857c5aaf57a07c4cc2af4460977"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 12.95,
+          "ean": "5712580941448",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T13:07:27.000Z",
+          "newPrice": 13,
+          "originalPrice": 25.95,
+          "percentDiscount": 49.9,
+          "startTime": "2026-11-29T14:22:17.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Kernerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Seeded Rye Breads"
+          },
+          "description": "KERNEGROV SCHULSTAD",
+          "ean": "5701205002015",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/3b6ec812c6050437587f350be2e626c0"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 13.95,
+          "ean": "5712580940762",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T13:48:49.000Z",
+          "newPrice": 21,
+          "originalPrice": 34.95,
+          "percentDiscount": 39.91,
+          "startTime": "2026-11-29T13:34:33.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Koteletter, flæsk & schnitzler",
+            "en": "Meat Fish>Pork>Pork Chops Pork Schnitzels"
+          },
+          "description": "BBQ/HVIDL. KOT. VELSMAG",
+          "ean": "5712877670808",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c124ebc09b9378d4e395240c663eafd9"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.75,
+          "ean": "5712580941363",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:03:53.000Z",
+          "newPrice": 11,
+          "originalPrice": 13.75,
+          "percentDiscount": 20,
+          "startTime": "2026-11-29T14:18:49.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Solsikkerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Sun Flower Seeded Rye Breads"
+          },
+          "description": "DET GODE SOL RUGBRØD SCHULSTAD",
+          "ean": "5701205001582",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/9858b501-789c-4f4e-9889-281daf32df73"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.5,
+          "ean": "5712580942865",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T20:04:46.000Z",
+          "newPrice": 3,
+          "originalPrice": 7.5,
+          "percentDiscount": 60,
+          "startTime": "2026-11-30T16:10:09.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "BONDEBRØD GAMLE MØLLE",
+          "ean": "5712874821685",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/088f55571f1764dc64ad46580e13b57d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 14.95,
+          "ean": "5712580942353",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T15:35:21.000Z",
+          "newPrice": 20,
+          "originalPrice": 34.95,
+          "percentDiscount": 42.78,
+          "startTime": "2026-11-30T15:34:00.000Z",
+          "stock": 5,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Middagsretter",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Meals"
+          },
+          "description": "NUDELRET DC BRAND",
+          "ean": "5707196387223",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580940519",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T14:48:56.000Z",
+          "newPrice": 25,
+          "originalPrice": 31.95,
+          "percentDiscount": 21.75,
+          "startTime": "2026-11-29T13:19:53.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Middagsretter",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Meals"
+          },
+          "description": "TIKKA MASALA NÆMT",
+          "ean": "5712875896637",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/811bdf08673ac1ad84c973285600e5aa"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580942186",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T15:22:46.000Z",
+          "newPrice": 30,
+          "originalPrice": 37.95,
+          "percentDiscount": 20.95,
+          "startTime": "2026-11-30T15:22:10.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Måltidssalater",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Dinner Salads"
+          },
+          "description": "PESTO CHICKEN TPK",
+          "ean": "5713307002107",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/3c5bdb3a9febf689b30598291fbab88d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580942629",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T15:49:42.000Z",
+          "newPrice": 23,
+          "originalPrice": 29.95,
+          "percentDiscount": 23.21,
+          "startTime": "2026-11-30T15:49:03.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Kød & fisk>Grisekød>Hakket grisekød",
+            "en": "Meat Fish>Pork>Minced Pork"
+          },
+          "description": "HK. GRISEKØD 4-7% VELSMAG",
+          "ean": "5707196301632",
+          "image": null
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 16.75,
+          "ean": "5712580942872",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:10:53.000Z",
+          "newPrice": 8,
+          "originalPrice": 24.75,
+          "percentDiscount": 67.68,
+          "startTime": "2026-11-30T16:10:29.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "LINGON GROVA PÅGEN",
+          "ean": "5710405067922",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/e25f5c0a015fa2c6c9791015d2b4d321"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580942902",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:12:21.000Z",
+          "newPrice": 16,
+          "originalPrice": 20.95,
+          "percentDiscount": 23.63,
+          "startTime": "2026-11-30T16:11:46.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Hele brød",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Whole Breads"
+          },
+          "description": "SØDMÆLKSBRØD SCHULSTAD",
+          "ean": "5701205004873",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/9fe126b3273eab4e2517db191b5b7e2a"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 15.95,
+          "ean": "5712580942926",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:12:21.000Z",
+          "newPrice": 15,
+          "originalPrice": 30.95,
+          "percentDiscount": 51.53,
+          "startTime": "2026-11-30T16:11:58.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Toastbrød",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Toast Breads"
+          },
+          "description": "RUG LEVAIN SALLING PRINCIP",
+          "ean": "5712878118538",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.95,
+          "ean": "5712580942964",
+          "endTime": "2026-12-01T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:13:54.000Z",
+          "newPrice": 3,
+          "originalPrice": 5.95,
+          "percentDiscount": 49.58,
+          "startTime": "2026-11-30T16:13:22.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Andre rugbrød",
+            "en": "Bread And Cakes>Rye Breads>Other Rye Breads"
+          },
+          "description": "MØRKT RUGBRØD GAMLE MØLLE",
+          "ean": "5701012523789",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/7e7dc20b-ddc1-43a6-a6a8-39e9b753637e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.25,
+          "ean": "5712580943015",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:14:46.000Z",
+          "newPrice": 13,
+          "originalPrice": 16.25,
+          "percentDiscount": 20,
+          "startTime": "2026-11-30T16:14:25.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Lyst & groft brød>Boller",
+            "en": "Bread And Cakes>Light Breads Dark Breads>Light Dark Buns"
+          },
+          "description": "GULERODSBOLLER GAMLE MØLLE",
+          "ean": "5712874603953",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/a62ec22154da770a7412c5889a3ce8ed"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 12.5,
+          "ean": "5712580943060",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:17:33.000Z",
+          "newPrice": 14,
+          "originalPrice": 26.5,
+          "percentDiscount": 47.17,
+          "startTime": "2026-11-30T16:17:08.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Rugbrød>Solsikkerugbrød",
+            "en": "Bread And Cakes>Rye Breads>Sun Flower Seeded Rye Breads"
+          },
+          "description": "DET GODE SOL RUGBRØD SCHULSTAD",
+          "ean": "5701205001568",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/d70a98f5-599f-4599-94b2-0a6f4cbffbad"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4,
+          "ean": "5712580942544",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T16:49:51.000Z",
+          "newPrice": 16,
+          "originalPrice": 20,
+          "percentDiscount": 20,
+          "startTime": "2026-11-30T15:43:29.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "HK. GRIS/KALV 8-12% NETTO",
+          "ean": "5712878625876",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/133ad0deb8368410ce19cc412ac89b80"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2,
+          "ean": "5712580940410",
+          "endTime": "2027-01-27T22:59:59.000Z",
+          "lastUpdate": "2026-11-30T18:04:26.000Z",
+          "newPrice": 8,
+          "originalPrice": 10,
+          "percentDiscount": 20,
+          "startTime": "2026-11-29T11:29:19.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Kolde kaffedrikke & kakao",
+            "en": "Dairy And Cold Storage>Dairy>Cold Coffee Drinks Cacao"
+          },
+          "description": "SALTED CARAMEL BOLD",
+          "ean": "5745000625369",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c2b1bfb7e7258ab3a656414ed4a36482"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580942087",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T06:10:10.000Z",
+          "newPrice": 12,
+          "originalPrice": 19.95,
+          "percentDiscount": 39.85,
+          "startTime": "2026-11-30T15:19:47.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Dessert & snacks",
+            "en": "Dairy And Cold Storage>Dairy>Desserts Snacks"
+          },
+          "description": "CHIA BLÅBÆR THE PROTEIN KITCHEN",
+          "ean": "5713307002411",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/f742a1e15da90d39c9a4133fac913a28"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580942117",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T07:55:46.000Z",
+          "newPrice": 15,
+          "originalPrice": 22.95,
+          "percentDiscount": 34.64,
+          "startTime": "2026-11-30T15:20:44.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Sandwiches & wraps",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Sandwiches Wraps"
+          },
+          "description": "WRAP M/KYLLING NÆMT",
+          "ean": "5712875127984",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1ed1d34ff6dc7571ee7d47a72eedff34"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2,
+          "ean": "5712580943077",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:09:40.000Z",
+          "newPrice": 8,
+          "originalPrice": 10,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T08:09:12.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Personlig pleje>Helse & kosttilskud>Proteinbarer & -shakes>Proteinshakes",
+            "en": "Personal Care>Health Supplements>Protein Shakes Protein Bars>Protein Shake"
+          },
+          "description": "POUCH MANGO ARLA PROTEIN",
+          "ean": "8718166007635",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/74bceff913ee4d839d8cc0660b767f16"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11.5,
+          "ean": "5712580943510",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:06:29.000Z",
+          "newPrice": 10,
+          "originalPrice": 21.5,
+          "percentDiscount": 53.49,
+          "startTime": "2026-12-01T09:03:22.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Andet topping",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Other Toppings"
+          },
+          "description": "KYLLINGSTRIMLER NÆMT",
+          "ean": "5712877899926",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.95,
+          "ean": "5712580943084",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:11:42.000Z",
+          "newPrice": 9,
+          "originalPrice": 11.95,
+          "percentDiscount": 24.69,
+          "startTime": "2026-12-01T08:11:21.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Yoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Yoghurt"
+          },
+          "description": "YOGHURT JORDBÆR EGELYKKE",
+          "ean": "5712877904439",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/5dccad2c36497ede3ad92c98a9f62211"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 9,
+          "ean": "5712580943114",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:13:45.000Z",
+          "newPrice": 13,
+          "originalPrice": 22,
+          "percentDiscount": 40.91,
+          "startTime": "2026-12-01T08:13:15.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>A38, tykmælk & ymer",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Soured Milk"
+          },
+          "description": "A38 MILD HINDBÆR ARLA CULTURA",
+          "ean": "5760466961660",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/d8ab36309e0c3ced41fb9ef866a16820"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.45,
+          "ean": "5712580943138",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:16:37.000Z",
+          "newPrice": 13,
+          "originalPrice": 16.45,
+          "percentDiscount": 20.97,
+          "startTime": "2026-12-01T08:15:24.000Z",
+          "stock": 8,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Kærnemælk",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Buttermilk"
+          },
+          "description": "ØKO KÆRNEMÆLK LØGISMOSE",
+          "ean": "5710328002253",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1e842daad9e2953aa047c765ac75a12d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580943176",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:18:19.000Z",
+          "newPrice": 16,
+          "originalPrice": 20.95,
+          "percentDiscount": 23.63,
+          "startTime": "2026-12-01T08:17:29.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Yoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Yoghurt"
+          },
+          "description": "ØKO YOGHURT NATUREL LØGISMOSE",
+          "ean": "5710328002307",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/60910ad59877298f2dc925e11d43c833"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2,
+          "ean": "5712580943190",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:18:19.000Z",
+          "newPrice": 8,
+          "originalPrice": 10,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T08:17:47.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Drikke- & børneyoghurt",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Drinking Yoghurt Kids Yoghurt"
+          },
+          "description": "KEFIR MANGO ACTIVIA",
+          "ean": "7350000553208",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/b7abd2f66d29e442dc69317b7e49e253"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.95,
+          "ean": "5712580943206",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:20:32.000Z",
+          "newPrice": 13,
+          "originalPrice": 19.95,
+          "percentDiscount": 34.84,
+          "startTime": "2026-12-01T08:19:59.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Skyr",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Skyr"
+          },
+          "description": "SKYR SKOVBÆR LØGISMOSE",
+          "ean": "5713507103482",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.5,
+          "ean": "5712580943237",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:24:07.000Z",
+          "newPrice": 10,
+          "originalPrice": 13.5,
+          "percentDiscount": 25.93,
+          "startTime": "2026-12-01T08:23:25.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Mælk>Minimælk",
+            "en": "Dairy And Cold Storage>Dairy>Milk>Semiskimmed Milk"
+          },
+          "description": "MINIMÆLK 1L ESL NORA",
+          "ean": "5706911027352",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.25,
+          "ean": "5712580943244",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:24:07.000Z",
+          "newPrice": 11,
+          "originalPrice": 14.25,
+          "percentDiscount": 22.81,
+          "startTime": "2026-12-01T08:23:36.000Z",
+          "stock": 8,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>Creme fraiche & kvark",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Creme Fraiche Quark"
+          },
+          "description": "ØKO FRAICHE 9% LØGISMOSE",
+          "ean": "5713507059512",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943312",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:25:37.000Z",
+          "newPrice": 12,
+          "originalPrice": 15.95,
+          "percentDiscount": 24.76,
+          "startTime": "2026-12-01T08:29:35.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Fløde & flødeskum>Piskefløde",
+            "en": "Dairy And Cold Storage>Dairy>Cream Whipped Cream>Whipping Cream"
+          },
+          "description": "PISKEFLØDE 38% LØGISMOSE",
+          "ean": "5713507102881",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5,
+          "ean": "5712580943350",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:41:18.000Z",
+          "newPrice": 19,
+          "originalPrice": 24,
+          "percentDiscount": 20.83,
+          "startTime": "2026-12-01T08:40:48.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Drikkevarer>Juice & smoothies>Multifrugtjuice",
+            "en": "Beverages>Juice Smoothies>Multi Fruit Juices"
+          },
+          "description": "BERRY WINTER JUICE INNOCENT",
+          "ean": "5038862019002",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/e15c34290a7c641722b92020783f391e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.95,
+          "ean": "5712580943398",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:45:26.000Z",
+          "newPrice": 9,
+          "originalPrice": 11.95,
+          "percentDiscount": 24.69,
+          "startTime": "2026-12-01T08:45:02.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Ost>Mozzarella",
+            "en": "Dairy And Cold Storage>Dairy>Cheese>Mozarella"
+          },
+          "description": "MINI MOZZARELLA FELLINO",
+          "ean": "5712871209196",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/8e95eb85-9420-4305-86ea-9afc155f624d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.5,
+          "ean": "5712580943404",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:50:10.000Z",
+          "newPrice": 15,
+          "originalPrice": 19.5,
+          "percentDiscount": 23.08,
+          "startTime": "2026-12-01T08:49:43.000Z",
+          "stock": 8,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Ost>Skimmelost & brie",
+            "en": "Dairy And Cold Storage>Dairy>Cheese>Blue Cheese Brie"
+          },
+          "description": "BRIE 200G LA CAMPAGNA",
+          "ean": "5712875337871",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 17.95,
+          "ean": "5712580943411",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:52:42.000Z",
+          "newPrice": 19,
+          "originalPrice": 36.95,
+          "percentDiscount": 48.58,
+          "startTime": "2026-12-01T08:52:11.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Drikkevarer>Juice & smoothies>Appelsinjuice",
+            "en": "Beverages>Juice Smoothies>Orange Juices"
+          },
+          "description": "PRESSET APPELS. VALSØLILLE",
+          "ean": "5705010082194",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/586eeca67787af6475879dc0750d2033"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 13.95,
+          "ean": "5712580943428",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:55:09.000Z",
+          "newPrice": 19,
+          "originalPrice": 32.95,
+          "percentDiscount": 42.34,
+          "startTime": "2026-12-01T08:54:44.000Z",
+          "stock": 11,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Grisepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Pork Sausages"
+          },
+          "description": "GRILLPØLSER M/OST STEFF HOULBERG",
+          "ean": "5707196155464",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/ca65d29e07f79da0d30a7d816e3ec67b"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8,
+          "ean": "5712580943435",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:57:19.000Z",
+          "newPrice": 17,
+          "originalPrice": 25,
+          "percentDiscount": 32,
+          "startTime": "2026-12-01T08:56:48.000Z",
+          "stock": 34,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Grisepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Pork Sausages"
+          },
+          "description": "BAYERSKE PØLSER STEFF H.",
+          "ean": "5707196139242",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/336eb63eab8e9e4590a6a095dc939011"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7,
+          "ean": "5712580943442",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:59:47.000Z",
+          "newPrice": 28,
+          "originalPrice": 35,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T08:58:52.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Grisepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Pork Sausages"
+          },
+          "description": "GRILLPØLSER LANGELÆNDER",
+          "ean": "5704000516145",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580943459",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:59:47.000Z",
+          "newPrice": 20,
+          "originalPrice": 27.95,
+          "percentDiscount": 28.44,
+          "startTime": "2026-12-01T08:59:02.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Grisepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Pork Sausages"
+          },
+          "description": "HOTDOGPØLSER STEFF HOULBERG",
+          "ean": "5707196133561",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c75c4fb70ccb296eff1e6277b06d565f"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8,
+          "ean": "5712580943473",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:59:47.000Z",
+          "newPrice": 32,
+          "originalPrice": 40,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T08:59:21.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Kyllingepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Chicken Sausages"
+          },
+          "description": "KYLLINGEPØLSER ØGO",
+          "ean": "5708330005065",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8.95,
+          "ean": "5712580943466",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T08:59:47.000Z",
+          "newPrice": 31,
+          "originalPrice": 39.95,
+          "percentDiscount": 22.4,
+          "startTime": "2026-12-01T08:59:10.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Grisepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Pork Sausages"
+          },
+          "description": "WIENERPØLSER ØGO",
+          "ean": "5712876071231",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/2bd3cfac51fae51908bd90d12a6ba3b7"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.5,
+          "ean": "5712580943527",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:05:24.000Z",
+          "newPrice": 16,
+          "originalPrice": 21.5,
+          "percentDiscount": 25.58,
+          "startTime": "2026-12-01T09:03:36.000Z",
+          "stock": 7,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Tilberedt kylling",
+            "en": "Dairy And Cold Storage>Lunch Meats>Prepared Chicken"
+          },
+          "description": "KYL.STRIMLER NÆMT",
+          "ean": "5712877168565",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/7f3e80f7bd35a6103875e605366361f0"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.5,
+          "ean": "5712580943480",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:06:29.000Z",
+          "newPrice": 21,
+          "originalPrice": 27.5,
+          "percentDiscount": 23.64,
+          "startTime": "2026-12-01T09:02:56.000Z",
+          "stock": 7,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Pølser>Grisepølser",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Sausages>Pork Sausages"
+          },
+          "description": "PARTYPØLSER PØLSEMESTEREN",
+          "ean": "5712875552601",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/4e2a315071df461a480d2327265dbbac"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943497",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:06:29.000Z",
+          "newPrice": 7,
+          "originalPrice": 10.95,
+          "percentDiscount": 36.07,
+          "startTime": "2026-12-01T09:03:05.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Fersk dej & pandekager>Fersk dej",
+            "en": "Dairy And Cold Storage>Fresh Dough And Pancakes>fresh Dough"
+          },
+          "description": "PIZZADEJ NÆMT",
+          "ean": "5712877055179",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c974e10ff4e1c871dce5fdd7443c411d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6.5,
+          "ean": "5712580943503",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:06:29.000Z",
+          "newPrice": 16,
+          "originalPrice": 22.5,
+          "percentDiscount": 28.89,
+          "startTime": "2026-12-01T09:03:15.000Z",
+          "stock": 5,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Tilberedt kylling",
+            "en": "Dairy And Cold Storage>Lunch Meats>Prepared Chicken"
+          },
+          "description": "KRYDRET KYLLING NÆMT",
+          "ean": "5712878092470",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.95,
+          "ean": "5712580943534",
+          "endTime": "2026-12-07T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:12:13.000Z",
+          "newPrice": 9,
+          "originalPrice": 14.95,
+          "percentDiscount": 39.8,
+          "startTime": "2026-12-01T09:11:55.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Kødpølse",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Meat Sausage"
+          },
+          "description": "RØGET MEDISTER 3-STJERNET",
+          "ean": "5704080955858",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6,
+          "ean": "5712580943558",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:13:13.000Z",
+          "newPrice": 10,
+          "originalPrice": 16,
+          "percentDiscount": 37.5,
+          "startTime": "2026-12-01T09:12:31.000Z",
+          "stock": 13,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Kyllingepålæg",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Cold Cuts Chicken"
+          },
+          "description": "STEGT KYLLINGEBRYST MINIMUM",
+          "ean": "5712875648717",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 27.95,
+          "ean": "5712580943565",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:13:13.000Z",
+          "newPrice": 34,
+          "originalPrice": 61.95,
+          "percentDiscount": 45.12,
+          "startTime": "2026-12-01T09:12:39.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Tilberedt kylling",
+            "en": "Dairy And Cold Storage>Lunch Meats>Prepared Chicken"
+          },
+          "description": "KYL.STRIMLER NÆMT",
+          "ean": "5712877168589",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/efbf4ee37667173b7707983b4ec2c53d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.95,
+          "ean": "5712580943572",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:13:13.000Z",
+          "newPrice": 11,
+          "originalPrice": 13.95,
+          "percentDiscount": 21.15,
+          "startTime": "2026-12-01T09:12:50.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Skinke i tern & strimler",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Chopped Ham"
+          },
+          "description": "SKINKETERN NÆMT",
+          "ean": "5712878507110",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943589",
+          "endTime": "2026-12-07T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:13:27.000Z",
+          "newPrice": 13,
+          "originalPrice": 16.95,
+          "percentDiscount": 23.3,
+          "startTime": "2026-12-01T09:13:05.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Øvrigt pålæg",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Sliced Lunch Meats"
+          },
+          "description": "RØGET MØRBRAD SMAGEN AARHU",
+          "ean": "5705522022893",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5,
+          "ean": "5712580943596",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:13:46.000Z",
+          "newPrice": 11,
+          "originalPrice": 16,
+          "percentDiscount": 31.25,
+          "startTime": "2026-12-01T09:13:21.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Skinke",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Cold Cuts Ham"
+          },
+          "description": "BACH SCHINKE SMAGEN AF AARHUS",
+          "ean": "5712876120144",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/a9505a1dd47e7762dde568043c1a9183"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3,
+          "ean": "5712580943602",
+          "endTime": "2026-12-05T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:14:01.000Z",
+          "newPrice": 12,
+          "originalPrice": 15,
+          "percentDiscount": 20,
+          "startTime": "2026-12-01T09:13:34.000Z",
+          "stock": 6,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Bacon, pølser & toppings>Andet topping",
+            "en": "Dairy And Cold Storage>Bacon Sausages Toppings>Other Toppings"
+          },
+          "description": "KYLLINGETERN NÆMT",
+          "ean": "5712877655058",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/1098bd5dc4ca1389ccd1f21b42f4423e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5,
+          "ean": "5712580943640",
+          "endTime": "2026-12-07T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:20:55.000Z",
+          "newPrice": 12,
+          "originalPrice": 17,
+          "percentDiscount": 29.41,
+          "startTime": "2026-12-01T09:20:32.000Z",
+          "stock": 7,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Roastbeef",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Roastbeef"
+          },
+          "description": "ROASTBEEF EGELYKKE",
+          "ean": "5712875801112",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/d1f24def2ed9818e3347202f4991f99f"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.25,
+          "ean": "5712580943626",
+          "endTime": "2026-12-07T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:20:55.000Z",
+          "newPrice": 13,
+          "originalPrice": 17.25,
+          "percentDiscount": 24.64,
+          "startTime": "2026-12-01T09:20:13.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Saltkød",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Corned Beef"
+          },
+          "description": "SALTKØD EGELYKKE",
+          "ean": "5712877590366",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.5,
+          "ean": "5712580943633",
+          "endTime": "2026-12-07T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:20:55.000Z",
+          "newPrice": 12,
+          "originalPrice": 16.5,
+          "percentDiscount": 27.27,
+          "startTime": "2026-12-01T09:20:22.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Øvrigt pålæg",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Sliced Lunch Meats"
+          },
+          "description": "RØGET FILET EGELYKKE",
+          "ean": "5712878281454",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4,
+          "ean": "5712580943619",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:20:55.000Z",
+          "newPrice": 6,
+          "originalPrice": 10,
+          "percentDiscount": 40,
+          "startTime": "2026-12-01T09:20:04.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Skinke",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Cold Cuts Ham"
+          },
+          "description": "SKINKE BATURRØG FAM. JACOBS.",
+          "ean": "7350046677012",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580943688",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T10:25:50.000Z",
+          "newPrice": 9,
+          "originalPrice": 13.95,
+          "percentDiscount": 35.48,
+          "startTime": "2026-12-01T09:27:01.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "GROVHK. POSTEJ STRYHNS",
+          "ean": "5704000001023",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.65,
+          "ean": "5712580943657",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:27:50.000Z",
+          "newPrice": 16,
+          "originalPrice": 23.65,
+          "percentDiscount": 32.35,
+          "startTime": "2026-12-01T09:26:27.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "GROVHAK. LET POSTEJ STRYHNS",
+          "ean": "5704000502315",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 6,
+          "ean": "5712580943701",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:27:50.000Z",
+          "newPrice": 18,
+          "originalPrice": 24,
+          "percentDiscount": 25,
+          "startTime": "2026-12-01T09:27:23.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "JULEPOSTEJ BACO STRYHNS",
+          "ean": "5704000502513",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/71d2851dfbcf6fca333163bf6bf4e00d"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 2.95,
+          "ean": "5712580943664",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:27:50.000Z",
+          "newPrice": 11,
+          "originalPrice": 13.95,
+          "percentDiscount": 21.15,
+          "startTime": "2026-12-01T09:26:38.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "GROVHAK. LEVERPOSTEJ EGELYKKE",
+          "ean": "5707196210323",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c25cf9e4ee5c66279f50baa784b5cde2"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 8.5,
+          "ean": "5712580943695",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:27:50.000Z",
+          "newPrice": 11,
+          "originalPrice": 19.5,
+          "percentDiscount": 43.59,
+          "startTime": "2026-12-01T09:27:12.000Z",
+          "stock": 9,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "GROVHAK. LEVERPOSTEJ BORNHOLMERSLAGTEREN",
+          "ean": "5710607000963",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/c9a75ff16770397eaadd38e56d8b5b43"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943718",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:29:57.000Z",
+          "newPrice": 6,
+          "originalPrice": 9.95,
+          "percentDiscount": 39.7,
+          "startTime": "2026-12-01T09:29:37.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "GROVHAK. LEVERPOSTEJ BORNHOLMERSLAGTEREN",
+          "ean": "5710607000956",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943732",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:30:41.000Z",
+          "newPrice": 10,
+          "originalPrice": 13.95,
+          "percentDiscount": 28.32,
+          "startTime": "2026-12-01T09:30:09.000Z",
+          "stock": 14,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "FRANSK POSTEJ STRYHNS",
+          "ean": "5704000000729",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943756",
+          "endTime": "2026-12-08T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:31:41.000Z",
+          "newPrice": 10,
+          "originalPrice": 13.95,
+          "percentDiscount": 28.32,
+          "startTime": "2026-12-01T09:31:11.000Z",
+          "stock": 11,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Leverpostej & paté",
+            "en": "Dairy And Cold Storage>Lunch Meats>Liver Paste Patee"
+          },
+          "description": "FRANSK LEVERPOSTEJ STRYHNS",
+          "ean": "5704000502476",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/f70287473e20a003b8feb10539354275"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580943763",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:31:57.000Z",
+          "newPrice": 15,
+          "originalPrice": 19.95,
+          "percentDiscount": 24.81,
+          "startTime": "2026-12-01T09:31:25.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Plantebaseret pålæg",
+            "en": "Dairy And Cold Storage>Lunch Meats>Plant Based Toppings"
+          },
+          "description": "PLANTEPOSTEJ HANEGAL",
+          "ean": "5709760086471",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/d9b1acb4-4199-49c0-976d-8bc3dfc40e29"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 3.95,
+          "ean": "5712580943794",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:38:35.000Z",
+          "newPrice": 13,
+          "originalPrice": 16.95,
+          "percentDiscount": 23.3,
+          "startTime": "2026-12-01T09:37:45.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Pesto & hummus",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Pesto Hummus"
+          },
+          "description": "GRØN PESTO LA CAMPAGNA",
+          "ean": "5712873669929",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/70e7ea5c0df17720b171ccc4ccd34006"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 11.95,
+          "ean": "5712580943817",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:38:35.000Z",
+          "newPrice": 8,
+          "originalPrice": 19.95,
+          "percentDiscount": 59.9,
+          "startTime": "2026-12-01T09:38:01.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Pesto & hummus",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Pesto Hummus"
+          },
+          "description": "TRIO HUMMUS LA CAMPAGNA",
+          "ean": "5712876159991",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/049828bd1c094e95c6d6fadf786d4c34"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580943787",
+          "endTime": "2026-12-04T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:38:35.000Z",
+          "newPrice": 15,
+          "originalPrice": 19.95,
+          "percentDiscount": 24.81,
+          "startTime": "2026-12-01T09:37:35.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Oliven & andet tilbehør",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Olives Other Attachments"
+          },
+          "description": "GRØNNE PEBER/OST NETTO",
+          "ean": "5712878977906",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 5.95,
+          "ean": "5712580943800",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:38:35.000Z",
+          "newPrice": 11,
+          "originalPrice": 16.95,
+          "percentDiscount": 35.1,
+          "startTime": "2026-12-01T09:37:55.000Z",
+          "stock": 3,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Pesto & hummus",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Pesto Hummus"
+          },
+          "description": "PERSILLE PESTO LA CAMPAGNA",
+          "ean": "5715775000791",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4.95,
+          "ean": "5712580943770",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:38:35.000Z",
+          "newPrice": 15,
+          "originalPrice": 19.95,
+          "percentDiscount": 24.81,
+          "startTime": "2026-12-01T09:37:26.000Z",
+          "stock": 2,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Tapas & specialiteter>Oliven & andet tilbehør",
+            "en": "Dairy And Cold Storage>Tapas Specialities>Olives Other Attachments"
+          },
+          "description": "TZATZIKI LA CAMPAGNA",
+          "ean": "5715775001590",
+          "image": null
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 10,
+          "ean": "5712580943121",
+          "endTime": "2026-12-06T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T09:40:37.000Z",
+          "newPrice": 12,
+          "originalPrice": 22,
+          "percentDiscount": 45.45,
+          "startTime": "2026-12-01T08:14:16.000Z",
+          "stock": 9,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Mejeri>Yoghurt & syrnede mælkeprodukter>A38, tykmælk & ymer",
+            "en": "Dairy And Cold Storage>Dairy>Yoghurt Soured Milk Products>Soured Milk"
+          },
+          "description": "A38 NATURAL 1KG ARLA CULTURA",
+          "ean": "5700426219097",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/aa22021ac6a182c3c2d61b8ed35d681e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7,
+          "ean": "5712580944005",
+          "endTime": "2026-12-02T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T10:09:13.000Z",
+          "newPrice": 10,
+          "originalPrice": 17,
+          "percentDiscount": 41.18,
+          "startTime": "2026-12-01T10:08:26.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Brød & kager>Kiks & knækbrød>Kiks>Riskiks & majskiks",
+            "en": "Bread And Cakes>Crackers Crisp Bread>Crackers>Rice Crackers Corn Crackers"
+          },
+          "description": "MAJS KAGER FINTON'S",
+          "ean": "5712876718563",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4,
+          "ean": "5712580944104",
+          "endTime": "2027-01-29T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T10:25:36.000Z",
+          "newPrice": 14,
+          "originalPrice": 18,
+          "percentDiscount": 22.22,
+          "startTime": "2026-12-01T10:25:10.000Z",
+          "stock": 4,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Pålæg>Kødpålæg>Spegepølse",
+            "en": "Dairy And Cold Storage>Lunch Meats>Meat>Salami"
+          },
+          "description": "STICKS SPICY GØL",
+          "ean": "5712871002698",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/8422a451-7880-4d9d-8551-78eddc57986e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 7.95,
+          "ean": "5712580942100",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T10:25:50.000Z",
+          "newPrice": 15,
+          "originalPrice": 22.95,
+          "percentDiscount": 34.64,
+          "startTime": "2026-11-30T15:20:24.000Z",
+          "stock": 1,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {
+            "da": "Mejeri & køl>Færdigretter på køl>Sandwiches & wraps",
+            "en": "Dairy And Cold Storage>Ready To Eat Meals>Sandwiches Wraps"
+          },
+          "description": "WRAP M/KYLLING/KARRY NÆMT",
+          "ean": "5712874436490",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/60d42573-cd6f-451f-9689-1a379726292e"
+        }
+      },
+      {
+        "offer": {
+          "currency": "DKK",
+          "discount": 4,
+          "ean": "5712580942421",
+          "endTime": "2026-12-03T22:59:59.000Z",
+          "lastUpdate": "2026-12-01T10:25:50.000Z",
+          "newPrice": 16,
+          "originalPrice": 20,
+          "percentDiscount": 20,
+          "startTime": "2026-11-30T15:35:01.000Z",
+          "stock": 17,
+          "stockUnit": "each"
+        },
+        "product": {
+          "categories": {},
+          "description": "JULEMEDISTER NETTO",
+          "ean": "5712878796286",
+          "image": "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/05d519bf501e56ab9da291c238dee57d"
+        }
+      }
+    ],
+    "store": {
+      "id": "f23e6a78-f020-47d4-96cc-3dce82af7bc3",
+      "address": {
+        "city": "Allerød",
+        "country": "DK",
+        "extra": null,
+        "street": "Allerød Stationsvej 11",
+        "zip": "3450"
+      },
+      "brand": "netto",
+      "coordinates": [
+        12.3555224,
+        55.8713499
+      ],
+      "hours": [
+        {
+          "date": "2026-12-01",
+          "type": "store",
+          "open": "2026-12-01T07:00:00",
+          "close": "2026-12-01T22:00:00",
+          "closed": false,
+          "customerFlow": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.25,
+            0.28,
+            0.27,
+            0.33,
+            0.52,
+            0.54,
+            0.55,
+            0.58,
+            0.67,
+            0.79,
+            0.66,
+            0.42,
+            0.31,
+            0.24,
+            0.21,
+            0.01,
+            0
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "type": "store",
+          "open": "2026-12-02T07:00:00",
+          "close": "2026-12-02T22:00:00",
+          "closed": false,
+          "customerFlow": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.25,
+            0.27,
+            0.27,
+            0.33,
+            0.49,
+            0.45,
+            0.47,
+            0.55,
+            0.67,
+            0.71,
+            0.67,
+            0.39,
+            0.33,
+            0.3,
+            0.22,
+            0.01,
+            0
+          ]
+        }
+      ],
+      "name": "Netto Allerød, Stationsvej",
+      "type": "Point"
+    }
+  }
+]
