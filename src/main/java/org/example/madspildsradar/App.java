@@ -1,11 +1,14 @@
 package org.example.madspildsradar;
 
+import com.gluonhq.charm.glisten.control.Icon;
+import com.gluonhq.charm.glisten.visual.Swatch;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.net.URL;
 
 public class App extends Application {
 
@@ -15,11 +18,25 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader loader = new FXMLLoader(App.class.getResource("main-view.fxml"));
-        Scene scene = new Scene(loader.load(), 640, 400);
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("HomeScreen.fxml"));
+        Scene scene = new Scene(loader.load());
+
+        // Gluon controls (Icon, BottomNavigation, ...) are styled by Glisten's
+        // stylesheet, which also loads the Material Design icon font. In a Gluon
+        // Mobile app AppManager adds it; in plain JavaFX we add it ourselves.
+        scene.getStylesheets().add(glistenStylesheet());
+        Swatch.GREEN.assignTo(scene);
+
         stage.setTitle("MadspildsRadar");
         stage.setScene(scene);
         stage.show();
     }
 
+    // glisten.css sits in a package of Glisten's module that isn't open to us, so
+    // Icon.class.getResource("glisten.css") returns null. Point at the file inside
+    // Glisten's jar instead; its relative font URLs then resolve from the same jar.
+    private static String glistenStylesheet() {
+        URL glistenJar = Icon.class.getProtectionDomain().getCodeSource().getLocation();
+        return "jar:" + glistenJar.toExternalForm() + "!/com/gluonhq/charm/glisten/control/glisten.css";
+    }
 }

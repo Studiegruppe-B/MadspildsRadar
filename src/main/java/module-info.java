@@ -1,6 +1,14 @@
 module org.example.madspildsradar {
     requires javafx.controls;
     requires javafx.fxml;
+    requires com.gluonhq.charm.glisten;
+    requires com.gluonhq.attach.util;
+    requires com.gluonhq.attach.display;
+    requires com.gluonhq.attach.lifecycle;
+    requires com.gluonhq.attach.statusbar;
+    requires com.gluonhq.attach.storage;
+    requires com.gluonhq.attach.device;
+    requires org.controlsfx.controls;
     requires java.sql;
     requires org.xerial.sqlitejdbc;
 
