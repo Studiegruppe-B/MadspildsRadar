@@ -1,45 +1,76 @@
 package util;
 
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
 
+import java.io.IOException;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
 import java.util.ArrayList;
 import java.util.List;
 
-public class FakeSource implements StoreSource {
-    private static final List<StoreData> STORES = List.of(
-            new StoreData("netto-1", "Netto Lindebakken", "Allerød", "Lindebakken 2", 3450, List.of(
-                    clearance("5700000000001", "Letmælk 1L",                12.95, "Date1"),
-                    clearance("5700000000008", "Hakket oksekød 8-12% 500g", 49.95, "Date1"),
-                    clearance("5700000000008", "Laksefilet 250g",           54.00, "Date1"),
-                    clearance("5700000000007", "Græsk yoghurt 10% 1kg",     20.00, "Date1")
-            )),
-            new StoreData("netto-2", "Netto Kongevejen", "Allerød", "Kongevejen 14", 3450, List.of(
-                    clearance("5700000000001", "Letmælk 1L",                12.95, "Date1"),
-                    clearance("5700000000007", "Græsk yoghurt 10% 1kg",     32.00, "Date1")
-            )),
-            new StoreData("foetex-1", "føtex Allerød", "Allerød", "Allerød Stationsvej 5", 3450, List.of(
-                    clearance("5700000000006", "Kyllingebryst 400g",        45.00, "Date1"),
-                    clearance("5799999999999", "Frikadeller 8 stk",         39.95, "Date1")
-            )),
-            new StoreData("netto-3", "Netto Hillerød", "Hillerød", "Slotsgade 8", 3400, List.of(
-                    clearance("5700000000003", "Smør 250g",                 24.95, "Date1")
-            ))
-    );
+public class FakeSource implements StoreSource{
 
+    private static final String API_URL = "https://raw.githubusercontent.com/Studiegruppe-B/MadspildsRadar/refs/heads/development/data/response.json";
+    private final HttpClient client = HttpClient.newHttpClient();
+    private final ObjectMapper mapper = new ObjectMapper();
 
+    private String fetch(String url) throws IOException, InterruptedException {
+        HttpRequest request = HttpRequest.newBuilder(URI.create(API_URL)).GET().build();
+        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+
+        if (response.statusCode() != 200) {
+            throw new IOException("Request failed with status " + response.statusCode() + ": " + url);
+        }
+
+        return response.body();
+    }
+
+    private ClearanceData toClearanceData(JsonNode clearance) {
+        JsonNode offer = clearance.path("offer");
+        JsonNode product = clearance.path("product");
+
+        return new ClearanceData(product.path("ean").asText(),
+                product.path("description").asText(),
+                offer.path("newPrice").asDouble(),
+                product.path("image").asText(),
+                offer.path("endTime").asText()
+        );
+    }
 
     @Override
     public List<StoreData> fetchStores(int zip) {
-        List<StoreData> storeData = new ArrayList<>();
+        List<StoreData> stores = new ArrayList<>();
 
-        for (StoreData d : STORES) {
-            if (d.zip() == zip) {
-                storeData.add(d);
+
+        try {
+            String jsonBody = fetch(API_URL); // Get JSON body from API_URL
+
+            JsonNode root = mapper.readTree(jsonBody);
+            for (JsonNode entry : root) {
+                JsonNode store = entry.path("store");
+                JsonNode address = entry.path("address");
+
+                List<ClearanceData> clearances = new ArrayList<>();
+                for (JsonNode clearance : entry.path("clearances")) {
+                    clearances.add(toClearanceData(clearance));
+                }
+
+                stores.add(new StoreData(
+                        store.path("id").asText(),
+                        store.path("name").asText(),
+                        address.path("city").asText(),
+                        address.path("street").asText(),
+                        address.path("zip").asInt(),
+                        clearances
+                ));
             }
+        } catch (IOException | InterruptedException e) {
+            System.out.println(e);
         }
-        return storeData;
-    }
 
-    private static ClearanceData clearance(String ean, String description, double price, String date) {
-        return new ClearanceData(ean, description, price, "https://example.com/img/" + ean + ".jpg", date);
+        return stores;
     }
 }
