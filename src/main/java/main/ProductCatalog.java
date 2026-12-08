@@ -1,5 +1,7 @@
 package main;
 
+import util.DataRepository;
+
 import java.util.*;
 
 public class ProductCatalog {
@@ -12,6 +14,13 @@ public class ProductCatalog {
 
     public Product getOrCreate(String ean, String description, String imageUrl) {
         return byEan.computeIfAbsent(ean, e -> new Product(e, description, imageUrl));
+    }
+    public Product getOrCreate(DataRepository dataRepository, String ean, String description, String imageUrl) {
+        return byEan.computeIfAbsent(ean, (e) -> {
+            Product product = new Product(e, description, imageUrl);
+            dataRepository.saveProduct(product);
+            return new Product(e, description, imageUrl);
+        });
     }
 
     public void addAll(List<Product> products) {

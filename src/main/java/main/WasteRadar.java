@@ -17,7 +17,6 @@ public class WasteRadar  {
 
     public void load() {
         // Order is very important! Otherwise, offers don't get a product reference
-
         loadProducts();
         loadStores();
     }
@@ -35,7 +34,7 @@ public class WasteRadar  {
             stores.put(storeId, store);
 
             for (ClearanceData oData : sData.offers()) { // Create an offer, and attach a product if absent (else create a new product).
-                store.addOffer(new Offer(oData.ean(), oData.price(), oData.date(), productCatalog.getOrCreate(oData.ean(), oData.description(), oData.imageUrl()), store));
+                store.addOffer(new Offer(oData.ean(), oData.price(), oData.date(), productCatalog.getOrCreate(dataRepository, oData.ean(), oData.description(), oData.imageUrl()), store));
             }
         }
     }

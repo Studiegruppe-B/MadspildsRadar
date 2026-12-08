@@ -16,12 +16,9 @@ class SQLRepositoryTest {
         for (Product p : wasteRadar.getProductCatalog().all()) {
             System.out.println(p.getDescription());
         }
-
         for (Store s : wasteRadar.getStores().values()) {
-            System.out.println(s.getName());
             for (Offer o : s.getOffers()) {
-                System.out.println(o.getEan());
-                System.out.println(o.getProduct().getImageUrl() + " " + o.getProduct().getDescription() + " " + o.getprice());
+                System.out.println(o.getEan() + " " + o.getProduct().getDescription() + " " + o.getprice());
             }
         }
     }

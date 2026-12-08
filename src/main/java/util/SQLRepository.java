@@ -13,8 +13,20 @@ public class SQLRepository implements DataRepository {
     public static final String DATABASE_URL = "jdbc:sqlite:ProductRepository.sqlite";
 
     @Override
-    public void saveProducts(Map<String, Product> productsByEan) {
+    public void saveProduct(Product product) {
+        String statement = "INSERT OR REPLACE INTO Products (product_ean, image_url, description) VALUES (?, ?, ?) ";
 
+        try (DBConnector connector = new DBConnector()) {
+            connector.connect(DATABASE_URL);
+            try (PreparedStatement ps = connector.getConnection().prepareStatement(statement)) {
+                ps.setString(1, product.getEan());
+                ps.setString(2, product.getImageUrl());
+                ps.setString(3, product.getDescription());
+                ps.executeUpdate();
+            }
+        } catch (SQLException e) {
+            throw new RuntimeException("Could not save product", e);
+        }
     }
 
     @Override
