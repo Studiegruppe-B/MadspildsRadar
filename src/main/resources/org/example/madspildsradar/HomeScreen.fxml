@@ -8,9 +8,9 @@
 <?import javafx.scene.layout.HBox?>
 <?import org.controlsfx.control.GridView?>
 
-<BorderPane stylesheets="@ olive.css" prefHeight="600.0" prefWidth="335.0"
+<BorderPane stylesheets="@olive.css" prefHeight="600" prefWidth="335"
       xmlns="http://javafx.com/javafx/27.0.1" xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="org.example.madspildsradar.HomeController">
+      fx:controller="org.example.madspildsradar.MainController">
     <center>
         <AnchorPane prefHeight="200.0" prefWidth="200.0">
             <children>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.BottomNavigationButton?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane stylesheets="@olive.css"
+            maxHeight="-Infinity"
+            maxWidth="-Infinity"
+            minHeight="-Infinity"
+            minWidth="-Infinity"
+            prefHeight="600.0"
+            prefWidth="335.0"
+            xmlns="http://javafx.com/javafx/27.0.1.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.madspildsradar.MainController">
+    <children>
+        <Label layoutX="72.0" layoutY="14.0" text="WasteRadar">
+            <font>
+                <Font size="36.0" />
+            </font>
+        </Label>
+        <Label layoutX="113.0" layoutY="68.0" text="Combat Food Waste" />
+        <ComboBox fx:id="tekstField" editable="true" layoutX="92.0" layoutY="300.0" prefWidth="150.0" promptText="Postnummer" visibleRowCount="15" />
+        <BottomNavigationButton fx:id="continueButton" layoutX="92.0" layoutY="500.0" onAction="#onContinueButtonClick" prefHeight="35.0" prefWidth="150.0" text="Continue" />
+        <ImageView fx:id="logoView" fitHeight="130.0" fitWidth="130.0" layoutX="102.0" layoutY="126.0" pickOnBounds="true" preserveRatio="true" />
+    </children>
+</AnchorPane>

@@ -16,9 +16,17 @@ public class App extends Application {
         launch(args);
     }
 
+
+    public static Stage stage;
+
+    public static Stage getStage(){
+        return stage;
+    }
+
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader loader = new FXMLLoader(App.class.getResource("HomeScreen.fxml"));
+        this.stage = stage;
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 
         // Gluon controls (Icon, BottomNavigation, ...) are styled by Glisten's
