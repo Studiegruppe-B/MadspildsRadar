@@ -34,11 +34,10 @@ public class WasteRadar  {
             stores.put(storeId, store);
 
             for (ClearanceData oData : sData.offers()) { // Create an offer, and attach a product if absent (else create a new product).
-                store.addOffer(new Offer(oData.ean(), oData.price(), oData.date(), productCatalog.getOrCreate(dataRepository, oData.ean(), oData.description(), oData.imageUrl()), store));
+                store.addOffer(new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), productCatalog.getOrCreate(dataRepository, oData.productEan(), oData.description(), oData.imageUrl()), store));
             }
         }
     }
-
 
     public User getUser() {
         return user;
