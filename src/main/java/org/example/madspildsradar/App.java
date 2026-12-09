@@ -5,6 +5,7 @@ import com.gluonhq.charm.glisten.visual.Swatch;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
+import javafx.scene.image.Image;
 import javafx.stage.Stage;
 import main.WasteRadar;
 
@@ -20,6 +21,8 @@ public class App extends Application {
     public static Stage stage;
 
     public static WasteRadar wasteRadar;
+    public static Image DEFAULT_IMAGE = new Image("https://github.com/Studiegruppe-B/MadspildsRadar/blob/development/data/No_Image.png?raw=true", 80, 80, true, true ,true);
+
 
     @Override
     public void start(Stage stage) throws IOException {
