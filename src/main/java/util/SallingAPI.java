@@ -38,7 +38,7 @@ public class SallingAPI implements StoreSource {
         return response.body();
     }
 
-    // Oversætter Sallings HTTP-statuskoder til beskeder, man kan handle på.
+    // metode til at se hvilken form for fejl det er man modtager i fremtiden, internet/server/ikke flere tokens osv.
     private String errorMessage(int status) {
         return switch (status) {
             case 401 -> "Salling API afviste din SALLING_TOKEN (401). Tjek at nøglen er rigtig og ikke slettet på developer.sallinggroup.com.";
