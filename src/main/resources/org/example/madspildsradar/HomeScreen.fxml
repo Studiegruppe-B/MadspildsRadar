@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.Icon?>
+<?import com.gluonhq.charm.glisten.mvc.View?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+
+
+<View stylesheets = "@olive.css"
+      maxHeight="-Infinity"
+      maxWidth="-Infinity"
+      minHeight="-Infinity"
+      minWidth="-Infinity"
+      prefHeight="600.0"
+      prefWidth="335.0"
+      xmlns="http://javafx.com/javafx/27.0.1.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.madspildsradar.HomeScreenController">
+
+    <center>
+        <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+            <children>
+                <HBox alignment="CENTER" layoutY="14.0" prefHeight="50.0" prefWidth="335.0" spacing="100.0">
+                    <children>
+                        <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
+                        <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
+                        <Icon fx:id="exitButton" content="EXIT_TO_APP" onMouseClicked="#onExitButtonClick" />
+                    </children>
+                </HBox>
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="1.0" layoutY="79.0" prefHeight="521.0" prefWidth="335.0" >
+                    <content>
+                        <FlowPane fx:id="offerFlowPane" orientation="VERTICAL" prefHeight="530.0" prefWidth="320.0" rowValignment="TOP" />
+                    </content>
+                </ScrollPane>
+            </children>
+        </AnchorPane>
+    </center>
+</View>

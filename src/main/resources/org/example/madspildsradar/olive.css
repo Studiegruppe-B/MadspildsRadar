@@ -1,0 +1,224 @@
+/* Dark Olive â€” JavaFX Desktop / Modena; no external libraries */
+.root {
+    -olive-dark: #181C14;
+    -olive-charcoal: #3C3D37;
+    -olive-sage: #697565;
+    -olive-cream: #ECDFCC;
+    -fx-base: -olive-charcoal;
+    -fx-control-inner-background: -olive-charcoal;
+    -fx-control-inner-background-alt: -olive-charcoal;
+    -fx-selection-bar: -olive-sage;
+    -fx-selection-bar-non-focused: -olive-sage;
+    -fx-background: -olive-dark;
+    -fx-accent: -olive-sage;
+    -fx-focus-color: -olive-sage;
+    -fx-faint-focus-color: transparent;
+    -fx-text-base-color: -olive-cream;
+    -fx-text-background-color: -olive-cream;
+    -fx-dark-text-color: -olive-cream;
+    -fx-mid-text-color: -olive-cream;
+    -fx-light-text-color: -olive-cream;
+    -fx-background-color: -olive-dark;
+}
+.label, .check-box, .radio-button, .hyperlink, .menu-item, .list-cell, .table-cell, .tree-cell, .titled-pane {
+    -fx-text-fill: -olive-cream;
+}
+
+.button, .toggle-button, .menu-button, .split-menu-button, .split-menu-button > .label, .split-menu-button > .arrow-button {
+    -fx-background-color: -olive-sage;
+    -fx-text-fill: -olive-cream;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+}
+.button:hover, .toggle-button:hover, .menu-button:hover { -fx-background-color: derive(-olive-sage, 8%); }
+.button:pressed, .toggle-button:selected, .menu-button:showing { -fx-background-color: derive(-olive-sage, -12%); }
+.text-input, .combo-box, .choice-box, .date-picker, .spinner {
+    -fx-background-color: -olive-charcoal;
+    -fx-text-fill: -olive-cream;
+    -fx-prompt-text-fill: -olive-cream;
+    -fx-highlight-fill: -olive-sage;
+    -fx-highlight-text-fill: -olive-cream;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: -olive-sage;
+}
+.text-area .content, .text-area .viewport, .combo-box:editable > .text-field, .date-picker > .text-field, .spinner > .text-field { -fx-background-color: -olive-charcoal; }
+.combo-box > .list-cell, .combo-box-popup .list-cell, .choice-box > .label { -fx-background-color: -olive-charcoal; -fx-text-fill: -olive-cream; }
+.combo-box-popup .list-view, .context-menu { -fx-background-color: -olive-charcoal; }
+.combo-box-popup .list-cell:hover, .combo-box-popup .list-cell:selected, .menu-item:focused { -fx-background-color: -olive-sage; -fx-text-fill: -olive-cream; }
+.combo-box .arrow, .choice-box .arrow, .menu-button .arrow { -fx-background-color: -olive-cream; }
+.text-input:focused, .combo-box:focused { -fx-border-color: -olive-cream; }
+.tool-bar, .menu-bar { -fx-background-color: -olive-charcoal; }
+/* Optional background classes */
+.bg-dark { -fx-background-color: -olive-dark; }
+.bg-charcoal { -fx-background-color: -olive-charcoal; }
+.bg-sage { -fx-background-color: -olive-sage; }
+.bg-cream { -fx-background-color: -olive-cream; }
+.text-cream { -fx-text-fill: -olive-cream; }
+.button.primary-button, .button.secondary-button, .button.outline-button { -fx-background-color: -olive-sage; -fx-text-fill: -olive-cream; }
+
+/* Charts: translucent backgrounds, opaque data and labels */
+.chart { -fx-background-color: rgba(60,61,55,0.50); -fx-background-radius: 8; -fx-padding: 12; }
+.chart-content { -fx-background-color: transparent; }
+.chart-plot-background { -fx-background-color: rgba(24,28,20,0.45); }
+.chart-title, .axis-label, .chart-legend-item, .chart-pie-label { -fx-text-fill: -olive-cream; -fx-fill: -olive-cream; }
+.axis { -fx-tick-label-fill: -olive-cream; }
+.axis-tick-mark, .axis-minor-tick-mark, .chart-pie-label-line { -fx-stroke: rgba(236,223,204,0.35); }
+.chart-horizontal-grid-lines, .chart-vertical-grid-lines { -fx-stroke: rgba(236,223,204,0.15); }
+.chart-horizontal-zero-line, .chart-vertical-zero-line { -fx-stroke: rgba(236,223,204,0.40); }
+.chart-alternative-row-fill, .chart-alternative-column-fill { -fx-fill: transparent; -fx-stroke: transparent; }
+.chart-legend { -fx-background-color: transparent; }
+.chart-series-line, .chart-series-area-line { -fx-stroke-width: 2.5px; }
+.chart-line-symbol { -fx-padding: 4px; }
+
+/* Series 1 */
+.default-color0.chart-series-line, .default-color0.chart-series-area-line { -fx-stroke: #A8B99A; }
+.default-color0.chart-line-symbol { -fx-background-color: #A8B99A, -olive-dark; }
+.default-color0.chart-area-symbol, .default-color0.chart-symbol, .default-color0.chart-bar, .default-color0.chart-legend-item-symbol { -fx-background-color: #A8B99A; }
+.default-color0.chart-series-area-fill { -fx-fill: rgba(168,185,154,0.22); }
+.default-color0.chart-pie { -fx-pie-color: #A8B99A; -fx-background-color: #A8B99A; -fx-border-color: transparent; }
+.default-color0.chart-bubble { -fx-bubble-fill: rgba(168,185,154,0.22); -fx-background-color: rgba(168,185,154,0.22), rgba(168,185,154,0.22); }
+
+/* Series 2 */
+.default-color1.chart-series-line, .default-color1.chart-series-area-line { -fx-stroke: #D5B58D; }
+.default-color1.chart-line-symbol { -fx-background-color: #D5B58D, -olive-dark; }
+.default-color1.chart-area-symbol, .default-color1.chart-symbol, .default-color1.chart-bar, .default-color1.chart-legend-item-symbol { -fx-background-color: #D5B58D; }
+.default-color1.chart-series-area-fill { -fx-fill: rgba(213,181,141,0.22); }
+.default-color1.chart-pie { -fx-pie-color: #D5B58D; -fx-background-color: #D5B58D; -fx-border-color: transparent; }
+.default-color1.chart-bubble { -fx-bubble-fill: rgba(213,181,141,0.22); -fx-background-color: rgba(213,181,141,0.22), rgba(213,181,141,0.22); }
+
+/* Series 3 */
+.default-color2.chart-series-line, .default-color2.chart-series-area-line { -fx-stroke: #A4BCC2; }
+.default-color2.chart-line-symbol { -fx-background-color: #A4BCC2, -olive-dark; }
+.default-color2.chart-area-symbol, .default-color2.chart-symbol, .default-color2.chart-bar, .default-color2.chart-legend-item-symbol { -fx-background-color: #A4BCC2; }
+.default-color2.chart-series-area-fill { -fx-fill: rgba(164,188,194,0.22); }
+.default-color2.chart-pie { -fx-pie-color: #A4BCC2; -fx-background-color: #A4BCC2; -fx-border-color: transparent; }
+.default-color2.chart-bubble { -fx-bubble-fill: rgba(164,188,194,0.22); -fx-background-color: rgba(164,188,194,0.22), rgba(164,188,194,0.22); }
+
+/* Series 4 */
+.default-color3.chart-series-line, .default-color3.chart-series-area-line { -fx-stroke: #C29C91; }
+.default-color3.chart-line-symbol { -fx-background-color: #C29C91, -olive-dark; }
+.default-color3.chart-area-symbol, .default-color3.chart-symbol, .default-color3.chart-bar, .default-color3.chart-legend-item-symbol { -fx-background-color: #C29C91; }
+.default-color3.chart-series-area-fill { -fx-fill: rgba(194,156,145,0.22); }
+.default-color3.chart-pie { -fx-pie-color: #C29C91; -fx-background-color: #C29C91; -fx-border-color: transparent; }
+.default-color3.chart-bubble { -fx-bubble-fill: rgba(194,156,145,0.22); -fx-background-color: rgba(194,156,145,0.22), rgba(194,156,145,0.22); }
+
+/* Series 5 */
+.default-color4.chart-series-line, .default-color4.chart-series-area-line { -fx-stroke: #B6A8CC; }
+.default-color4.chart-line-symbol { -fx-background-color: #B6A8CC, -olive-dark; }
+.default-color4.chart-area-symbol, .default-color4.chart-symbol, .default-color4.chart-bar, .default-color4.chart-legend-item-symbol { -fx-background-color: #B6A8CC; }
+.default-color4.chart-series-area-fill { -fx-fill: rgba(182,168,204,0.22); }
+.default-color4.chart-pie { -fx-pie-color: #B6A8CC; -fx-background-color: #B6A8CC; -fx-border-color: transparent; }
+.default-color4.chart-bubble { -fx-bubble-fill: rgba(182,168,204,0.22); -fx-background-color: rgba(182,168,204,0.22), rgba(182,168,204,0.22); }
+
+/* Series 6 */
+.default-color5.chart-series-line, .default-color5.chart-series-area-line { -fx-stroke: #D0CF91; }
+.default-color5.chart-line-symbol { -fx-background-color: #D0CF91, -olive-dark; }
+.default-color5.chart-area-symbol, .default-color5.chart-symbol, .default-color5.chart-bar, .default-color5.chart-legend-item-symbol { -fx-background-color: #D0CF91; }
+.default-color5.chart-series-area-fill { -fx-fill: rgba(208,207,145,0.22); }
+.default-color5.chart-pie { -fx-pie-color: #D0CF91; -fx-background-color: #D0CF91; -fx-border-color: transparent; }
+.default-color5.chart-bubble { -fx-bubble-fill: rgba(208,207,145,0.22); -fx-background-color: rgba(208,207,145,0.22), rgba(208,207,145,0.22); }
+
+/* Series 7 */
+.default-color6.chart-series-line, .default-color6.chart-series-area-line { -fx-stroke: #8DB9AA; }
+.default-color6.chart-line-symbol { -fx-background-color: #8DB9AA, -olive-dark; }
+.default-color6.chart-area-symbol, .default-color6.chart-symbol, .default-color6.chart-bar, .default-color6.chart-legend-item-symbol { -fx-background-color: #8DB9AA; }
+.default-color6.chart-series-area-fill { -fx-fill: rgba(141,185,170,0.22); }
+.default-color6.chart-pie { -fx-pie-color: #8DB9AA; -fx-background-color: #8DB9AA; -fx-border-color: transparent; }
+.default-color6.chart-bubble { -fx-bubble-fill: rgba(141,185,170,0.22); -fx-background-color: rgba(141,185,170,0.22), rgba(141,185,170,0.22); }
+
+/* Series 8 */
+.default-color7.chart-series-line, .default-color7.chart-series-area-line { -fx-stroke: #ECDFCC; }
+.default-color7.chart-line-symbol { -fx-background-color: #ECDFCC, -olive-dark; }
+.default-color7.chart-area-symbol, .default-color7.chart-symbol, .default-color7.chart-bar, .default-color7.chart-legend-item-symbol { -fx-background-color: #ECDFCC; }
+.default-color7.chart-series-area-fill { -fx-fill: rgba(236,223,204,0.22); }
+.default-color7.chart-pie { -fx-pie-color: #ECDFCC; -fx-background-color: #ECDFCC; -fx-border-color: transparent; }
+.default-color7.chart-bubble { -fx-bubble-fill: rgba(236,223,204,0.22); -fx-background-color: rgba(236,223,204,0.22), rgba(236,223,204,0.22); }
+
+/* Standard JavaFX controls not covered by v3. No chart selectors. */
+.scroll-pane, .scroll-pane > .viewport, .scroll-pane > .corner,
+.tab-pane > .tab-header-area > .tab-header-background,
+.tab-pane > .tab-content-area, .accordion, .titled-pane > .content,
+.split-pane, .split-pane > .split-pane-divider, .list-view, .tree-view,
+.table-view, .tree-table-view, .table-view .column-header-background,
+.tree-table-view .column-header-background, .table-view .column-header,
+.tree-table-view .column-header, .table-view .filler, .tree-table-view .filler,
+.pagination, .dialog-pane, .dialog-pane > .header-panel,
+.tooltip, .color-picker, .color-palette, .date-picker-popup,
+.date-picker-popup > .month-year-pane, .date-picker-popup > .calendar-grid,
+.html-editor, .html-editor .tool-bar, .scroll-bar, .scroll-bar .track {
+    -fx-background-color: #3C3D37;
+}
+.tab-pane > .tab-header-area .tab, .titled-pane > .title,
+.list-view .list-cell, .tree-view .tree-cell, .table-row-cell,
+.tree-table-row-cell, .date-picker-popup .day-cell {
+    -fx-background-color: #3C3D37;
+    -fx-text-fill: #ECDFCC;
+}
+.tab-pane > .tab-header-area .tab:selected,
+.list-view .list-cell:filled:selected, .tree-view .tree-cell:filled:selected,
+.table-row-cell:filled:selected, .tree-table-row-cell:filled:selected,
+.date-picker-popup .day-cell:selected, .date-picker-popup .day-cell:hover,
+.menu-bar > .container > .menu:hover, .menu-bar > .container > .menu:showing,
+.pagination .page-number:selected, .scroll-bar .thumb,
+.slider .thumb, .progress-bar > .bar, .progress-indicator .indicator,
+.check-box:selected > .box, .radio-button:selected > .radio {
+    -fx-background-color: #697565;
+    -fx-text-fill: #ECDFCC;
+}
+.tab-pane .tab-label, .tooltip, .color-picker .label,
+.date-picker-popup .label, .pagination .label,
+.progress-indicator .percentage, .table-view .placeholder .label,
+.tree-table-view .placeholder .label, .dialog-pane .label,
+.slider .axis { -fx-text-fill: #ECDFCC; }
+.progress-indicator .percentage { -fx-fill: #ECDFCC; }
+.slider .track, .progress-bar > .track, .check-box > .box,
+.radio-button > .radio {
+    -fx-background-color: #3C3D37;
+    -fx-border-color: #697565;
+}
+.check-box:selected > .box, .radio-button:selected > .radio { -fx-background-color: #697565; }
+.check-box:selected > .box > .mark, .radio-button:selected > .radio > .dot,
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow,
+.tab-pane .tab-close-button, .titled-pane > .title > .arrow-button > .arrow,
+.tree-cell > .tree-disclosure-node > .arrow,
+.tree-table-cell > .tree-disclosure-node > .arrow,
+.date-picker > .arrow-button > .arrow, .spinner .increment-arrow,
+.spinner .decrement-arrow, .color-picker .arrow, .pagination .left-arrow,
+.pagination .right-arrow, .split-menu-button .arrow {
+    -fx-background-color: #ECDFCC;
+}
+.separator .line { -fx-border-color: rgba(236,223,204,0.20); }
+
+
+
+/* Standard JavaFX SVGPath: add material-icon to Style Class in Scene Builder.
+   Paste the SVG path d attribute into Content. No font or library needed. */
+.material-icon { -fx-fill: -olive-cream; }
+.material-icon-sage { -fx-fill: -olive-sage; }
+.material-icon-dark { -fx-fill: -olive-dark; }
+/* Optional Button containing an SVGPath graphic. */
+.button.icon-button, .toggle-button.icon-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+    -fx-cursor: hand;
+}
+.button.icon-button:hover, .toggle-button.icon-button:hover {
+    -fx-background-color: -olive-charcoal;
+}
+.button.icon-button:pressed, .toggle-button.icon-button:selected {
+    -fx-background-color: -olive-sage;
+}
+.button.icon-button:focused, .toggle-button.icon-button:focused {
+    -fx-border-color: -olive-sage;
+    -fx-border-radius: 8;
+}
+/* Additional standard desktop surfaces */
+.anchor-pane.bg-dark, .border-pane.bg-dark, .grid-pane.bg-dark { -fx-background-color: -olive-dark; }
+.menu-bar .label, .context-menu .label, .menu-item .label { -fx-text-fill: -olive-cream; }
+.table-view, .tree-table-view, .list-view, .tree-view { -fx-control-inner-background: -olive-charcoal; }
+.table-row-cell:filled:selected .table-cell, .tree-table-row-cell:filled:selected .tree-table-cell { -fx-text-fill: -olive-cream; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-background-color: transparent; }
+.spinner .increment-arrow-button, .spinner .decrement-arrow-button, .date-picker .arrow-button { -fx-background-color: -olive-charcoal; }
+.hyperlink:hover { -fx-underline: true; }

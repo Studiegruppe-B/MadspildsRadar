@@ -14,8 +14,19 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <javafx.version>27.0.1</javafx.version>
     <junit.version>5.11.4</junit.version>
+    <glisten.version>6.2.3</glisten.version>
+    <attach.version>4.0.26</attach.version>
+    <controlsfx.version>11.2.4</controlsfx.version>
     <main.class>org.example.madspildsradar.App</main.class>
   </properties>
+
+  <repositories>
+    <!-- Gluon Mobile (charm-glisten) is not on Maven Central -->
+    <repository>
+      <id>gluon-releases</id>
+      <url>https://nexus.gluonhq.com/nexus/content/repositories/releases</url>
+    </repository>
+  </repositories>
 
   <dependencies>
     <dependency>
@@ -27,6 +38,60 @@
       <groupId>org.openjfx</groupId>
       <artifactId>javafx-fxml</artifactId>
       <version>${javafx.version}</version>
+    </dependency>
+
+    <!-- Gluon's UI controls (BottomNavigation, Icon, ...), used inside a plain JavaFX app -->
+    <dependency>
+      <groupId>com.gluonhq</groupId>
+      <artifactId>charm-glisten</artifactId>
+      <version>${glisten.version}</version>
+    </dependency>
+
+    <!-- Gluon Attach: Glisten's controls query these platform services (e.g.
+         BottomNavigation asks DisplayService about the screen). Glisten's POM
+         doesn't declare them, so they are listed by hand. The "desktop" jars
+         contain both the API and the desktop implementation. -->
+    <dependency>
+      <groupId>com.gluonhq.attach</groupId>
+      <artifactId>util</artifactId>
+      <version>${attach.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>com.gluonhq.attach</groupId>
+      <artifactId>display</artifactId>
+      <version>${attach.version}</version>
+      <classifier>desktop</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.gluonhq.attach</groupId>
+      <artifactId>lifecycle</artifactId>
+      <version>${attach.version}</version>
+      <classifier>desktop</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.gluonhq.attach</groupId>
+      <artifactId>statusbar</artifactId>
+      <version>${attach.version}</version>
+      <!-- no "desktop" classifier: that jar is a broken module (empty impl package) -->
+    </dependency>
+    <dependency>
+      <groupId>com.gluonhq.attach</groupId>
+      <artifactId>storage</artifactId>
+      <version>${attach.version}</version>
+      <classifier>desktop</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.gluonhq.attach</groupId>
+      <artifactId>device</artifactId>
+      <version>${attach.version}</version>
+      <classifier>desktop</classifier>
+    </dependency>
+
+    <!-- ControlsFX: GridView -->
+    <dependency>
+      <groupId>org.controlsfx</groupId>
+      <artifactId>controlsfx</artifactId>
+      <version>${controlsfx.version}</version>
     </dependency>
 
     <dependency>
@@ -61,6 +126,7 @@
         <artifactId>maven-surefire-plugin</artifactId>
         <version>3.5.2</version>
       </plugin>
+      <!-- Runs the app on the desktop JVM: mvn javafx:run -->
       <plugin>
         <groupId>org.openjfx</groupId>
         <artifactId>javafx-maven-plugin</artifactId>
