@@ -36,11 +36,13 @@ public class SallingAPI implements StoreSource {
         JsonNode offer = clearance.path("offer");
         JsonNode product = clearance.path("product");
 
-        return new ClearanceData(product.path("ean").asText(),
+        return new ClearanceData(offer.path("ean").asText(), product.path("ean").asText(),
                 product.path("description").asText(),
                 offer.path("newPrice").asDouble(),
-                product.path("image").asText(),
-                offer.path("endTime").asText()
+                offer.path("originalPrice").asDouble(),
+                offer.path("stock").asInt(),
+                offer.path("endTime").asText(),
+                product.path("image").asText()
         );
     }
 
