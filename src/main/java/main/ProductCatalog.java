@@ -19,7 +19,7 @@ public class ProductCatalog {
         return byEan.computeIfAbsent(ean, (e) -> {
             Product product = new Product(e, description, imageUrl);
             dataRepository.saveProduct(product);
-            return new Product(e, description, imageUrl);
+            return product;
         });
     }
 
