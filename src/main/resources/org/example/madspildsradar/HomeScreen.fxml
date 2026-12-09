@@ -18,7 +18,7 @@
       prefWidth="335.0"
       xmlns="http://javafx.com/javafx/27.0.1.1"
       xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="org.example.madspildsradar.MainController">
+      fx:controller="org.example.madspildsradar.HomeScreenController">
 
     <center>
         <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
