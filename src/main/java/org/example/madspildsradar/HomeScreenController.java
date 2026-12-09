@@ -17,11 +17,14 @@ public class HomeScreenController {
 
     @FXML
     public void initialize() {
+        /*
         for (Store store :App.wasteRadar.getStores().values()) {
             for (Offer o : store.getOffers()) {
                 offerFlowPane.getChildren().add(createCard(o));
             }
         }
+
+         */
 
     }
 
