@@ -1,13 +1,14 @@
 package main;
 
 public class PriceObservation {
-    private double price;
-    private String observedAt;
+    private final double price;
+    private final String observedAt;
+    private final String storeId;
 
-
-    public PriceObservation(double price, String observedAt){
+    public PriceObservation(double price, String observedAt, String storeId){
         this.price = price;
         this.observedAt = observedAt;
+        this.storeId = storeId;
     }
 
     public String getObservedAt(){
@@ -18,6 +19,7 @@ public class PriceObservation {
         return this.price;
     }
 
-
-
+    public String getStoreId() {
+        return storeId;
+    }
 }

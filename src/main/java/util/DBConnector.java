@@ -1,9 +1,6 @@
 package util;
 
 import java.sql.*;
-import java.util.ArrayList;
-import java.util.List;
-
 
 public class DBConnector implements AutoCloseable{
     private Connection conn;

@@ -35,14 +35,31 @@ public class SQLRepository implements DataRepository {
 
     }
 
+    public void savePriceObservation(String productEan, PriceObservation observation) {
+        String statement = "INSERT INTO PriceObservations (product_ean, price, observed_at, store_id) VALUES (?, ?, ?, ?)";
+
+        try (DBConnector connector = new DBConnector()) {
+            connector.connect(DATABASE_URL);
+            try (PreparedStatement ps = connector.getConnection().prepareStatement(statement)) {
+                ps.setString(1, productEan);
+                ps.setDouble(2, observation.getPrice());
+                ps.setString(3, observation.getObservedAt());
+                ps.setString(4, observation.getStoreId());
+                ps.executeUpdate();
+            }
+        } catch (SQLException e) {
+            throw new RuntimeException("Could not save price observation for " + productEan, e);
+        }
+    }
+
     @Override
     public Map<String, Product> loadProducts() {
         Map<String, Product> products = new HashMap<>();
         String statement = """
-              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at                                                                                                                  \s
-              FROM Products p                                                                                                                                                                           \s
-              LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean                                                                                                                            \s
-              ORDER BY p.product_ean, o.observed_at                                                                                                                                                     \s
+              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id
+              FROM Products p
+              LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean
+              ORDER BY p.product_ean, o.observed_at
              """;
 
         try (DBConnector connector = new DBConnector()) {
@@ -61,7 +78,7 @@ public class SQLRepository implements DataRepository {
 
                     double price = rs.getDouble("price");
                     if (!rs.wasNull()) {
-                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at")));
+                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at"), rs.getString("store_id")));
                     }
                 }
             }
