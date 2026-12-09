@@ -11,7 +11,7 @@ public class Offer {
     private final Store store;
     private final Product product;
 
-    public Offer (String ean, double price, double originalPrice, int stock, String endTime, Product product, Store store) {
+    public Offer(String ean, double price, double originalPrice, int stock, String endTime, Product product, Store store) {
         this.ean = ean;
 
         this.price = price;
@@ -23,11 +23,11 @@ public class Offer {
         this.store = store;
     }
 
-    public Store getStore (){
+    public Store getStore() {
         return this.store;
     }
 
-    public String getEan(){
+    public String getEan() {
         return this.ean;
     }
 
@@ -35,7 +35,7 @@ public class Offer {
         return this.price;
     }
 
-    public String getEndTime(){
+    public String getEndTime() {
         return this.endTime;
     }
 
@@ -54,6 +54,5 @@ public class Offer {
     public Product getProduct() {
         return product;
     }
-
-
 }
+

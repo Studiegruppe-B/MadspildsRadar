@@ -8,7 +8,7 @@ import java.util.Map;
 
 public class WasteRadar  {
     private final User user = new User(3450);
-    private final StoreSource storeSource = new SallingAPI();
+    private final StoreSource storeSource = new FakeSource();
     private final DataRepository dataRepository = new SQLRepository();
     private final ProductCatalog productCatalog = new ProductCatalog();
 
@@ -29,15 +29,26 @@ public class WasteRadar  {
         List<StoreData> storeData = storeSource.fetchStores(user.getZip()); // Get store data from source.
 
         for (StoreData sData : storeData) { // Iterate through each set of StoreData
-            String storeId = sData.id();
-            Store store = new Store(storeId, sData.name(), sData.city(), sData.street(), sData.zip());
-            stores.put(storeId, store);
+            Store store = new Store(sData.name(), sData.id(), sData.city(), sData.street(), sData.zip());
+            stores.put(store.getId(), store);
 
             for (ClearanceData oData : sData.offers()) { // Create an offer, and attach a product if absent (else create a new product).
-                store.addOffer(new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), productCatalog.getOrCreate(dataRepository, oData.productEan(), oData.description(), oData.imageUrl()), store));
+                Product product = productCatalog.getOrCreate(dataRepository, oData.productEan(), oData.description(), oData.imageUrl());
+                Offer offer = new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), product, store);
+
+                store.addOffer(offer);
+                recordPrice(product, offer, oData.endTime());
             }
         }
     }
+
+    private void recordPrice(Product product, Offer offer, String observedAt) {
+        PriceObservation observation = new PriceObservation(offer.getPrice(), observedAt, offer.getStore().getId());
+        if (product.getPriceHistory().recordIfChanged(observation)) {
+            dataRepository.savePriceObservation(product.getEan(), observation);
+        }
+    }
+
 
     public User getUser() {
         return user;

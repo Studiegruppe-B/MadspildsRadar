@@ -18,15 +18,15 @@ class SQLRepositoryTest {
         }
         System.out.println(wasteRadar.getProductCatalog().all().size());
 
+
         int sum = 0;
         for (Store s : wasteRadar.getStores().values()) {
-            sum += s.getOffers().size();
             for (Offer o : s.getOffers()) {
-                System.out.println(o.getEan() + " " + o.getProduct().getDescription() + " " + o.getprice() + " " + o.getEndTime());
+                System.out.println(o.getEan() + " " + o.getProduct().getDescription() + " " + o.getprice());
             }
+            sum += s.getOffers().size();
         }
 
         System.out.println(sum);
-
     }
 }

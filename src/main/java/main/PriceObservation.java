@@ -1,14 +1,13 @@
 package main;
 
+import java.util.Objects;
+
 public class PriceObservation {
-    private final String EAN;
-    private int price;
-    private String observedAt;
-    private String storeId;
+    private final double price;
+    private final String observedAt;
+    private final String storeId;
 
-
-    public PriceObservation(String EAN, int price, String observedAt, String storeId){
-        this.EAN = EAN;
+    public PriceObservation(double price, String observedAt, String storeId){
         this.price = price;
         this.observedAt = observedAt;
         this.storeId = storeId;
@@ -18,18 +17,29 @@ public class PriceObservation {
         return this.observedAt;
     }
 
-    public String getStoreId(){
-        return this.storeId;
-    }
-
-    public String getEAN(){
-        return this.EAN;
-    }
-
-    public int getPrice(){
+    public double getPrice(){
         return this.price;
     }
 
+    public String getStoreId() {
+        return storeId;
+    }
 
+    @Override
+    public boolean equals(Object o) {
+        return o instanceof PriceObservation other
+                && price == other.price
+                && Objects.equals(observedAt, other.observedAt)
+                && Objects.equals(storeId, other.storeId);
+    }
 
+    @Override
+    public int hashCode() {
+        return Objects.hash(price, observedAt, storeId);
+    }
+
+    @Override
+    public String toString() {
+        return price + " kr at " + storeId + " (" + observedAt + ")";
+    }
 }

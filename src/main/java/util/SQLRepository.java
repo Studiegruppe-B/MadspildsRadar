@@ -1,5 +1,6 @@
 package util;
 
+import main.PriceObservation;
 import main.Product;
 import main.ShoppingList;
 
@@ -34,19 +35,51 @@ public class SQLRepository implements DataRepository {
 
     }
 
+    public void savePriceObservation(String productEan, PriceObservation observation) {
+        String statement = "INSERT INTO PriceObservations (product_ean, price, observed_at, store_id) VALUES (?, ?, ?, ?)";
+
+        try (DBConnector connector = new DBConnector()) {
+            connector.connect(DATABASE_URL);
+            try (PreparedStatement ps = connector.getConnection().prepareStatement(statement)) {
+                ps.setString(1, productEan);
+                ps.setDouble(2, observation.getPrice());
+                ps.setString(3, observation.getObservedAt());
+                ps.setString(4, observation.getStoreId());
+                ps.executeUpdate();
+            }
+        } catch (SQLException e) {
+            throw new RuntimeException("Could not save price observation for " + productEan, e);
+        }
+    }
+
     @Override
     public Map<String, Product> loadProducts() {
         Map<String, Product> products = new HashMap<>();
-        String statement = "SELECT * FROM Products;"; // SQL statement
+        String statement = """
+              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id
+              FROM Products p
+              LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean
+              ORDER BY p.product_ean, o.observed_at
+             """;
 
         try (DBConnector connector = new DBConnector()) {
             connector.connect(DATABASE_URL);
             try (PreparedStatement ps = connector.getConnection().prepareStatement(statement);
                  ResultSet rs = ps.executeQuery()) {
                 while (rs.next()) {
-
                     String ean = rs.getString("product_ean");
-                    products.put(ean, new Product(ean, rs.getString("description"), rs.getString("image_url")));
+                    Product product = products.computeIfAbsent(ean, e -> {
+                        try {
+                            return new Product(e, rs.getString("description"), rs.getString("image_url"));
+                        } catch (SQLException ex) {
+                            throw new RuntimeException(ex);
+                        }
+                    });
+
+                    double price = rs.getDouble("price");
+                    if (!rs.wasNull()) {
+                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at"), rs.getString("store_id")));
+                    }
                 }
             }
         } catch (SQLException e) {
