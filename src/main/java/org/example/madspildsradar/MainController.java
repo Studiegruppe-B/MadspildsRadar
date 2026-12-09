@@ -7,6 +7,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
+import javafx.scene.layout.FlowPane;
 import org.controlsfx.control.GridView;
 
 import java.io.IOException;
@@ -58,7 +59,9 @@ public class MainController {
     }
 
 
-
+    public void initialize(){
+        FlowPane productList;
+    }
 
 
     private void showMessage(String text) {
