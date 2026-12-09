@@ -1,5 +1,7 @@
 package main;
 
+import java.util.Objects;
+
 public class PriceObservation {
     private final double price;
     private final String observedAt;
@@ -21,5 +23,23 @@ public class PriceObservation {
 
     public String getStoreId() {
         return storeId;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        return o instanceof PriceObservation other
+                && price == other.price
+                && Objects.equals(observedAt, other.observedAt)
+                && Objects.equals(storeId, other.storeId);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(price, observedAt, storeId);
+    }
+
+    @Override
+    public String toString() {
+        return price + " kr at " + storeId + " (" + observedAt + ")";
     }
 }

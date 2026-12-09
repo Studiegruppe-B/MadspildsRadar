@@ -29,12 +29,15 @@ public class WasteRadar  {
         List<StoreData> storeData = storeSource.fetchStores(user.getZip()); // Get store data from source.
 
         for (StoreData sData : storeData) { // Iterate through each set of StoreData
-            String storeId = sData.id();
-            Store store = new Store(storeId, sData.name(), sData.city(), sData.street(), sData.zip());
-            stores.put(storeId, store);
+            Store store = new Store(sData.name(), sData.id(), sData.city(), sData.street(), sData.zip());
+            stores.put(store.getId(), store);
 
             for (ClearanceData oData : sData.offers()) { // Create an offer, and attach a product if absent (else create a new product).
-                store.addOffer(new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), productCatalog.getOrCreate(dataRepository, oData.productEan(), oData.description(), oData.imageUrl()), store));
+                Product product = productCatalog.getOrCreate(dataRepository, oData.productEan(), oData.description(), oData.imageUrl());
+                Offer offer = new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), product, store);
+
+                store.addOffer(offer);
+                recordPrice(product, offer, oData.endTime());
             }
         }
     }
