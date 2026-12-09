@@ -1,5 +1,6 @@
 package util;
 
+import main.PriceObservation;
 import main.Product;
 import main.ShoppingList;
 
@@ -37,16 +38,31 @@ public class SQLRepository implements DataRepository {
     @Override
     public Map<String, Product> loadProducts() {
         Map<String, Product> products = new HashMap<>();
-        String statement = "SELECT * FROM Products;"; // SQL statement
+        String statement = """
+              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at                                                                                                                  \s
+              FROM Products p                                                                                                                                                                           \s
+              LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean                                                                                                                            \s
+              ORDER BY p.product_ean, o.observed_at                                                                                                                                                     \s
+             """;
 
         try (DBConnector connector = new DBConnector()) {
             connector.connect(DATABASE_URL);
             try (PreparedStatement ps = connector.getConnection().prepareStatement(statement);
                  ResultSet rs = ps.executeQuery()) {
                 while (rs.next()) {
-
                     String ean = rs.getString("product_ean");
-                    products.put(ean, new Product(ean, rs.getString("description"), rs.getString("image_url")));
+                    Product product = products.computeIfAbsent(ean, e -> {
+                        try {
+                            return new Product(e, rs.getString("description"), rs.getString("image_url"));
+                        } catch (SQLException ex) {
+                            throw new RuntimeException(ex);
+                        }
+                    });
+
+                    double price = rs.getDouble("price");
+                    if (!rs.wasNull()) {
+                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at")));
+                    }
                 }
             }
         } catch (SQLException e) {

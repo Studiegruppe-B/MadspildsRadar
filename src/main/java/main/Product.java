@@ -13,6 +13,7 @@ public class Product {
         this.ean = ean;
         this.description = description;
         this.imageUrl = imageUrl;
+        priceHistory = new PriceHistory();
     }
 
     public Product(String ean, String description, String imageUrl, PriceHistory priceHistory) {
@@ -30,6 +31,10 @@ public class Product {
 
     public String getImageUrl() {
         return this.imageUrl;
+    }
+
+    public PriceHistory getPriceHistory() {
+        return priceHistory;
     }
 
     @Override

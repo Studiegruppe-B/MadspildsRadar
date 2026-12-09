@@ -8,5 +8,6 @@ module org.example.madspildsradar {
 
     opens org.example.madspildsradar to javafx.fxml;
     opens util to org.junit.platform.commons;
+    opens main to org.junit.platform.commons;
     exports org.example.madspildsradar;
 }
