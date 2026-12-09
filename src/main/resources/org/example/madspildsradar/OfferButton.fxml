@@ -6,43 +6,51 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
 
-<BorderPane xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.OfferButtonController">
+<?import javafx.scene.layout.StackPane?>
+<BorderPane styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.OfferButtonController">
     <center>
-        <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="120.0" prefWidth="120.0">
+        <StackPane prefHeight="80.0" prefWidth="80.0" BorderPane.alignment="CENTER">
             <children>
-                <ImageView fx:id="offerView" fitHeight="120.0" fitWidth="120.0" layoutX="1.0" layoutY="-1.0" onMouseClicked="#onOfferViewClick" pickOnBounds="true" preserveRatio="true" />
+                <ImageView fx:id="offerView" fitHeight="80.0" fitWidth="80.0" layoutX="1.0" layoutY="-1.0" onMouseClicked="#onOfferViewClick" pickOnBounds="true" preserveRatio="true" />
+            </children>
+        </StackPane>
+    </center>
+    <top>
+        <VBox prefHeight="50.0" prefWidth="120.0" BorderPane.alignment="CENTER">
+            <children>
                 <HBox prefHeight="25.0" spacing="6.0">
                     <children>
                         <Icon fx:id="offerRemove" content="REMOVE" onMouseClicked="#onOfferRemoveClick" />
                         <Icon fx:id="offerAdd" content="ADD" onMouseClicked="#onOfferAddClick" />
                     </children>
                 </HBox>
-                <Label fx:id="offerCardLabel" layoutX="1.0" layoutY="26.0" prefHeight="18.0" prefWidth="54.0" text="Card:">
+                <Label fx:id="offerStockLabel" prefHeight="18.0" prefWidth="54.0" text="Stock:">
                     <font>
                         <Font size="10.0" />
                     </font>
                 </Label>
-                <Label fx:id="offerStockLabel" layoutX="1.0" layoutY="44.0" prefHeight="18.0" prefWidth="54.0" text="Stock:">
+                <Label fx:id="offerCardLabel" prefHeight="18.0" prefWidth="54.0" text="Card:">
                     <font>
                         <Font size="10.0" />
                     </font>
                 </Label>
-                <Label fx:id="offerDescriptionLabel" layoutY="88.0" maxHeight="32.0" opacity="0.49" prefHeight="32.0" prefWidth="120.0" text="Description" wrapText="true">
+            </children>
+        </VBox>
+    </top>
+    <bottom>
+        <VBox prefHeight="50.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+            <children>
+                <Label fx:id="offerDescriptionLabel" maxHeight="32.0" prefHeight="32.0" prefWidth="120.0" text="Description" wrapText="true">
                     <font>
                         <Font size="9.0" />
                     </font>
                 </Label>
+                <Label fx:id="offerPriceLabel" alignment="CENTER" prefHeight="18.0" prefWidth="122.0" text="Price" />
             </children>
-        </AnchorPane>
-    </center>
-    <bottom>
-        <Label fx:id="offerPriceLabel" alignment="CENTER" prefHeight="18.0" prefWidth="122.0" text="Price" BorderPane.alignment="CENTER">
-            <font>
-                <Font size="14.0" />
-            </font>
-        </Label>
+        </VBox>
     </bottom>
 </BorderPane>

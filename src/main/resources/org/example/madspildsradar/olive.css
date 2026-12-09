@@ -4,6 +4,7 @@
     -olive-charcoal: #3C3D37;
     -olive-sage: #697565;
     -olive-cream: #ECDFCC;
+    -olive-moss: #505A47;
     -fx-base: -olive-charcoal;
     -fx-control-inner-background: -olive-charcoal;
     -fx-control-inner-background-alt: -olive-charcoal;
@@ -222,3 +223,15 @@
 .scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-background-color: transparent; }
 .spinner .increment-arrow-button, .spinner .decrement-arrow-button, .date-picker .arrow-button { -fx-background-color: -olive-charcoal; }
 .hyperlink:hover { -fx-underline: true; }
+.offer-card {
+    -fx-background-color: -olive-moss;
+    -fx-background-radius: 10;
+    -fx-border-color: -olive-sage;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 6;
+}
+.offer-card:hover {
+    -fx-background-color: derive(-olive-moss, 10%);
+    -fx-border-color: -olive-cream;
+}

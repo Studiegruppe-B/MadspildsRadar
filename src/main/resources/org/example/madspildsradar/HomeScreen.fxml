@@ -9,6 +9,9 @@
 <?import javafx.scene.layout.HBox?>
 
 
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.geometry.Insets?>
 <View stylesheets = "@olive.css"
       maxHeight="-Infinity"
       maxWidth="-Infinity"
@@ -30,9 +33,13 @@
                         <Icon fx:id="exitButton" content="EXIT_TO_APP" onMouseClicked="#onExitButtonClick" />
                     </children>
                 </HBox>
-                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="1.0" layoutY="79.0" prefHeight="521.0" prefWidth="335" >
+                <ScrollPane  fitToWidth="true" hbarPolicy="NEVER" layoutX="1.0" layoutY="79.0" prefHeight="521.0" prefWidth="335" >
                     <content>
-                        <FlowPane fx:id="offerFlowPane" orientation="HORIZONTAL" prefHeight="530.0" prefWidth="320.0" rowValignment="TOP" />
+                        <FlowPane fx:id="offerFlowPane" prefHeight="530.0" prefWidth="320.0" rowValignment="TOP"  columnHalignment="CENTER" vgap="20" hgap="20">
+                            <padding>
+                                <Insets top="10" left="22"/>
+                            </padding>
+                        </FlowPane>
                     </content>
                 </ScrollPane>
             </children>
