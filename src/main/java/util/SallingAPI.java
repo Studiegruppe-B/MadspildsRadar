@@ -23,13 +23,34 @@ public class SallingAPI implements StoreSource {
                 .header("Authorization", "Bearer " + token)
                 .GET()
                 .build();
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response;
+        try {
+            response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        } catch (IOException e) {
+            throw new IOException("Kunne ikke forbinde til Salling API. Tjek din internetforbindelse.", e);
+        }
 
-        if (response.statusCode() != 200) {
-            throw new IOException("Request failed with status " + response.statusCode() + ": " + url);
+        int status = response.statusCode();
+        if (status != 200) {
+            throw new IOException(errorMessage(status));
         }
 
         return response.body();
+    }
+
+    // Oversætter Sallings HTTP-statuskoder til beskeder, man kan handle på.
+    private String errorMessage(int status) {
+        return switch (status) {
+            case 401 -> "Salling API afviste din SALLING_TOKEN (401). Tjek at nøglen er rigtig og ikke slettet på developer.sallinggroup.com.";
+            case 403 -> "Din nøgle har ikke adgang til Food Waste API (403). Tjek Access Scope på din application på developer.sallinggroup.com.";
+            case 429 -> "Du har brugt dagens API-kald (429). Grænsen er 100 kald om dagen per nøgle. Prøv igen i morgen.";
+            default -> {
+                if (status >= 500) {
+                    yield "Salling API har problemer lige nu (" + status + "). Prøv igen senere.";
+                }
+                yield "Salling API svarede med en uventet status: " + status;
+            }
+        };
     }
 
     private ClearanceData toClearanceData(JsonNode clearance) {
@@ -49,6 +70,12 @@ public class SallingAPI implements StoreSource {
     @Override
     public List<StoreData> fetchStores(int zip) {
         List<StoreData> stores = new ArrayList<>();
+
+        if (token == null || token.isBlank()) {
+            System.err.println("SALLING_TOKEN er ikke sat. Tilføj SALLING_TOKEN=din-nøgle under Environment variables "
+                    + "i din run-konfiguration, eller kør: setx SALLING_TOKEN \"din-nøgle\" og genstart IntelliJ.");
+            return stores;
+        }
 
         try {
             String jsonBody = fetch(API_URL + zip);
@@ -72,8 +99,11 @@ public class SallingAPI implements StoreSource {
                         clearances
                 ));
             }
-        } catch (IOException | InterruptedException e) {
-            System.out.println(e);
+        } catch (IOException e) {
+            System.err.println(e.getMessage());
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            System.err.println("Hentning fra Salling API blev afbrudt.");
         }
 
         return stores;
