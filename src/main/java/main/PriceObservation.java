@@ -1,14 +1,12 @@
 package main;
 
 public class PriceObservation {
-    private final String EAN;
     private int price;
     private String observedAt;
     private String storeId;
 
 
-    public PriceObservation(String EAN, int price, String observedAt, String storeId){
-        this.EAN = EAN;
+    public PriceObservation(int price, String observedAt, String storeId){
         this.price = price;
         this.observedAt = observedAt;
         this.storeId = storeId;
@@ -20,10 +18,6 @@ public class PriceObservation {
 
     public String getStoreId(){
         return this.storeId;
-    }
-
-    public String getEAN(){
-        return this.EAN;
     }
 
     public int getPrice(){

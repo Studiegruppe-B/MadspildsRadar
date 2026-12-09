@@ -13,6 +13,8 @@ public class Offer {
         this.price = price;
         this.date = date;
         this.product = product;
+
+
     }
 
     public Store getParent (){
