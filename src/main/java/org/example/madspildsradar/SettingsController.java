@@ -6,7 +6,12 @@ public class SettingsController {
 
 
     @FXML
-    private void onHomeScreenButtonClick(){
+    public void onHomeButtonClick(){
         SceneManager.switchTo("HomeScreen.fxml");
     }
+
+    public void onSaveButtonClick(){
+
+    }
+
 }

@@ -6,6 +6,7 @@ import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
+import main.WasteRadar;
 
 import java.io.IOException;
 import java.net.URL;
@@ -18,9 +19,13 @@ public class App extends Application {
 
     public static Stage stage;
 
+    public static WasteRadar wasteRadar;
+
     @Override
     public void start(Stage stage) throws IOException {
         App.stage = stage;
+        App.wasteRadar = new WasteRadar();
+        App.wasteRadar.load();
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 

@@ -5,7 +5,7 @@ import javafx.fxml.FXML;
 public class ShoppingListController {
 
     @FXML
-    private void onHomeScreenButtonClick(){
+    private void onHomeButtonClick(){
         SceneManager.switchTo("HomeScreen.fxml");
     }
 }
