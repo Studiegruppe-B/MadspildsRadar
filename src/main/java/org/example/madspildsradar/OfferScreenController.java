@@ -53,6 +53,8 @@ public class OfferScreenController {
         offerStockLabel.setText(offerStock);
         originalPriceLabel.setText(originalPrice);
         inCartLabel.setText(inCart);
+
+        showPriceHistory(offer.getProduct().getPriceHistory().getObservations());
     }
 
     public void onBackButtonClick(){
