@@ -26,14 +26,6 @@ public class ShoppingList {
         return contains(ean) ? entries.get(byEan.get(ean)) : 0;
     }
 
-    public int count(ShoppingListEntry entry) {
-        return contains(entry) ? entries.get(entry) : 0;
-    }
-
-    private boolean contains(ShoppingListEntry entry){
-        return entries.containsKey(entry);
-    }
-
     private boolean contains(String ean) {
         return byEan.containsKey(ean);
     }

@@ -19,6 +19,13 @@ public class ShoppingListEntry {
         return this.date;
     }
 
+
+
+    @Override
+    public boolean equals(Object o) {
+        return o instanceof ShoppingListEntry other && product.equals(other.product);
+    }
+
     @Override
     public int hashCode() { // ShoppingListEntry hashCode, stays the same, if it has the same product.
         return product.hashCode();
