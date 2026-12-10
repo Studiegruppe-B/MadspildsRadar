@@ -14,6 +14,7 @@ import java.util.List;
 public class OfferScreenController {
 
     Offer offer;
+
     Image image;
 
     @FXML private ListView<PriceObservation> priceHistoryList;
@@ -33,6 +34,11 @@ public class OfferScreenController {
     public void setOffer(Offer offer) {
         this.offer = offer;
 
+        String offerPrice = Double.toString(offer.getPrice());
+        String productDescription = offer.getProduct().getDescription();
+        String offerStock = Integer.toString(offer.getStock());
+        String originalPrice = Double.toString(offer.getOriginalPrice());
+        String inCart = Integer.toString(App.shoppingList.count(offer.getProduct().getEan()));
         String imageUrl = offer.getProduct().getImageUrl();
 
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
@@ -42,11 +48,11 @@ public class OfferScreenController {
         }
 
         offerImage.setImage(image);
-        offerPriceLabel.setText(Double.toString(offer.getPrice()));
-        offerDescriptionLabel.setText(offer.getProduct().getDescription());
-        offerStockLabel.setText(Integer.toString(offer.getStock()));
-        originalPriceLabel.setText(Double.toString(offer.getOriginalPrice()));
-        // inCartLabel.setText(Integer.toString(App.shoppingList.count(offer.getProduct().getEan())));
+        offerPriceLabel.setText(offerPrice);
+        offerDescriptionLabel.setText(productDescription);
+        offerStockLabel.setText(offerStock);
+        originalPriceLabel.setText(originalPrice);
+        inCartLabel.setText(inCart);
     }
 
     public void onBackButtonClick(){
