@@ -25,7 +25,7 @@ public class OfferButtonController {
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
             image = App.DEFAULT_IMAGE;
         } else {
-            image = new Image(imageUrl, 80, 80, true, true, true);
+            image = App.imageCache.computeIfAbsent(imageUrl, (s) ->new Image(s, 80, 80, true, true, true));
         }
 
         offerView.setImage(image);

@@ -13,6 +13,8 @@ import main.WasteRadar;
 
 import java.io.IOException;
 import java.net.URL;
+import java.util.HashMap;
+import java.util.Map;
 
 public class App extends Application {
 
@@ -26,6 +28,7 @@ public class App extends Application {
     public static Image DEFAULT_IMAGE = new Image("https://github.com/Studiegruppe-B/MadspildsRadar/blob/development/data/No_Image.png?raw=true", 80, 80, true, true ,true);
     public static String NULL_IMAGE_URL = "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image";
 
+    public static Map<String, Image> imageCache = new HashMap<>();
 
 
     @Override

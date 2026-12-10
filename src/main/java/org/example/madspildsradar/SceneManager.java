@@ -6,31 +6,40 @@ import javafx.scene.control.Alert;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Objects;
 import java.util.function.Consumer;
 import java.util.function.Function;
 
 public class SceneManager {
 
-    public static <T> T switchTo(String FXMLFile){
-        try {
-            FXMLLoader loader = new FXMLLoader(App.class.getResource(FXMLFile));
-            Parent root = loader.load();
-            App.stage.getScene().setRoot(root);
-            return Objects.requireNonNull(loader.getController(), " has no fx:controller");
-        } catch (IOException e){
-            throw new UncheckedIOException("Couldn't load FXML file" + FXMLFile, e);
-        }
+    private record LoadedScreen(Parent root, Object controller) {}
+
+    private static final Map<String, LoadedScreen> screens = new HashMap<>();
+
+    public static <T> T switchTo(String FXMLFile) {
+        return switchTo(FXMLFile, (r) -> {});
     }
 
-    public static <T> void switchTo(String FXMLFile, Consumer<T> controller){
+    public static <T> T switchTo(String FXMLFile, Consumer<T> setup){
+            LoadedScreen screen = screens.computeIfAbsent(FXMLFile, SceneManager::load);
+            T controller = (T) screen.controller();
+            setup.accept(controller);
+            App.stage.getScene().setRoot(screen.root);
+            return controller;
+    }
+
+    private static LoadedScreen load(String FXMLFile) {
         try {
             FXMLLoader loader = new FXMLLoader(App.class.getResource(FXMLFile));
             Parent root = loader.load();
-            controller.accept(loader.getController());
-            App.stage.getScene().setRoot(root);
-        } catch (IOException e){
-            throw new UncheckedIOException("Couldn't load FXML file" + FXMLFile, e);
+            if (loader.getController() == null) {
+                throw new IllegalStateException(FXMLFile + "has no controller");
+            }
+            return new LoadedScreen(root, loader.getController());
+        } catch (IOException e) {
+            throw new UncheckedIOException("Couldn't load file " + FXMLFile, e);
         }
     }
 
