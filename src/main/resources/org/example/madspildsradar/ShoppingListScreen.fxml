@@ -41,6 +41,7 @@
 <?import javafx.scene.layout.HBox?>
 
 
+<?import javafx.geometry.Insets?>
 <View stylesheets = "@olive.css"
       maxHeight="-Infinity"
       maxWidth="-Infinity"
@@ -61,7 +62,11 @@
                 </HBox>
                 <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutY="78.0" prefHeight="521.0" prefWidth="335.0">
                     <content>
-                        <FlowPane fx:id="shoppinglistFlowPane" orientation="VERTICAL" prefHeight="530.0" prefWidth="319.0" rowValignment="TOP" />
+                        <FlowPane fx:id="productFlowPane" prefHeight="530.0" prefWidth="320.0" rowValignment="TOP"  columnHalignment="CENTER" vgap="20" hgap="20">
+                            <padding>
+                                <Insets top="10" left="22"/>
+                            </padding>
+                        </FlowPane>
                     </content>
                 </ScrollPane>
             </children>

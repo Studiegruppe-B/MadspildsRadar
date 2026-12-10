@@ -18,12 +18,12 @@ public class ShoppingListController {
     }
 
     @FXML
-    private FlowPane shoppinglistFlowPane;
+    public FlowPane productFlowPane;
 
     @FXML
     public void initialize() {
         for (ShoppingListEntry sle : App.wasteRadar.getUser().getShoppingList().getEntries().keySet()) {
-                shoppinglistFlowPane.getChildren().add(createCard(sle.getProduct()));
+                productFlowPane.getChildren().add(createCard(sle.getProduct()));
 
         }
     }
