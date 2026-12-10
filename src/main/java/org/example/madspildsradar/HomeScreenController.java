@@ -41,7 +41,7 @@ public class HomeScreenController {
 
     @FXML
     private void onProductButtonClick(){
-        SceneManager.switchTo("ProductScreen.fxml");
+        OfferScreenController controller = SceneManager.switchTo("OfferScreen.fxml");
     }
 
     public Parent createCard(Offer o) {

@@ -7,6 +7,8 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
+import main.ShoppingList;
+import main.User;
 import main.WasteRadar;
 
 import java.io.IOException;
@@ -21,13 +23,18 @@ public class App extends Application {
     public static Stage stage;
 
     public static WasteRadar wasteRadar;
+    public static User user;
+    public static ShoppingList shoppingList;
     public static Image DEFAULT_IMAGE = new Image("https://github.com/Studiegruppe-B/MadspildsRadar/blob/development/data/No_Image.png?raw=true", 80, 80, true, true ,true);
+    public static String NULL_IMAGE_URL = "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image";
 
 
     @Override
     public void start(Stage stage) throws IOException {
         App.stage = stage;
         App.wasteRadar = new WasteRadar();
+        App.user = wasteRadar.getUser();
+        App.shoppingList = user.getShoppingList();
         App.wasteRadar.load();
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
