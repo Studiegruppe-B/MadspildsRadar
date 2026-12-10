@@ -27,6 +27,7 @@ public class App extends Application {
     public static String NULL_IMAGE_URL = "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image";
 
 
+
     @Override
     public void start(Stage stage) throws IOException {
         App.stage = stage;

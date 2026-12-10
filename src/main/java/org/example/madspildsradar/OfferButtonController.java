@@ -4,6 +4,7 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
+import javafx.scene.text.Text;
 import main.Offer;
 
 public class OfferButtonController {
@@ -15,6 +16,7 @@ public class OfferButtonController {
     @FXML Label offerStockLabel;
     @FXML Label offerDescriptionLabel;
     @FXML Label offerPriceLabel;
+    @FXML Text offerOriginalPriceText;
 
     public void setOffer(Offer offer) {
         this.offer = offer;
@@ -30,7 +32,7 @@ public class OfferButtonController {
         offerPriceLabel.setText(Double.toString(offer.getPrice()));
         offerDescriptionLabel.setText(offer.getProduct().getDescription());
         offerStockLabel.setText(Integer.toString(offer.getStock()));
-
+        offerOriginalPriceText.setText(Double.toString(offer.getOriginalPrice()));
     }
 
     public void onOfferViewClick(){
