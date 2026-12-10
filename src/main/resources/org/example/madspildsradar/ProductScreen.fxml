@@ -35,92 +35,143 @@
 <?import com.gluonhq.charm.glisten.control.Icon?>
 <?import com.gluonhq.charm.glisten.mvc.View?>
 <?import javafx.geometry.Insets?>
-<?import javafx.scene.chart.AreaChart?>
-<?import javafx.scene.chart.CategoryAxis?>
-<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.Group?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
 <?import javafx.scene.control.ScrollPane?>
-<?import javafx.scene.control.TableColumn?>
-<?import javafx.scene.control.TableView?>
-<?import javafx.scene.control.ToggleButton?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<View stylesheets = "@olive.css"
-      maxHeight="-Infinity"
-      maxWidth="-Infinity"
-      minHeight="-Infinity"
-      minWidth="-Infinity"
-      prefHeight="600.0"
-      prefWidth="335.0"
-      xmlns="http://javafx.com/javafx/27.0.1.1"
-      xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="org.example.madspildsradar.ProductScreenController">
+<View maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="335.0" stylesheets="@olive.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ProductScreenController">
     <center>
-        <ScrollPane hbarPolicy="NEVER" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" BorderPane.alignment="CENTER">
             <content>
                 <VBox alignment="TOP_CENTER" spacing="15.0">
+                    <padding>
+                        <Insets bottom="15.0" left="10.0" right="10.0" />
+                    </padding>
                     <children>
-                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="334.0" spacing="100.0">
+
+                        <!-- Header: back arrow on the left, product name centered on the screen -->
+                        <StackPane minHeight="50.0">
                             <children>
-                                <Icon fx:id="backButton" content="ARROW_BACK" onMouseClicked="#onBackButtonClick" />
-                                <Label fx:id="offerStockLabel" prefHeight="20.0" prefWidth="70.0" text="In Stock:">
+                                <Group StackPane.alignment="CENTER_LEFT">
+                                    <children>
+                                        <Icon fx:id="backButton" content="ARROW_BACK" onMouseClicked="#onBackButtonClick" />
+                                    </children>
+                                </Group>
+                                <Label fx:id="offerDescriptionLabel" alignment="CENTER" text="{description}" textAlignment="CENTER" wrapText="true" StackPane.alignment="CENTER">
                                     <font>
-                                        <Font size="14.0" />
+                                        <Font name="Roboto Bold" size="16.0" />
                                     </font>
+                                    <!-- keeps long names clear of the back arrow -->
+                                    <StackPane.margin>
+                                        <Insets left="40.0" right="40.0" />
+                                    </StackPane.margin>
                                 </Label>
                             </children>
-                        </HBox>
-                        <ImageView fx:id="offerImage" fitHeight="383.0" fitWidth="310.0" pickOnBounds="true" preserveRatio="true" />
-                        <HBox prefWidth="200.0">
-                            <children>
-                                <Label fx:id="descriptionLabel" text="Product Description:" />
-                            </children>
-                        </HBox>
-                        <HBox prefHeight="20.0" prefWidth="200.0">
-                            <children>
-                                <Label fx:id="inCardLabel" text="In Card:" />
-                            </children>
-                        </HBox>
-                        <HBox alignment="CENTER_LEFT" prefHeight="33.0" prefWidth="335.0" spacing="28.0">
-                            <children>
-                                <Icon fx:id="removeButton" content="REMOVE_SHOPPING_CART" onMouseClicked="#onRemoveButtonClick" prefHeight="118.0" prefWidth="44.0" />
-                                <Icon fx:id="addButton" content="ADD_SHOPPING_CART" onMouseClicked="#onAddButtonClick">
-                                    <HBox.margin>
-                                        <Insets />
-                                    </HBox.margin>
-                                </Icon>
-                                <Label fx:id="offerPriceLabel" text="Price:" />
-                                <Label fx:id="discountLabel" text="Discount:" />
-                            </children>
-                        </HBox>
-                        <ToggleButton fx:id="offerToggle" mnemonicParsing="false" onAction="#onSwitchViewClick" text="Switch View" />
-                        <StackPane prefHeight="150.0" prefWidth="200.0">
-                            <children>
-                                <AreaChart maxHeight="310.0" maxWidth="310.0" minHeight="310.0" minWidth="310.0" prefHeight="310.0" prefWidth="310.0" title="Price History">
-                                    <xAxis>
-                                        <CategoryAxis label="Date" />
-                                    </xAxis>
-                                    <yAxis>
-                                        <NumberAxis label="Price" side="LEFT" />
-                                    </yAxis>
-                                </AreaChart>
-                                <TableView maxHeight="310.0" maxWidth="310.0" minHeight="310.0" minWidth="310.0" prefHeight="310.0" prefWidth="310.0">
-                                    <columns>
-                                        <TableColumn fx:id="dateColumn" prefWidth="75.0" text="Date" />
-                                        <TableColumn fx:id="priceColumn" prefWidth="75.0" text="Price" />
-                                    </columns>
-                                    <columnResizePolicy>
-                                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
-                                    </columnResizePolicy>
-                                </TableView>
-                            </children>
                         </StackPane>
+
+                        <ImageView fx:id="offerImage" fitHeight="420.0" fitWidth="310.0" pickOnBounds="true" preserveRatio="true" />
+
+                        <!-- Product info -->
+                        <VBox spacing="10.0">
+                            <children>
+                                <HBox spacing="5.0">
+                                    <children>
+                                        <Label text="Stock:">
+                                 <font>
+                                    <Font name="Roboto" size="13.0" />
+                                 </font></Label>
+                                        <Label fx:id="offerStockLabel" text="{stock}">
+                                 <font>
+                                    <Font name="Roboto" size="13.0" />
+                                 </font></Label>
+                                    </children>
+                                </HBox>
+                                <HBox spacing="5.0">
+                                    <children>
+                                        <Label text="In cart:">
+                                 <font>
+                                    <Font name="Roboto" size="13.0" />
+                                 </font></Label>
+                                        <Label fx:id="inCartLabel" text="{cart}">
+                                 <font>
+                                    <Font name="Roboto" size="13.0" />
+                                 </font></Label>
+                                    </children>
+                                </HBox>
+
+                                <!-- Cart buttons on the left, price and discount pushed to the right -->
+                                <HBox alignment="CENTER_LEFT" spacing="15.0">
+                                    <children>
+                                        <Icon fx:id="removeButton" content="REMOVE_SHOPPING_CART" onMouseClicked="#onRemoveButtonClick" />
+                                        <Icon fx:id="addButton" content="ADD_SHOPPING_CART" onMouseClicked="#onAddButtonClick" />
+                                        <Region HBox.hgrow="ALWAYS" />
+                                        <VBox alignment="CENTER_RIGHT">
+                                            <children>
+                                    <HBox>
+                                       <children>
+                                                      <Label text="Price:">
+                                                          <font>
+                                                              <Font name="Roboto" size="16.0" />
+                                                          </font>
+                                                      </Label>
+                                          <Label fx:id="offerPriceLabel" text="{price}">
+                                             <font>
+                                                <Font name="Roboto" size="16.0" />
+                                             </font>
+                                             <padding>
+                                                <Insets left="5.0" />
+                                             </padding>
+                                          </Label>
+                                       </children>
+                                    </HBox>
+                                    <HBox>
+                                       <children>
+                                                      <Label text="Original price:">
+                                             <font>
+                                                <Font name="Roboto" size="13.0" />
+                                             </font>
+                                          </Label>
+                                          <Label fx:id="discountLabel" text="{orignal_price}">
+                                             <padding>
+                                                <Insets left="5.0" />
+                                             </padding>
+                                             <font>
+                                                <Font name="Roboto" size="13.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </HBox>
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+
+                        <!-- Price history: one row per price observation -->
+                        <VBox spacing="5.0">
+                            <children>
+                                <Label text="Price History">
+                                    <font>
+                                        <Font size="16.0" />
+                                    </font>
+                                </Label>
+                                <ListView fx:id="priceHistoryList" prefHeight="250.0">
+                                    <placeholder>
+                                        <Label text="No price observations yet" />
+                                    </placeholder>
+                                </ListView>
+                            </children>
+                        </VBox>
+
                     </children>
                 </VBox>
             </content>

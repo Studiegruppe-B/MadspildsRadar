@@ -30,7 +30,6 @@ public class OfferButtonController {
             image = new Image(imageUrl, 80, 80, true, true, true);
         }
 
-
         offerView.setImage(image);
         offerPriceLabel.setText(Double.toString(offer.getPrice()));
         offerDescriptionLabel.setText(offer.getProduct().getDescription());

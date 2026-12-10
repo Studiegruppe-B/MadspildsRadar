@@ -58,7 +58,6 @@ public class HomeScreenController {
             System.out.println(e);
         }
 
-
         return null;
     }
 
