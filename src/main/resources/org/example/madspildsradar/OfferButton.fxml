@@ -1,55 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import com.gluonhq.charm.glisten.control.Icon?>
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.image.ImageView?>
-<?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<?import javafx.scene.layout.StackPane?>
 <BorderPane styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.OfferButtonController">
     <center>
         <StackPane onMouseClicked="#onOfferViewClick" prefHeight="80.0" prefWidth="80.0" BorderPane.alignment="CENTER">
             <children>
-                <ImageView fx:id="offerView" fitHeight="80.0" fitWidth="80.0" layoutX="1.0" layoutY="-1.0"  pickOnBounds="true" preserveRatio="true" />
+                <ImageView fx:id="offerView" fitHeight="80.0" fitWidth="80.0" layoutX="1.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true" />
             </children>
         </StackPane>
     </center>
     <top>
         <VBox prefHeight="50.0" prefWidth="120.0" BorderPane.alignment="CENTER">
             <children>
-                <HBox prefHeight="25.0" spacing="6.0">
+                <HBox alignment="CENTER_LEFT" prefHeight="25.0">
                     <children>
-                        <Icon fx:id="offerRemove" content="REMOVE" onMouseClicked="#onOfferRemoveClick" />
-                        <Icon fx:id="offerAdd" content="ADD" onMouseClicked="#onOfferAddClick" />
+                  <HBox alignment="CENTER_LEFT">
+                     <children>
+                              <Icon fx:id="offerRemove" content="REMOVE" onMouseClicked="#onOfferRemoveClick" />
+                              <Icon fx:id="offerAdd" content="ADD" onMouseClicked="#onOfferAddClick">
+                           <padding>
+                              <Insets right="6.0" />
+                           </padding>
+                        </Icon>
+                     </children>
+                  </HBox>
+                  <Region HBox.hgrow="ALWAYS" />
+                  <HBox alignment="CENTER_RIGHT">
+                     <children>
+                            <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="18.0" text="Stock:">
+                                <font>
+                                    <Font size="10.0" />
+                                </font>
+                           <padding>
+                              <Insets right="6.0" />
+                           </padding>
+                            </Label>
+                        <Label fx:id="offerStockLabel" alignment="CENTER" contentDisplay="CENTER" prefHeight="18.0" text="{stock}">
+                           <font>
+                              <Font size="10.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </HBox>
                     </children>
                 </HBox>
-                <Label fx:id="offerStockLabel" prefHeight="18.0" prefWidth="54.0" text="Stock:">
-                    <font>
-                        <Font size="10.0" />
-                    </font>
-                </Label>
-                <Label fx:id="offerCardLabel" prefHeight="18.0" prefWidth="54.0" text="Card:">
-                    <font>
-                        <Font size="10.0" />
-                    </font>
-                </Label>
             </children>
         </VBox>
     </top>
     <bottom>
         <VBox prefHeight="50.0" prefWidth="100.0" BorderPane.alignment="CENTER">
             <children>
-                <Label fx:id="offerDescriptionLabel" maxHeight="32.0" prefHeight="32.0" prefWidth="120.0" text="Description" wrapText="true">
+                <Label fx:id="offerDescriptionLabel" maxHeight="32.0" prefHeight="32.0" prefWidth="120.0" text="{description}" wrapText="true">
                     <font>
                         <Font size="9.0" />
                     </font>
                 </Label>
-                <Label fx:id="offerPriceLabel" alignment="CENTER" prefHeight="18.0" prefWidth="122.0" text="Price" />
+                <Label fx:id="offerPriceLabel" alignment="CENTER" prefHeight="18.0" prefWidth="122.0" text="{price}" />
             </children>
         </VBox>
     </bottom>
