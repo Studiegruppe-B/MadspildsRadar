@@ -39,20 +39,15 @@ public class App extends Application {
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 
-        // Gluon controls (Icon, BottomNavigation, ...) are styled by Glisten's
-        // stylesheet, which also loads the Material Design icon font. In a Gluon
-        // Mobile app AppManager adds it; in plain JavaFX we add it ourselves.
         scene.getStylesheets().add(glistenStylesheet());
         Swatch.GREEN.assignTo(scene);
 
         stage.setTitle("MadspildsRadar");
         stage.setScene(scene);
+        stage.setResizable(false);
         stage.show();
     }
 
-    // glisten.css sits in a package of Glisten's module that isn't open to us, so
-    // Icon.class.getResource("glisten.css") returns null. Point at the file inside
-    // Glisten's jar instead; its relative font URLs then resolve from the same jar.
     private static String glistenStylesheet() {
         URL glistenJar = Icon.class.getProtectionDomain().getCodeSource().getLocation();
         return "jar:" + glistenJar.toExternalForm() + "!/com/gluonhq/charm/glisten/control/glisten.css";
