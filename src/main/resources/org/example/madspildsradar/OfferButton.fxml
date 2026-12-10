@@ -38,7 +38,7 @@
                     <children>
                   <HBox alignment="CENTER_LEFT">
                      <children>
-                              <Icon fx:id="offerAdd" content="SHOPPING_CART" onMouseClicked="#onOfferAddClick" opacity="0.9">
+                              <Icon fx:id="offerAdd" content="ADD_SHOPPING_CART" onMouseClicked="#onOfferAddClick" opacity="0.9">
                            <padding>
                               <Insets right="6.0" />
                            </padding>

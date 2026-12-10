@@ -235,3 +235,26 @@
     -fx-background-color: derive(-olive-moss, 10%);
     -fx-border-color: -olive-cream;
 }
+
+/* Price history list (OfferScreen) */
+.list-view.price-history {
+    -fx-background-color: #2A2D25;
+    -fx-background-radius: 8;
+    -fx-border-color: -olive-charcoal;
+    -fx-border-radius: 8;
+    -fx-padding: 4;
+}
+.list-view.price-history .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: -olive-cream;
+    -fx-padding: 6 8;
+}
+.list-view.price-history .list-cell:filled:odd {
+    -fx-background-color: rgba(236, 223, 204, 0.04);
+}
+.list-view.price-history .list-cell:filled:hover {
+    -fx-background-color: #34382E;
+}
+.list-view.price-history .list-cell:filled:selected {
+    -fx-background-color: -olive-moss;
+}

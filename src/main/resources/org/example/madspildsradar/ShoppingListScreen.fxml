@@ -35,11 +35,9 @@
 <?import com.gluonhq.charm.glisten.control.Icon?>
 <?import com.gluonhq.charm.glisten.mvc.View?>
 <?import javafx.scene.control.ScrollPane?>
-<?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.FlowPane?>
 <?import javafx.scene.layout.HBox?>
-
 
 <View stylesheets = "@olive.css"
       maxHeight="-Infinity"
@@ -51,20 +49,21 @@
       xmlns="http://javafx.com/javafx/27.0.1.1"
       xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="org.example.madspildsradar.ShoppingListController">
-    <center>
-        <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+
+    <!-- Top bar: same 50px height as HomeScreen and OfferScreen, fixed above the scrolling list -->
+    <top>
+        <HBox alignment="CENTER" minHeight="50.0" prefHeight="50.0">
             <children>
-                <HBox alignment="CENTER" layoutY="14.0" prefHeight="50.0" prefWidth="335.0" spacing="100.0">
-                    <children>
-                        <Icon fx:id="homeButton" content="HOME" onMouseClicked="#onHomeButtonClick" />
-                    </children>
-                </HBox>
-                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutY="78.0" prefHeight="521.0" prefWidth="335.0">
-                    <content>
-                        <FlowPane fx:id="shoppinglistFlowPane" orientation="VERTICAL" prefHeight="530.0" prefWidth="319.0" rowValignment="TOP" />
-                    </content>
-                </ScrollPane>
+                <Icon fx:id="homeButton" content="HOME" onMouseClicked="#onHomeButtonClick" />
             </children>
-        </AnchorPane>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" BorderPane.alignment="CENTER">
+            <content>
+                <FlowPane fx:id="shoppinglistFlowPane" orientation="VERTICAL" prefHeight="530.0" prefWidth="319.0" rowValignment="TOP" />
+            </content>
+        </ScrollPane>
     </center>
 </View>
