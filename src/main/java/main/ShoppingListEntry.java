@@ -1,19 +1,21 @@
 package main;
 
+import java.util.Date;
+
 public class ShoppingListEntry {
     private Product product;
     private String date;
 
     public ShoppingListEntry(Product product){
         this.product = product;
-        this.date = date;
+        this.date = new Date().toString();
     }
 
     public Product getProduct() {
         return this.product;
     }
 
-    public String getdate(){
+    public String getDate(){
         return this.date;
     }
 

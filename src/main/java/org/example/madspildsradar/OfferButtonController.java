@@ -6,13 +6,14 @@ import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.text.Text;
 import main.Offer;
+import main.Product;
+import main.ShoppingListEntry;
 
 public class OfferButtonController {
     Offer offer;
     Image image;
 
     @FXML ImageView offerView;
-    @FXML Label offerCardLabel;
     @FXML Label offerStockLabel;
     @FXML Label offerDescriptionLabel;
     @FXML Label offerPriceLabel;
@@ -41,11 +42,9 @@ public class OfferButtonController {
         });
     }
 
-    public void onOfferRemoveClick(){
-
-    }
-
     public void onOfferAddClick(){
-
+        Product product = offer.getProduct();
+        System.out.println("Added " + product.getDescription() + " to the shopping list.");
+        App.user.getShoppingList().add(new ShoppingListEntry(offer.getProduct()));
     }
 }
