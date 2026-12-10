@@ -16,9 +16,7 @@ import java.net.URL;
 
 public class App extends Application {
 
-    public static void main(String[] args) {
-        launch(args);
-    }
+    private final static String APPLICATION_TITLE = "WasteRadar";
 
     public static Stage stage;
 
@@ -42,10 +40,14 @@ public class App extends Application {
         scene.getStylesheets().add(glistenStylesheet());
         Swatch.GREEN.assignTo(scene);
 
-        stage.setTitle("MadspildsRadar");
+        stage.setTitle(APPLICATION_TITLE);
         stage.setScene(scene);
         stage.setResizable(false);
         stage.show();
+    }
+
+    public static void main(String[] args) {
+        launch(args);
     }
 
     private static String glistenStylesheet() {
