@@ -9,7 +9,11 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane styleClass="product-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ProductButtonController">
+<BorderPane stylesheets = "@olive.css"
+            styleClass="product-card"
+            xmlns="http://javafx.com/javafx/27.0.1.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.madspildsradar.ProductButtonController">
     <center>
         <StackPane prefHeight="80.0" prefWidth="80.0" BorderPane.alignment="CENTER">
             <children>
@@ -24,11 +28,6 @@
                     <children>
                     </children>
                 </HBox>
-                <Label fx:id="productCardLabel" prefHeight="18.0" prefWidth="54.0" text="Card:">
-                    <font>
-                        <Font size="10.0" />
-                    </font>
-                </Label>
             </children>
         </VBox>
     </top>
