@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
 <?import com.gluonhq.charm.glisten.control.Icon?>
 <?import com.gluonhq.charm.glisten.mvc.View?>
 <?import javafx.geometry.Insets?>
@@ -18,7 +17,7 @@
 
 <View maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="335.0" stylesheets="@olive.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.OfferScreenController">
     <center>
-        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" BorderPane.alignment="CENTER">
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" hmax="0.0" BorderPane.alignment="CENTER">
             <content>
                 <VBox alignment="TOP_CENTER" spacing="15.0">
                     <padding>
@@ -45,8 +44,12 @@
                                 </Label>
                             </children>
                         </StackPane>
-
-                        <ImageView fx:id="offerImage" fitHeight="420.0" fitWidth="310.0" pickOnBounds="true" preserveRatio="true" />
+                  <StackPane prefHeight="420.0">
+                     <children>
+      
+                                          <ImageView fx:id="offerImage" fitHeight="420.0" fitWidth="310.0" pickOnBounds="true" preserveRatio="true" />
+                     </children>
+                  </StackPane>
 
                         <!-- Product info -->
                         <VBox spacing="10.0">
@@ -133,7 +136,7 @@
                                         <Font size="16.0" />
                                     </font>
                                 </Label>
-                                <ListView fx:id="priceHistoryList" prefHeight="250.0">
+                                <ListView fx:id="priceHistoryList" focusTraversable="false" prefHeight="250.0">
                                     <placeholder>
                                         <Label text="No price observations yet" />
                                     </placeholder>
