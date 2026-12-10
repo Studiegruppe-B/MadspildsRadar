@@ -5,11 +5,14 @@ import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import main.Offer;
+import main.Product;
 
 
 public class OfferButtonController {
 
     private static String NULL_IMAGE_URL = "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image";
+
+    Product product;
 
     Offer offer;
 
@@ -38,8 +41,9 @@ public class OfferButtonController {
 
     }
 
-    public void onOfferViewClick(){
 
+    public void onOfferViewClick(){
+        SceneManager.switchTo("ProductScreen.fxml");
     }
 
     public void onOfferRemoveClick(){

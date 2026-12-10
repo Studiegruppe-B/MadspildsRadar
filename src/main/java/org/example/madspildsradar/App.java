@@ -7,6 +7,8 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
+import main.Product;
+import main.ShoppingListEntry;
 import main.WasteRadar;
 
 import java.io.IOException;
@@ -17,6 +19,8 @@ public class App extends Application {
     public static void main(String[] args) {
         launch(args);
     }
+
+
 
     public static Stage stage;
 
