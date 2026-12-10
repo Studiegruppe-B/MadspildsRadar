@@ -12,7 +12,7 @@ public class WasteRadar  {
     private final DataRepository dataRepository = new SQLRepository();
     private final ProductCatalog productCatalog = new ProductCatalog();
 
-    private Map<String, Store> stores = new HashMap<>();
+    public static Map<String, Store> stores = new HashMap<>();
 
 
     public void load() {

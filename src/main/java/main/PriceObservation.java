@@ -25,6 +25,14 @@ public class PriceObservation {
         return storeId;
     }
 
+    private String getStoreName() {
+        try {
+            return WasteRadar.stores.get(storeId).getName();
+        } catch (RuntimeException e) {
+            return "Unknown Store";
+        }
+    }
+
     @Override
     public boolean equals(Object o) {
         return o instanceof PriceObservation other
@@ -40,6 +48,6 @@ public class PriceObservation {
 
     @Override
     public String toString() {
-        return price + " kr at " + storeId + " (" + observedAt + ")";
+        return price + " kr at " + getStoreName() + " (" + observedAt + ")";
     }
 }
