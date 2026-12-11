@@ -19,9 +19,11 @@ import java.util.Map;
 
 public class ShoppingListController {
 
+    private record Row(Node node, Updatable updater) {}
+
     @FXML
     ListView<Node> productList;
-    Map<String, Node> entries = new HashMap<>();
+    Map<String, Row> entries = new HashMap<>();
 
     @FXML
     private void onBackButtonClick(){
@@ -33,10 +35,11 @@ public class ShoppingListController {
             entries.computeIfAbsent(entry.getProduct().getEan(), ean -> createRow(entry));
         }
 
-        productList.getItems().setAll(entries.values());
+        productList.getItems().setAll(entries.values().stream().map(Row::node).toList());
+        entries.values().forEach(row -> row.updater().update());
     }
 
-    private Parent createRow(ShoppingListEntry entry) {
+    private Row createRow(ShoppingListEntry entry) {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("ShoppingListRow.fxml"));
 
         try {
@@ -45,7 +48,7 @@ public class ShoppingListController {
             offerCard.setCache(true);
             offerCard.setCacheHint(javafx.scene.CacheHint.SPEED);
             controller.setEntry(entry);
-            return offerCard;
+            return new Row(offerCard, controller);
         } catch (IOException e) {
             System.out.println(e);
         }

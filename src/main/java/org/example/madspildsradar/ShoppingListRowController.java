@@ -7,7 +7,7 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import main.ShoppingListEntry;
 
-public class ShoppingListRowController {
+public class ShoppingListRowController implements Updatable{
 
     ShoppingListEntry entry;
 
@@ -15,6 +15,10 @@ public class ShoppingListRowController {
     @FXML Label inCartLabel;
     @FXML Label productNameLabel;
 
+    @Override
+    public void update() {
+        updateLabel();
+    }
 
     public void setEntry(ShoppingListEntry entry) {
         this.entry = entry;
@@ -36,5 +40,11 @@ public class ShoppingListRowController {
     }
 
     public void addClicked(MouseEvent mouseEvent) {
+        App.shoppingList.add(this.entry);
+        updateLabel();
+    }
+
+    public void updateLabel() {
+        this.inCartLabel.setText(Integer.toString(App.user.getShoppingList().count(entry.getProduct().getEan())));
     }
 }
