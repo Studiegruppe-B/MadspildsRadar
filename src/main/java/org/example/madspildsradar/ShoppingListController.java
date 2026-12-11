@@ -6,6 +6,6 @@ public class ShoppingListController {
 
     @FXML
     private void onHomeButtonClick(){
-        SceneManager.switchTo("HomeScreen.fxml");
+        SceneManager.switchTo("StoreOffers.fxml");
     }
 }

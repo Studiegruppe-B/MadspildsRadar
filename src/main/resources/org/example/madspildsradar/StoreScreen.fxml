@@ -4,7 +4,6 @@
 <?import com.gluonhq.charm.glisten.mvc.View?>
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.ScrollPane?>
-<?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
@@ -20,26 +19,26 @@
       xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="org.example.madspildsradar.StoreScreenController">
 
-    <center>
-        <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+    <!-- Top bar: same 50px bar as the other screens, fixed above the scrolling store list -->
+    <top>
+        <HBox alignment="CENTER" minHeight="50.0" prefHeight="50.0" spacing="100.0">
             <children>
-                <HBox alignment="CENTER" layoutY="14.0" prefHeight="50.0" prefWidth="335.0" spacing="100.0">
-                    <children>
-                        <Icon fx:id="homeButton" content="HOME" onMouseClicked="#onHomeButtonClick" />
-                        <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
-                        <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
-                    </children>
-                </HBox>
-                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="1.0" layoutY="79.0" prefHeight="521.0" prefWidth="335">
-                    <content>
-                        <VBox fx:id="storeList" spacing="12">
-                            <padding>
-                                <Insets top="10" right="16" bottom="16" left="16"/>
-                            </padding>
-                        </VBox>
-                    </content>
-                </ScrollPane>
+                <Icon fx:id="homeButton" content="HOME" onMouseClicked="#onHomeButtonClick" />
+                <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
+                <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
             </children>
-        </AnchorPane>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" BorderPane.alignment="CENTER">
+            <content>
+                <VBox fx:id="storeList" spacing="12">
+                    <padding>
+                        <Insets top="10" right="16" bottom="16" left="16"/>
+                    </padding>
+                </VBox>
+            </content>
+        </ScrollPane>
     </center>
 </View>

@@ -22,6 +22,8 @@ public class StoreRowController {
 
     @FXML
     private void onStoreOffersClick() {
-        // til hvis man vil have knapperne til at virke i fremtiden
+        SceneManager.<StoreOffersController>switchTo("StoreOffers.fxml", controller -> {
+            controller.setStore(store);
+        });
     }
 }
