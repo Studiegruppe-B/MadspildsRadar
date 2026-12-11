@@ -8,21 +8,21 @@
 <?import javafx.scene.shape.Circle?>
 <?import javafx.scene.text.Font?>
 
-<HBox alignment="CENTER_LEFT" spacing="8.0" styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ShoppingListRowController">
+<HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="offer-card" style="-fx-padding: 8 8 8 10;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ShoppingListRowController">
     <children>
-      <ImageView fx:id="productImage" fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" />
-        <Label fx:id="productNameLabel" maxWidth="170.0" text="{description}" HBox.hgrow="ALWAYS">
+      <ImageView fx:id="productImage" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
+        <Label fx:id="productNameLabel" maxWidth="200.0" text="{description}" HBox.hgrow="ALWAYS">
             <font>
-                <Font size="14.0" />
+                <Font size="16.0" />
             </font>
         </Label>
       <Icon content="REMOVE" onMouseClicked="#removeClicked" />
       <StackPane>
          <children>
-            <Circle fill="#ffffff00" radius="10.0" stroke="WHITE" strokeType="INSIDE" />
+            <Circle fill="#ffffff00" radius="12.0" stroke="WHITE" strokeType="INSIDE" />
             <Label fx:id="inCartLabel" text="{in_cart}">
                <font>
-                  <Font size="9.0" />
+                  <Font size="11.0" />
                </font>
             </Label>
          </children>
