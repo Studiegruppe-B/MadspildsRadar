@@ -43,7 +43,7 @@
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<View maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="335.0" stylesheets="@olive.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ShoppingListController">
+<View maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="390.0" stylesheets="@olive.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ShoppingListController">
 
     <!-- Top bar: same 50px height as HomeScreen and OfferScreen, fixed above the scrolling list -->
     <top>
@@ -73,7 +73,7 @@
     <center>
         <ScrollPane fitToWidth="true" hbarPolicy="NEVER" hmax="0.0" vmax="0.0" BorderPane.alignment="CENTER">
             <content>
-                <ListView fx:id="productList" maxWidth="342.0" orientation="VERTICAL" prefHeight="548.0" prefWidth="342.0" scaleShape="false" />
+                <ListView fx:id="productList" maxWidth="397.0" orientation="VERTICAL" prefHeight="650.0" prefWidth="397.0" scaleShape="false" />
             </content>
         </ScrollPane>
     </center>

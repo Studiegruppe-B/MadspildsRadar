@@ -19,8 +19,8 @@
       maxWidth="-Infinity"
       minHeight="-Infinity"
       minWidth="-Infinity"
-      prefHeight="600.0"
-      prefWidth="335.0"
+      prefHeight="700.0"
+      prefWidth="390.0"
       xmlns="http://javafx.com/javafx/27.0.1.1"
       xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="org.example.madspildsradar.StoreOffersController">
@@ -55,7 +55,7 @@
             <content>
                 <FlowPane fx:id="offerFlowPane" rowValignment="TOP" columnHalignment="CENTER" vgap="20" hgap="20">
                     <padding>
-                        <Insets top="10" left="22"/>
+                        <Insets top="10" left="50"/>
                     </padding>
                 </FlowPane>
             </content>
