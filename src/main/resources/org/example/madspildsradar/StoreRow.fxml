@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.Icon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox styleClass="offer-card" alignment="CENTER_LEFT" spacing="8.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.StoreRowController">
+    <children>
+        <Label fx:id="storeNameLabel" maxWidth="Infinity" text="Store" HBox.hgrow="ALWAYS">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Icon fx:id="storeInfoButton" content="INFO_OUTLINE" onMouseClicked="#onStoreInfoClick" />
+        <Button fx:id="storeOffersButton" styleClass="no-hover" mnemonicParsing="false" onAction="#onStoreOffersClick" text="Varer" />
+    </children>
+</HBox>

@@ -26,9 +26,10 @@
     <center>
         <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
             <children>
-                <HBox alignment="CENTER" layoutY="14.0" prefHeight="50.0" prefWidth="335.0" spacing="100.0">
+                <HBox alignment="CENTER" layoutY="14.0" prefHeight="50.0" prefWidth="335.0" spacing="60.0">
                     <children>
                         <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
+                        <Icon fx:id="storesButton" content="STORE" onMouseClicked="#onStoresButtonClick" />
                         <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
                         <Icon fx:id="exitButton" content="EXIT_TO_APP" onMouseClicked="#onExitButtonClick" />
                     </children>

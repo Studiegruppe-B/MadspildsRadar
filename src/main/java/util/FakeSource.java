@@ -52,7 +52,7 @@ public class FakeSource implements StoreSource{
             JsonNode root = mapper.readTree(jsonBody);
             for (JsonNode entry : root) {
                 JsonNode store = entry.path("store");
-                JsonNode address = entry.path("address");
+                JsonNode address = store.path("address");   // adressen ligger inde i store
 
                 List<ClearanceData> clearances = new ArrayList<>();
                 for (JsonNode clearance : entry.path("clearances")) {
