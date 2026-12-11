@@ -25,7 +25,7 @@ public class ShoppingListController {
 
     @FXML
     private void onBackButtonClick(){
-        SceneManager.switchTo("StoreScreen.fxml");
+        SceneManager.switchTo("StoresScreen.fxml");
     }
 
     public void setShoppingList(ShoppingList list) {
