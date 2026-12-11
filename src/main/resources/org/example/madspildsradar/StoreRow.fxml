@@ -6,14 +6,18 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.text.Font?>
 
-<HBox styleClass="offer-card" alignment="CENTER_LEFT" spacing="8.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.StoreRowController">
+<HBox styleClass="offer-card" style="-fx-padding: 8 8 8 10;" alignment="CENTER_LEFT" spacing="10.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.StoreRowController">
     <children>
         <Label fx:id="storeNameLabel" maxWidth="Infinity" text="Store" HBox.hgrow="ALWAYS">
             <font>
-                <Font size="14.0" />
+                <Font size="16.0" />
             </font>
         </Label>
         <Icon fx:id="storeInfoButton" content="INFO_OUTLINE" onMouseClicked="#onStoreInfoClick" />
-        <Button fx:id="storeOffersButton" styleClass="no-hover" mnemonicParsing="false" onAction="#onStoreOffersClick" text="Varer" />
+        <Button fx:id="storeOffersButton" styleClass="no-hover" mnemonicParsing="false" onAction="#onStoreOffersClick" text="Varer">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Button>
     </children>
 </HBox>

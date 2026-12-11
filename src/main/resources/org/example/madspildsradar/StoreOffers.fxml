@@ -55,7 +55,7 @@
             <content>
                 <FlowPane fx:id="offerFlowPane" rowValignment="TOP" columnHalignment="CENTER" vgap="20" hgap="20">
                     <padding>
-                        <Insets top="10" left="50"/>
+                        <Insets top="10" left="25"/>
                     </padding>
                 </FlowPane>
             </content>
