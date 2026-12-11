@@ -63,7 +63,7 @@ public class StoreOffersController {
 
     @FXML
     private void onBackButtonClick(){
-        SceneManager.switchTo("StoreScreen.fxml");
+        SceneManager.switchTo("StoresScreen.fxml");
     }
 
 

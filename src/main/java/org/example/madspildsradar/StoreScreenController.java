@@ -44,7 +44,7 @@ public class StoreScreenController {
 
     @FXML
     private void onHomeButtonClick() {
-        SceneManager.switchTo("StoreScreen.fxml");
+        SceneManager.switchTo("StoresScreen.fxml");
     }
 
     @FXML
