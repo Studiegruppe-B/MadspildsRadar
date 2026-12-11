@@ -67,19 +67,23 @@
                 </HBox>
             <HBox alignment="CENTER" prefHeight="24.0" prefWidth="120.0">
                <children>
-                      <Label fx:id="offerPriceLabel" alignment="CENTER" text="{price}" />
-                  <HBox alignment="BOTTOM_LEFT" prefHeight="0.0" prefWidth="30.0">
+                  <VBox alignment="CENTER">
                      <children>
-                        <Text fx:id="offerOriginalPriceText" strikethrough="true" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="axis-label" text="{oprice}">
-                           <font>
-                              <Font size="9.0" />
-                           </font>
-                        </Text>
+                            <Label fx:id="offerPriceLabel" alignment="CENTER" text="{price}" />
+                        <HBox alignment="CENTER" prefHeight="0.0" prefWidth="30.0">
+                           <children>
+                              <Text fx:id="offerOriginalPriceText" strikethrough="true" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="axis-label" text="{oprice}">
+                                 <font>
+                                    <Font size="9.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                           <padding>
+                              <Insets bottom="3.0" />
+                           </padding>
+                        </HBox>
                      </children>
-                     <padding>
-                        <Insets bottom="3.0" left="2.0" />
-                     </padding>
-                  </HBox>
+                  </VBox>
                </children>
             </HBox>
             </children>
