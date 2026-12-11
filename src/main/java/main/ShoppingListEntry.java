@@ -30,4 +30,9 @@ public class ShoppingListEntry {
     public int hashCode() { // ShoppingListEntry hashCode, stays the same, if it has the same product.
         return product.hashCode();
     }
+
+    @Override
+    public String toString(){
+        return getProduct().getDescription();
+    }
 }
