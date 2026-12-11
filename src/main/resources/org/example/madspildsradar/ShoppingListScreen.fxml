@@ -39,6 +39,7 @@
 <?import javafx.scene.layout.FlowPane?>
 <?import javafx.scene.layout.HBox?>
 
+<?import javafx.scene.control.ListView?>
 <View stylesheets = "@olive.css"
       maxHeight="-Infinity"
       maxWidth="-Infinity"
@@ -62,7 +63,7 @@
     <center>
         <ScrollPane fitToWidth="true" hbarPolicy="NEVER" BorderPane.alignment="CENTER">
             <content>
-                <FlowPane fx:id="shoppinglistFlowPane" orientation="VERTICAL" prefHeight="530.0" prefWidth="319.0" rowValignment="TOP" />
+                <ListView fx:id="productList" orientation="VERTICAL" prefHeight="530.0" prefWidth="319.0" />
             </content>
         </ScrollPane>
     </center>
