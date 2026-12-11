@@ -2,12 +2,16 @@
 
 <?import com.gluonhq.charm.glisten.control.Icon?>
 <?import com.gluonhq.charm.glisten.mvc.View?>
-<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.FlowPane?>
 <?import javafx.scene.layout.HBox?>
 
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.geometry.Insets?>
 <View stylesheets = "@olive.css"
       maxHeight="-Infinity"
       maxWidth="-Infinity"
@@ -25,6 +29,7 @@
             <children>
                 <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
                 <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
+                <Icon fx:id="storesButton" content="STORE" onMouseClicked="#onStoresButtonClick" />
                 <Icon fx:id="exitButton" content="EXIT_TO_APP" onMouseClicked="#onExitButtonClick" />
             </children>
         </HBox>

@@ -44,6 +44,11 @@ public class HomeScreenController {
         OfferScreenController controller = SceneManager.switchTo("OfferScreen.fxml");
     }
 
+    @FXML
+    private void onStoresButtonClick(){
+        SceneManager.switchTo("StoreScreen.fxml");
+    }
+
     public Parent createCard(Offer o) {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("OfferButton.fxml"));
 
