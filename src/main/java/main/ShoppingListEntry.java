@@ -33,6 +33,6 @@ public class ShoppingListEntry {
 
     @Override
     public String toString(){
-        return getProduct().getImageUrl()+ getProduct().getDescription();
+        return getProduct().getDescription();
     }
 }
