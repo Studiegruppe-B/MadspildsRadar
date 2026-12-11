@@ -49,7 +49,9 @@ public class StoreScreenController {
 
     @FXML
     private void onShoppingListButtonClick() {
-        SceneManager.switchTo("ShoppingListScreen.fxml");
+        SceneManager.<ShoppingListController>switchTo("ShoppingListScreen.fxml", controller -> {
+            controller.setShoppingList(App.user.getShoppingList());
+        });
     }
 
     @FXML

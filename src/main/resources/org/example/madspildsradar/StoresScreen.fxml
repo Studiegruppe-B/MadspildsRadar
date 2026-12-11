@@ -13,15 +13,15 @@
       maxWidth="-Infinity"
       minHeight="-Infinity"
       minWidth="-Infinity"
-      prefHeight="600.0"
-      prefWidth="335.0"
+      prefHeight="700.0"
+      prefWidth="390.0"
       xmlns="http://javafx.com/javafx/27.0.1.1"
       xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="org.example.madspildsradar.StoreScreenController">
 
     <!-- Top bar: same 50px bar as the other screens, fixed above the scrolling store list -->
     <top>
-        <HBox alignment="CENTER" minHeight="50.0" prefHeight="50.0" spacing="100.0">
+        <HBox alignment="CENTER" minHeight="50.0" prefHeight="50.0" spacing="120.0">
             <children>
                 <Icon fx:id="homeButton" content="HOME" onMouseClicked="#onHomeButtonClick" />
                 <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
