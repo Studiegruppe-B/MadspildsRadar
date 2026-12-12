@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<HBox styleClass="offer-card" style="-fx-padding: 8 8 8 10;" alignment="CENTER_LEFT" spacing="10.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.StoreRowController">
+<HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-padding: 8 8 8 10;" styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.StoreRowController">
     <children>
       <VBox HBox.hgrow="ALWAYS">
          <children>
@@ -29,12 +29,18 @@
               <Icon fx:id="storeInfoButton" content="INFO_OUTLINE" onMouseClicked="#onStoreInfoClick" />
          </graphic>
          <tooltip>
-            <Tooltip fx:id="infoTooltip" showDelay="100ms" hideDelay="0ms" text="{offers}" />
+            <Tooltip fx:id="infoTooltip" autoFix="false" hideDelay="0ms" showDelay="100ms" text="{offers}">
+               <font>
+                  <Font size="18.0" />
+               </font></Tooltip>
          </tooltip>
+         <font>
+            <Font size="18.0" />
+         </font>
       </Label>
-        <Button fx:id="storeOffersButton" mnemonicParsing="false" onAction="#onStoreOffersClick" styleClass="no-hover" text="Offers" >
+        <Button fx:id="storeOffersButton" mnemonicParsing="false" onAction="#onStoreOffersClick" styleClass="no-hover" text="Offers">
             <font>
-                <Font size="14.0"/>
+                <Font size="14.0" />
             </font>
         </Button>
     </children>
