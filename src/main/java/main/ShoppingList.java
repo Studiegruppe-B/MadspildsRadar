@@ -14,13 +14,15 @@ public class ShoppingList {
     }
 
     public void remove(ShoppingListEntry entry) {
-        if (entries.get(entry) > 1) {
-            entries.merge(entry, -1, Integer::sum);
-        } else {
-            entries.remove(entry);
+        Integer newCount = entries.computeIfPresent(entry,
+                (e, count) -> count > 1 ? count - 1 : null);
+
+        if (newCount == null) {
             byEan.remove(entry.getProduct().getEan());
         }
     }
+
+
 
     public int count(String ean) {
         return contains(ean) ? entries.get(byEan.get(ean)) : 0;
