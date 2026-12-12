@@ -9,7 +9,7 @@ import main.ShoppingListEntry;
 
 public class ShoppingListRowController implements Updatable {
 
-    private Runnable onEmpty = () -> {};
+    private Runnable onEmpty = () -> {}; // Runs when the entry doesn't exist in the ShoppingList anymore.
 
     ShoppingListEntry entry;
 
@@ -43,7 +43,9 @@ public class ShoppingListRowController implements Updatable {
     }
 
     public void removeClicked(MouseEvent mouseEvent) {
-        if (App.shoppingList.remove(this.entry)) {
+        boolean isInShoppingList = App.shoppingList.remove(this.entry);
+
+        if (isInShoppingList) {
             updateLabel();
         } else {
             this.onEmpty.run();
