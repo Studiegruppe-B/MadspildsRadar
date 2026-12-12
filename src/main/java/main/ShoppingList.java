@@ -13,13 +13,15 @@ public class ShoppingList {
         byEan.put(entry.getProduct().getEan(), entry);
     }
 
-    public void remove(ShoppingListEntry entry) {
+    public boolean remove(ShoppingListEntry entry) {
         Integer newCount = entries.computeIfPresent(entry,
                 (e, count) -> count > 1 ? count - 1 : null);
 
         if (newCount == null) {
             byEan.remove(entry.getProduct().getEan());
+            return false;
         }
+        return true;
     }
 
 

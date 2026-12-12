@@ -9,6 +9,8 @@ import main.ShoppingListEntry;
 
 public class ShoppingListRowController implements Updatable {
 
+    private Runnable onEmpty = () -> {};
+
     ShoppingListEntry entry;
 
     @FXML ImageView productImage;
@@ -18,6 +20,10 @@ public class ShoppingListRowController implements Updatable {
     @Override
     public void update() {
         updateLabel();
+    }
+
+    public void setOnEmpty(Runnable onEmpty) {
+        this.onEmpty = onEmpty;
     }
 
     public void setEntry(ShoppingListEntry entry) {
@@ -37,8 +43,11 @@ public class ShoppingListRowController implements Updatable {
     }
 
     public void removeClicked(MouseEvent mouseEvent) {
-        App.shoppingList.remove(this.entry);
-        updateLabel();
+        if (App.shoppingList.remove(this.entry)) {
+            updateLabel();
+        } else {
+            this.onEmpty.run();
+        }
     }
 
     public void addClicked(MouseEvent mouseEvent) {

@@ -53,9 +53,18 @@ public class ShoppingListController {
             Parent row = loader.load();
             ShoppingListRowController controller = loader.getController();
             controller.setEntry(entry);
+            controller.setOnEmpty(()-> { this.removeRow(entry.getProduct().getEan()); });
             return new Row(row, controller); // return both node, and controller
         } catch (IOException e) {
             throw new UncheckedIOException("Could not load ShoppingListRow.fxml", e);
+        }
+    }
+
+    private void removeRow(String ean) {
+        Row row = entries.remove(ean);
+
+        if (row != null) {
+            productList.getItems().remove(row.node());
         }
     }
 
