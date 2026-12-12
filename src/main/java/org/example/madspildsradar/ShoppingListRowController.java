@@ -7,7 +7,7 @@ import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
 import main.ShoppingListEntry;
 
-public class ShoppingListRowController implements Updatable{
+public class ShoppingListRowController implements Updatable {
 
     ShoppingListEntry entry;
 
@@ -37,6 +37,8 @@ public class ShoppingListRowController implements Updatable{
     }
 
     public void removeClicked(MouseEvent mouseEvent) {
+        App.shoppingList.remove(this.entry);
+        updateLabel();
     }
 
     public void addClicked(MouseEvent mouseEvent) {
