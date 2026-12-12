@@ -12,6 +12,7 @@ import main.ShoppingList;
 import main.ShoppingListEntry;
 
 import java.io.IOException;
+import java.io.UncheckedIOException;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -19,41 +20,48 @@ import java.util.Map;
 
 public class ShoppingListController {
 
-    private record Row(Node node, Updatable updater) {}
+    private record Row(Node node, Updatable updater) {} // Create a row record to store both the node and the controller from createRow
 
     @FXML
     ListView<Node> productList;
     Map<String, Row> entries = new HashMap<>();
+
+    // Runs every time the shopping list opens
+    public void setShoppingList(ShoppingList list) {
+
+        /*
+        Loop through every entry in the shoppinglist, and create a row for each entry.
+        Rows are cached and re-used when building rows later.
+         */
+        for (ShoppingListEntry entry : list.getEntries().keySet()) {
+            entries.computeIfAbsent(entry.getProduct().getEan(), ean -> createRow(entry));
+        }
+
+        // Use a data stream to get all nodes as a list, then insert them into the ListView.
+        productList.getItems().setAll(entries.values().stream().map(Row::node).toList());
+
+        /*
+         Every time the shoppinglist opens, it goes through each row, and runs each rows update method.
+         This makes it so you can update certain fields inside a row, while still keeping the rest cached.
+         */
+        entries.values().forEach(row -> row.updater().update());
+    }
 
     @FXML
     private void onBackButtonClick(){
         SceneManager.switchTo("StoresScreen.fxml");
     }
 
-    public void setShoppingList(ShoppingList list) {
-        for (ShoppingListEntry entry : list.getEntries().keySet()) {
-            entries.computeIfAbsent(entry.getProduct().getEan(), ean -> createRow(entry));
-        }
-
-        productList.getItems().setAll(entries.values().stream().map(Row::node).toList());
-        entries.values().forEach(row -> row.updater().update());
-    }
-
     private Row createRow(ShoppingListEntry entry) {
         FXMLLoader loader = new FXMLLoader(getClass().getResource("ShoppingListRow.fxml"));
-
         try {
-            Parent offerCard = loader.load();
+            Parent row = loader.load();
             ShoppingListRowController controller = loader.getController();
-            offerCard.setCache(true);
-            offerCard.setCacheHint(javafx.scene.CacheHint.SPEED);
             controller.setEntry(entry);
-            return new Row(offerCard, controller);
+            return new Row(row, controller); // return both node, and controller
         } catch (IOException e) {
-            System.out.println(e);
+            throw new UncheckedIOException("Could not load ShoppingListRow.fxml", e);
         }
-
-        return null;
     }
 
 
