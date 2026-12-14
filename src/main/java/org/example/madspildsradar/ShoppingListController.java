@@ -10,8 +10,7 @@ import main.ShoppingListEntry;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
-import java.util.HashMap;
-import java.util.Map;
+import java.util.*;
 
 public class ShoppingListController {
 
@@ -23,14 +22,20 @@ public class ShoppingListController {
 
     // Runs every time the shopping list opens
     public void setShoppingList(ShoppingList list) {
+        Set<String> currentEans = new HashSet<>();
 
         /*
         Loop through every entry in the shoppinglist, and create a row for each entry.
         Rows are cached and re-used when building rows later.
          */
         for (ShoppingListEntry entry : list.getEntries().keySet()) {
-            entries.computeIfAbsent(entry.getProduct().getEan(), ean -> createRow(entry));
+            String ean = entry.getProduct().getEan();
+            currentEans.add(ean);
+            entries.computeIfAbsent(ean, e -> createRow(entry));
         }
+
+        // Clear rows that no longer has an entry.
+        entries.keySet().retainAll(currentEans);
 
         // Use a data stream to get all nodes as a list, then insert them into the ListView.
         productList.getItems().setAll(entries.values().stream().map(Row::node).toList());
@@ -40,6 +45,8 @@ public class ShoppingListController {
          This makes it so you can update certain fields inside a row, while still keeping the rest cached.
          */
         entries.values().forEach(row -> row.updater().update());
+
+
     }
 
     @FXML

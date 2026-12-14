@@ -7,6 +7,7 @@ import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import main.Offer;
 import main.PriceObservation;
+import main.Product;
 import main.WasteRadar;
 
 import java.util.List;
@@ -62,11 +63,15 @@ public class OfferScreenController {
     }
 
     public void onRemoveButtonClick(){
-
+        Product product = offer.getProduct();
+        System.out.println("Removed " + product.getDescription() + " from the shopping list.");
+        App.user.unsaveProduct(product);
     }
 
     public void onAddButtonClick(){
-        // Add product to ShoppingList
+        Product product = offer.getProduct();
+        System.out.println("Added " + product.getDescription() + " to the shopping list.");
+        App.user.saveProduct(product);
 
     }
 
