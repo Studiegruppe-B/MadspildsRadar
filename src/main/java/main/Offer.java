@@ -31,10 +31,6 @@ public class Offer {
         return this.ean;
     }
 
-    public double getprice() {
-        return this.price;
-    }
-
     public String getEndTime() {
         return this.endTime;
     }

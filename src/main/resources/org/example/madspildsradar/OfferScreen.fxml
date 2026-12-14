@@ -58,30 +58,64 @@
                         <!-- Product info -->
                         <VBox spacing="10.0">
                             <children>
-                                <HBox spacing="5.0">
-                                    <children>
-                                        <Label text="Stock:">
-                                 <font>
-                                    <Font name="Roboto" size="13.0" />
-                                 </font></Label>
-                                        <Label fx:id="offerStockLabel" text="{stock}">
-                                 <font>
-                                    <Font name="Roboto" size="13.0" />
-                                 </font></Label>
-                                    </children>
-                                </HBox>
-                                <HBox spacing="5.0">
-                                    <children>
-                                        <Label text="In cart:">
-                                 <font>
-                                    <Font name="Roboto" size="13.0" />
-                                 </font></Label>
-                                        <Label fx:id="inCartLabel" text="{cart}">
-                                 <font>
-                                    <Font name="Roboto" size="13.0" />
-                                 </font></Label>
-                                    </children>
-                                </HBox>
+                        <VBox>
+                           <children>
+                              <HBox alignment="CENTER_LEFT" spacing="5.0">
+                                 <children>
+                                    <Label text="Ends:">
+                                       <font>
+                                          <Font name="Roboto" size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="offerEndTime" text="{end_time}">
+                                       <font>
+                                          <Font name="Roboto" size="13.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                                 <opaqueInsets>
+                                    <Insets />
+                                 </opaqueInsets>
+                                 <VBox.margin>
+                                    <Insets bottom="5.0" />
+                                 </VBox.margin>
+                              </HBox>
+                                      <HBox spacing="5.0">
+                                          <children>
+                                              <Label text="Stock:">
+                                       <font>
+                                          <Font name="Roboto" size="13.0" />
+                                       </font>
+                                    </Label>
+                                              <Label fx:id="offerStockLabel" text="{stock}">
+                                       <font>
+                                          <Font name="Roboto" size="13.0" />
+                                       </font>
+                                    </Label>
+                                          </children>
+                                 <padding>
+                                    <Insets bottom="5.0" />
+                                 </padding>
+                                      </HBox>
+                                      <HBox spacing="5.0">
+                                          <children>
+                                              <Label text="In cart:">
+                                       <font>
+                                          <Font name="Roboto" size="13.0" />
+                                       </font>
+                                    </Label>
+                                              <Label fx:id="inCartLabel" text="{cart}">
+                                       <font>
+                                          <Font name="Roboto" size="13.0" />
+                                       </font>
+                                    </Label>
+                                          </children>
+                                 <padding>
+                                    <Insets bottom="15.0" />
+                                 </padding>
+                                      </HBox>
+                           </children>
+                        </VBox>
 
                                 <!-- Cart buttons on the left, price and discount pushed to the right -->
                                 <HBox alignment="CENTER_LEFT" spacing="15.0">

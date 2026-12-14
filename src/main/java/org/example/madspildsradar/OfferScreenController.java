@@ -26,6 +26,7 @@ public class OfferScreenController {
     @FXML private Label inCartLabel;
     @FXML private Label offerPriceLabel;
     @FXML private Label originalPriceLabel;
+    @FXML private Label offerEndTime;
 
     public void setOffer(Offer offer) {
         this.offer = offer;
@@ -36,6 +37,7 @@ public class OfferScreenController {
         String originalPrice = Double.toString(offer.getOriginalPrice());
         String inCart = Integer.toString(App.shoppingList.count(offer.getProduct().getEan()));
         String imageUrl = offer.getProduct().getImageUrl();
+        String endTime = offer.getEndTime();
 
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
             image = App.DEFAULT_IMAGE;
@@ -49,6 +51,7 @@ public class OfferScreenController {
         offerStockLabel.setText(offerStock);
         originalPriceLabel.setText(originalPrice);
         inCartLabel.setText(inCart);
+        offerEndTime.setText(endTime);
 
         showPriceHistory(offer.getProduct().getPriceHistory().getObservations());
     }
