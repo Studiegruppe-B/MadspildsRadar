@@ -17,7 +17,7 @@ public class Offer {
         this.price = price;
         this.originalPrice = originalPrice;
         this.stock = stock;
-        this.endTime = endTime;
+        this.endTime = endTime.replaceAll("T|.000Z", "   ");
 
         this.product = product;
         this.store = store;
