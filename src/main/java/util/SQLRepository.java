@@ -3,6 +3,7 @@ package util;
 import main.PriceObservation;
 import main.Product;
 import main.ShoppingList;
+import org.example.madspildsradar.App;
 
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -36,7 +37,7 @@ public class SQLRepository implements DataRepository {
     }
 
     public void savePriceObservation(String productEan, PriceObservation observation) {
-        String statement = "INSERT INTO PriceObservations (product_ean, price, observed_at, store_id) VALUES (?, ?, ?, ?)";
+        String statement = "INSERT INTO PriceObservations (product_ean, price, observed_at, store_id, store_name) VALUES (?, ?, ?, ?, ?)";
 
         try (DBConnector connector = new DBConnector()) {
             connector.connect(DATABASE_URL);
@@ -45,6 +46,7 @@ public class SQLRepository implements DataRepository {
                 ps.setDouble(2, observation.getPrice());
                 ps.setString(3, observation.getObservedAt());
                 ps.setString(4, observation.getStoreId());
+                ps.setString(5, observation.getStoreName());
                 ps.executeUpdate();
             }
         } catch (SQLException e) {
@@ -78,7 +80,7 @@ public class SQLRepository implements DataRepository {
 
                     double price = rs.getDouble("price");
                     if (!rs.wasNull()) {
-                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at"), rs.getString("store_id")));
+                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at"), rs.getString("store_id"), rs.getString("store_name")));
                     }
                 }
             }

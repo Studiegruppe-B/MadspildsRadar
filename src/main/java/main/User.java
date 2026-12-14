@@ -6,7 +6,8 @@ public class User {
     private int zip;
     private ShoppingList shoppingList;
 
-    public User(){
+    public User(int zip){
+        this.zip = zip;
         this.shoppingList = new ShoppingList();
     }
 

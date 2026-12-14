@@ -7,8 +7,8 @@ import java.util.List;
 import java.util.Map;
 
 public class WasteRadar  {
-    private final User user = new User();
-    private final StoreSource storeSource = new SallingAPI();
+    private final User user = new User(3400);
+    private final StoreSource storeSource = new FakeSource();
     private final DataRepository dataRepository = new SQLRepository();
     private final ProductCatalog productCatalog = new ProductCatalog();
 
@@ -43,7 +43,7 @@ public class WasteRadar  {
     }
 
     private void recordPrice(Product product, Offer offer, String observedAt) {
-        PriceObservation observation = new PriceObservation(offer.getPrice(), observedAt, offer.getStore().getId());
+        PriceObservation observation = new PriceObservation(offer.getPrice(), observedAt, offer.getStore().getId(), offer.getStore().getName());
         if (product.getPriceHistory().recordIfChanged(observation)) {
             dataRepository.savePriceObservation(product.getEan(), observation);
         }

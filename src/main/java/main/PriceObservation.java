@@ -6,11 +6,13 @@ public class PriceObservation {
     private final double price;
     private final String observedAt;
     private final String storeId;
+    private final String storeName;
 
-    public PriceObservation(double price, String observedAt, String storeId){
+    public PriceObservation(double price, String observedAt, String storeId, String storeName){
         this.price = price;
         this.observedAt = observedAt;
         this.storeId = storeId;
+        this.storeName = storeName;
     }
 
     public String getObservedAt(){
@@ -25,12 +27,8 @@ public class PriceObservation {
         return storeId;
     }
 
-    private String getStoreName() {
-        try {
-            return WasteRadar.stores.get(storeId).getName();
-        } catch (RuntimeException e) {
-            return "Unknown Store";
-        }
+    public String getStoreName() {
+        return this.storeName;
     }
 
     @Override
