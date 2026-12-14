@@ -10,23 +10,35 @@
 
 <HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-padding: 8 8 8 10;" styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.ShoppingListRowController">
     <children>
-      <ImageView fx:id="productImage" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
-        <Label fx:id="productNameLabel" maxWidth="180.0" text="{description}" HBox.hgrow="ALWAYS">
-            <font>
-                <Font size="16.0" />
-            </font>
-        </Label>
-      <Icon content="REMOVE" onMouseClicked="#removeClicked" />
-      <StackPane>
+      <HBox alignment="CENTER" prefWidth="36.0">
          <children>
-            <Circle fill="#ffffff00" radius="12.0" stroke="WHITE" strokeType="INSIDE" />
-            <Label fx:id="inCartLabel" text="{in_cart}">
-               <font>
-                  <Font size="11.0" />
-               </font>
-            </Label>
+            <ImageView fx:id="productImage" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
          </children>
-      </StackPane>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" HBox.hgrow="ALWAYS">
+         <children>
+              <Label fx:id="productNameLabel" maxWidth="180.0" text="{description}">
+                  <font>
+                      <Font size="16.0" />
+                  </font>
+              </Label>
+         </children>
+      </HBox>
+      <Icon content="REMOVE" onMouseClicked="#removeClicked" />
+      <HBox>
+         <children>
+            <StackPane>
+               <children>
+                  <Circle fill="#ffffff00" radius="12.0" stroke="WHITE" strokeType="INSIDE" />
+                  <Label fx:id="inCartLabel" text="{in_cart}">
+                     <font>
+                        <Font size="11.0" />
+                     </font>
+                  </Label>
+               </children>
+            </StackPane>
+         </children>
+      </HBox>
       <Icon content="ADD" onMouseClicked="#addClicked" />
     </children>
 </HBox>
