@@ -85,7 +85,7 @@ public class OfferScreenController {
         int quantity = App.user.getShoppingList().count(product.getEan());
         cartTooltip.setText("Added to cart x" + quantity);
         cartTooltip.show(addButton,
-                event.getScreenX() + 10, event.getScreenY() + 15);
+                event.getScreenX() + 10, event.getScreenY() + 10);
     }
 
     public void showPriceHistory(List<PriceObservation> observations){
