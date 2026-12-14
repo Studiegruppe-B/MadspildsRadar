@@ -58,7 +58,7 @@ public class OfferScreenController {
     }
 
     public void onBackButtonClick(){
-        SceneManager.switchTo("HomeScreen.fxml");
+        SceneManager.switchTo("StoreOffers.fxml");
     }
 
     public void onRemoveButtonClick(){

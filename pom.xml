@@ -12,7 +12,7 @@
   <properties>
     <maven.compiler.release>26</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <javafx.version>27.0.1</javafx.version>
+    <javafx.version>27.0.1.1</javafx.version>
     <junit.version>5.11.4</junit.version>
     <glisten.version>6.2.3</glisten.version>
     <attach.version>4.0.26</attach.version>

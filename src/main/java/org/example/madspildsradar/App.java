@@ -8,6 +8,7 @@ import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
 import main.ShoppingList;
+import main.ShoppingListEntry;
 import main.User;
 import main.WasteRadar;
 
@@ -38,6 +39,7 @@ public class App extends Application {
         App.user = wasteRadar.getUser();
         App.shoppingList = user.getShoppingList();
         App.wasteRadar.load();
+        App.wasteRadar.getUser().getShoppingList().add(new ShoppingListEntry(wasteRadar.getProductCatalog().getByEan("5712878608664")));
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 

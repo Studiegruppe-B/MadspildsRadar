@@ -14,25 +14,25 @@
 
 <BorderPane styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.OfferButtonController">
     <center>
-        <StackPane onMouseClicked="#onOfferViewClick" prefHeight="80.0" prefWidth="80.0" BorderPane.alignment="CENTER">
+        <StackPane onMouseClicked="#onOfferViewClick" prefHeight="95.0" prefWidth="95.0" BorderPane.alignment="CENTER">
             <children>
-                <ImageView fx:id="offerView" fitHeight="80.0" fitWidth="80.0" layoutX="1.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true" />
+                <ImageView fx:id="offerView" fitHeight="95.0" fitWidth="95.0" layoutX="1.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true" />
             </children>
         </StackPane>
     </center>
     <top>
-        <VBox prefHeight="31.0" prefWidth="120.0" BorderPane.alignment="CENTER">
+        <VBox prefHeight="36.0" prefWidth="140.0" BorderPane.alignment="CENTER">
          <children>
-                <Label fx:id="offerDescriptionLabel" alignment="CENTER" maxHeight="32.0" prefHeight="32.0" prefWidth="120.0" text="{description}" wrapText="true">
+                <Label fx:id="offerDescriptionLabel" alignment="CENTER" maxHeight="36.0" prefHeight="36.0" prefWidth="140.0" text="{description}" wrapText="true">
                     <font>
-                        <Font size="9.0" />
+                        <Font size="10.0" />
                     </font>
                 </Label>
          </children>
         </VBox>
     </top>
     <bottom>
-        <VBox prefHeight="50.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+        <VBox prefHeight="58.0" prefWidth="140.0" BorderPane.alignment="CENTER">
             <children>
                 <HBox alignment="CENTER_LEFT" prefHeight="25.0">
                     <children>
@@ -50,7 +50,7 @@
                      <children>
                             <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="18.0" text="Stock:">
                                 <font>
-                                    <Font size="10.0" />
+                                    <Font size="11.0" />
                                 </font>
                            <padding>
                               <Insets right="6.0" />
@@ -58,14 +58,14 @@
                             </Label>
                         <Label fx:id="offerStockLabel" alignment="CENTER" contentDisplay="CENTER" prefHeight="18.0" text="{stock}">
                            <font>
-                              <Font size="10.0" />
+                              <Font size="11.0" />
                            </font>
                         </Label>
                      </children>
                   </HBox>
                     </children>
                 </HBox>
-            <HBox alignment="CENTER" prefHeight="24.0" prefWidth="120.0">
+            <HBox alignment="CENTER" prefHeight="28.0" prefWidth="140.0">
                <children>
                   <VBox alignment="CENTER">
                      <children>
@@ -74,7 +74,7 @@
                            <children>
                               <Text fx:id="offerOriginalPriceText" strikethrough="true" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="axis-label" text="{oprice}">
                                  <font>
-                                    <Font size="9.0" />
+                                    <Font size="10.0" />
                                  </font>
                               </Text>
                            </children>

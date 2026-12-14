@@ -46,8 +46,8 @@ public class Store {
         return this.offers.containsKey(ean);
     }
 
-    public String getAdresse(){
-        return this.city + "," + this.street;
+    public String getAddress(){
+        return this.city + " " + this.street;
     }
 
     public String getName(){

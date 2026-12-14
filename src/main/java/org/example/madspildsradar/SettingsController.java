@@ -7,7 +7,7 @@ public class SettingsController {
 
     @FXML
     public void onHomeButtonClick(){
-        SceneManager.switchTo("HomeScreen.fxml");
+        SceneManager.switchTo("StoreOffers.fxml");
     }
 
     public void onSaveButtonClick(){
