@@ -27,11 +27,6 @@ public class OfferScreenController {
     @FXML private Label offerPriceLabel;
     @FXML private Label originalPriceLabel;
 
-    @FXML
-    public void initialize() {
-
-    }
-
     public void setOffer(Offer offer) {
         this.offer = offer;
 
@@ -58,6 +53,10 @@ public class OfferScreenController {
         showPriceHistory(offer.getProduct().getPriceHistory().getObservations());
     }
 
+    private void updateCart() {
+        inCartLabel.setText(Integer.toString(App.shoppingList.count(offer.getProduct().getEan())));
+    }
+
     public void onBackButtonClick(){
         SceneManager.switchTo("StoreOffers.fxml");
     }
@@ -66,13 +65,14 @@ public class OfferScreenController {
         Product product = offer.getProduct();
         System.out.println("Removed " + product.getDescription() + " from the shopping list.");
         App.user.unsaveProduct(product);
+        updateCart();
     }
 
     public void onAddButtonClick(){
         Product product = offer.getProduct();
         System.out.println("Added " + product.getDescription() + " to the shopping list.");
         App.user.saveProduct(product);
-
+        updateCart();
     }
 
     public void showPriceHistory(List<PriceObservation> observations){
