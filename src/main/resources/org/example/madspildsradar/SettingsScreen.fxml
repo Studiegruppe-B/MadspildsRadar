@@ -28,7 +28,7 @@
                         <Font size="14.0" />
                     </font>
                 </Label>
-                <ComboBox fx:id="settingsTekstField" editable="true" layoutX="119.5" layoutY="350.0" prefWidth="150.0" promptText="Postnummer" visibleRowCount="15" />
+                <ComboBox fx:id="settingsTextField" editable="true" layoutX="119.5" layoutY="350.0" prefWidth="150.0" promptText="Postnummer" visibleRowCount="15" />
                 <BottomNavigationButton fx:id="saveButton" layoutX="119.5" layoutY="583.0" onAction="#onSaveButtonClick" prefHeight="35.0" prefWidth="150.0" text="Save" />
                 <Icon fx:id="homeButton" content="ARROW_BACK" layoutX="14.0" layoutY="16.0" onMouseClicked="#onHomeButtonClick" />
             </children>
