@@ -38,8 +38,6 @@ public class App extends Application {
         App.wasteRadar = new WasteRadar();
         App.user = wasteRadar.getUser();
         App.shoppingList = user.getShoppingList();
-        App.wasteRadar.load();
-        App.wasteRadar.getUser().getShoppingList().add(new ShoppingListEntry(wasteRadar.getProductCatalog().getByEan("5712878608664")));
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 

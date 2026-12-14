@@ -7,8 +7,8 @@ import java.util.List;
 import java.util.Map;
 
 public class WasteRadar  {
-    private final User user = new User(3480);
-    private final StoreSource storeSource = new FakeSource();
+    private final User user = new User();
+    private final StoreSource storeSource = new SallingAPI();
     private final DataRepository dataRepository = new SQLRepository();
     private final ProductCatalog productCatalog = new ProductCatalog();
 

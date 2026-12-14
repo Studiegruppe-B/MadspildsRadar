@@ -22,6 +22,7 @@ public class SettingsController {
     public void setUserZip(){
         try {
             App.user.setZip(Integer.parseInt(settingsTextField.getEditor().getText()));
+            App.wasteRadar.load();
         } catch (NumberFormatException e){
             System.out.println(e+ "Invalid input");
         }

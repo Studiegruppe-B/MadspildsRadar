@@ -6,13 +6,11 @@ public class User {
     private int zip;
     private ShoppingList shoppingList;
 
-    public User(int zip){
-        this.zip = zip;
+    public User(){
         this.shoppingList = new ShoppingList();
     }
 
     public User(int zip, List<Product> products){
-        this(zip);
         for (Product p : products){
             this.saveProduct(p);
         }
