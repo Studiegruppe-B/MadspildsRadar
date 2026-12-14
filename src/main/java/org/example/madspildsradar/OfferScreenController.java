@@ -62,7 +62,6 @@ public class OfferScreenController {
     }
 
     public void onRemoveButtonClick(){
-        // remove product from shoppingList
 
     }
 

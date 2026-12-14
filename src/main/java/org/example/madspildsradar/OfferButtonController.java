@@ -45,6 +45,6 @@ public class OfferButtonController {
     public void onOfferAddClick(){
         Product product = offer.getProduct();
         System.out.println("Added " + product.getDescription() + " to the shopping list.");
-        App.user.getShoppingList().add(new ShoppingListEntry(offer.getProduct()));
+        App.user.saveProduct(product);
     }
 }
