@@ -69,11 +69,18 @@
             </children>
         </StackPane>
     </top>
-
     <center>
         <ScrollPane fitToWidth="true" hbarPolicy="NEVER" hmax="0.0" vmax="0.0" BorderPane.alignment="CENTER">
             <content>
-                <ListView fx:id="productList" maxWidth="397.0" orientation="VERTICAL" prefHeight="650.0" prefWidth="397.0" scaleShape="false" />
+                <StackPane>
+                    <children>
+                        <ListView fx:id="productList" maxWidth="397.0" orientation="VERTICAL" prefHeight="650.0" prefWidth="397.0" scaleShape="false" />
+                        <Label fx:id="emptyLabel"
+                               text="Shopping list is empty"
+                               visible="false"
+                               StackPane.alignment="CENTER" />
+                    </children>
+                </StackPane>
             </content>
         </ScrollPane>
     </center>

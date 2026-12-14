@@ -12,6 +12,7 @@ import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.HashMap;
 import java.util.Map;
+import javafx.scene.control.Label;
 
 public class ShoppingListController {
 
@@ -20,6 +21,9 @@ public class ShoppingListController {
     @FXML
     ListView<Node> productList;
     Map<String, Row> entries = new HashMap<>();
+
+    @FXML
+    private Label emptyLabel;
 
     // Runs every time the shopping list opens
     public void setShoppingList(ShoppingList list) {
@@ -40,6 +44,8 @@ public class ShoppingListController {
          This makes it so you can update certain fields inside a row, while still keeping the rest cached.
          */
         entries.values().forEach(row -> row.updater().update());
+
+        checkIfEmpty();
     }
 
     @FXML
@@ -66,7 +72,17 @@ public class ShoppingListController {
         if (row != null) {
             productList.getItems().remove(row.node());
         }
+
+        checkIfEmpty();
     }
+    private void checkIfEmpty() {
+        if (productList.getItems().isEmpty()) {
+            emptyLabel.setVisible(true);
+        } else {
+            emptyLabel.setVisible(false);
+        }
+    }
+
 
 
 
