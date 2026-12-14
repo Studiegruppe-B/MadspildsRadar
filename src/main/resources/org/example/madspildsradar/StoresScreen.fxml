@@ -23,7 +23,6 @@
     <top>
         <HBox alignment="CENTER" minHeight="50.0" prefHeight="50.0" spacing="120.0">
             <children>
-                <Icon fx:id="homeButton" content="HOME" onMouseClicked="#onHomeButtonClick" />
                 <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
                 <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
             </children>
