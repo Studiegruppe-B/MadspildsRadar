@@ -58,7 +58,7 @@ public class SQLRepository implements DataRepository {
     public Map<String, Product> loadProducts() {
         Map<String, Product> products = new HashMap<>();
         String statement = """
-              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id
+              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id, o.store_name
               FROM Products p
               LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean
               ORDER BY p.product_ean, o.observed_at
