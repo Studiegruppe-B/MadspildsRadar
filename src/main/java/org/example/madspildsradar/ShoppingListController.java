@@ -10,7 +10,11 @@ import main.ShoppingListEntry;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
-import java.util.*;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+import javafx.scene.control.Label;
 
 public class ShoppingListController {
 
@@ -20,10 +24,12 @@ public class ShoppingListController {
     ListView<Node> productList;
     Map<String, Row> entries = new HashMap<>();
 
+    @FXML
+    private Label emptyLabel;
+
     // Runs every time the shopping list opens
     public void setShoppingList(ShoppingList list) {
         Set<String> currentEans = new HashSet<>();
-
         /*
         Loop through every entry in the shoppinglist, and create a row for each entry.
         Rows are cached and re-used when building rows later.
@@ -46,7 +52,7 @@ public class ShoppingListController {
          */
         entries.values().forEach(row -> row.updater().update());
 
-
+        checkIfEmpty();
     }
 
     @FXML
@@ -73,7 +79,18 @@ public class ShoppingListController {
         if (row != null) {
             productList.getItems().remove(row.node());
         }
+
+        checkIfEmpty();
     }
+
+    private void checkIfEmpty() {
+        if (productList.getItems().isEmpty()) {
+            emptyLabel.setVisible(true);
+        } else {
+            emptyLabel.setVisible(false);
+        }
+    }
+
 
 
 
