@@ -3,6 +3,7 @@
 <?import com.gluonhq.charm.glisten.control.Icon?>
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tooltip?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.layout.HBox?>
@@ -38,11 +39,18 @@
                     <children>
                   <HBox alignment="CENTER_LEFT">
                      <children>
-                              <Icon fx:id="offerAdd" content="ADD_SHOPPING_CART" onMouseClicked="#onOfferAddClick" opacity="0.9">
-                           <padding>
-                              <Insets right="6.0" />
-                           </padding>
-                        </Icon>
+                        <Label onMouseExited="#onCartExit">
+                            <graphic>
+                                <Icon fx:id="offerAdd" content="ADD_SHOPPING_CART" onMouseClicked="#onOfferAddClick" opacity="0.9">
+                                    <padding>
+                                        <Insets right="6.0" />
+                                    </padding>
+                                </Icon>
+                            </graphic>
+                            <tooltip>
+                                <Tooltip fx:id="cartTooltip" text="Add to cart" showDelay="100ms" hideDelay="0ms" />
+                            </tooltip>
+                        </Label>
                      </children>
                   </HBox>
                   <Region prefHeight="25.0" prefWidth="25.0" HBox.hgrow="ALWAYS" />

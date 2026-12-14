@@ -1,6 +1,9 @@
 package org.example.madspildsradar;
 
 import javafx.fxml.FXML;
+import com.gluonhq.charm.glisten.control.Icon;
+import javafx.scene.control.Tooltip;
+import javafx.scene.input.MouseEvent;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.image.Image;
@@ -14,6 +17,8 @@ import java.util.List;
 
 public class OfferScreenController {
 
+    @FXML private Icon addButton;
+    @FXML private Tooltip cartTooltip;
     Offer offer;
 
     Image image;
@@ -71,15 +76,26 @@ public class OfferScreenController {
         updateCart();
     }
 
-    public void onAddButtonClick(){
+    public void onAddButtonClick(MouseEvent event) {
         Product product = offer.getProduct();
         System.out.println("Added " + product.getDescription() + " to the shopping list.");
         App.user.saveProduct(product);
         updateCart();
+
+        int quantity = App.user.getShoppingList().count(product.getEan());
+        cartTooltip.setText("Added to cart x" + quantity);
+        cartTooltip.show(addButton,
+                event.getScreenX() + 10, event.getScreenY() + 15);
     }
 
     public void showPriceHistory(List<PriceObservation> observations){
         priceHistoryList.getItems().setAll(observations);
     }
 
+
+
+    public void onCartExit() {
+        cartTooltip.hide();
+        cartTooltip.setText("Add to cart");
+    }
 }

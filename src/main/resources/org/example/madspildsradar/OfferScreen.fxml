@@ -5,6 +5,7 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.Group?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tooltip?>
 <?import javafx.scene.control.ListView?>
 <?import javafx.scene.control.ScrollPane?>
 <?import javafx.scene.image.ImageView?>
@@ -121,7 +122,14 @@
                                 <HBox alignment="CENTER_LEFT" spacing="15.0">
                                     <children>
                                         <Icon fx:id="removeButton" content="REMOVE_SHOPPING_CART" onMouseClicked="#onRemoveButtonClick" />
-                                        <Icon fx:id="addButton" content="ADD_SHOPPING_CART" onMouseClicked="#onAddButtonClick" />
+                                        <Label onMouseExited="#onCartExit">
+                                            <graphic>
+                                                <Icon fx:id="addButton" content="ADD_SHOPPING_CART" onMouseClicked="#onAddButtonClick" />
+                                            </graphic>
+                                            <tooltip>
+                                                <Tooltip fx:id="cartTooltip" text="Add to cart" showDelay="100ms" hideDelay="0ms" />
+                                            </tooltip>
+                                        </Label>
                                         <Region HBox.hgrow="ALWAYS" />
                                         <VBox alignment="CENTER_RIGHT">
                                             <children>
