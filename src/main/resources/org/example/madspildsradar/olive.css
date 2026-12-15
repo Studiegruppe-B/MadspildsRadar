@@ -263,3 +263,15 @@
 .list-view.price-history .list-cell:filled:selected {
     -fx-background-color: -olive-moss;
 }
+
+.watch-row   { -fx-padding: 10 12 10 10; -fx-cursor: hand; }
+.row-title   { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: -olive-cream; }
+.row-price   { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: -olive-cream; }
+.row-meta    { -fx-font-size: 11px; -fx-text-fill: derive(-olive-cream, -30%); }
+
+.price-change      { -fx-font-size: 12px; }
+.price-change.down { -fx-text-fill: #A8B99A; }   /* cheaper  */
+.price-change.up   { -fx-text-fill: #C29C91; }   /* pricier  */
+
+.chip-offer { -fx-background-color: -olive-sage; -fx-background-radius: 8;
+    -fx-padding: 1 6; -fx-font-size: 10px; -fx-text-fill: -olive-cream; }
