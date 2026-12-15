@@ -1,0 +1,372 @@
+@startuml
+hide empty members
+skinparam classAttributeIconSize 0
+
+package main {
+  class WasteRadar {
+    - user : User
+    - storeSource : StoreSource
+    - dataRepository : DataRepository
+    - productCatalog : ProductCatalog
+    + {static} stores : Map<String, Store>
+    + load() : void
+    - loadProducts() : void
+    - loadStores() : void
+    - recordPrice(Product, Offer, String) : void
+    + getUser() : User
+    + getDataRepository() : DataRepository
+    + getProductCatalog() : ProductCatalog
+    + getStores() : Map<String, Store>
+  }
+
+  class User {
+    - zip : int
+    - shoppingList : ShoppingList
+    + User(int)
+    + saveProduct(Product) : void
+    + unsaveProduct(Product) : void
+    + getShoppingList() : ShoppingList
+    + setShoppingList(ShoppingList) : void
+    + getZip() : int
+    + setZip(int) : void
+  }
+
+  class ShoppingList {
+    - entries : Map<ShoppingListEntry, Integer>
+    - byEan : Map<String, ShoppingListEntry>
+    + add(ShoppingListEntry) : void
+    + remove(ShoppingListEntry) : boolean
+    + count(String) : int
+    - contains(String) : boolean
+    - clear() : void
+    + getEntries() : Map<ShoppingListEntry, Integer>
+  }
+
+  class ShoppingListEntry {
+    - product : Product
+    - date : String
+    + ShoppingListEntry(Product)
+    + getProduct() : Product
+    + getDate() : String
+  }
+
+  class Store {
+    - name : String
+    - id : String
+    - city : String
+    - street : String
+    - zip : int
+    - offers : Map<String, Offer>
+    + addOffer(Offer) : void
+    + getOffer(String) : Offer
+    + getOffers() : List<Offer>
+    + hasOffer(String) : boolean
+    + getAddress() : String
+    + getName() : String
+    + getId() : String
+    + getCity() : String
+    + getStreet() : String
+    + getZip() : int
+  }
+
+  class Offer {
+    - ean : String
+    - price : double
+    - originalPrice : double
+    - endTime : String
+    - stock : int
+    - store : Store
+    - product : Product
+    + getEan() : String
+    + getPrice() : double
+    + getOriginalPrice() : double
+    + getStock() : int
+    + getEndTime() : String
+    + getProduct() : Product
+    + getStore() : Store
+  }
+
+  class Product {
+    - ean : String
+    - description : String
+    - imageUrl : String
+    - priceHistory : PriceHistory
+    + getEan() : String
+    + getDescription() : String
+    + getImageUrl() : String
+    + getPriceHistory() : PriceHistory
+  }
+
+  class ProductCatalog {
+    - byEan : Map<String, Product>
+    + getOrCreate(String, String, String) : Product
+    + getOrCreate(DataRepository, String, String, String) : Product
+    + addAll(List<Product>) : void
+    + addAll(Map<String, Product>) : void
+    + getByEan(String) : Product
+    + asMap() : Map<String, Product>
+    + all() : Collection<Product>
+  }
+
+  class PriceHistory {
+    - history : List<PriceObservation>
+    + record(PriceObservation) : void
+    + recordIfChanged(PriceObservation) : boolean
+    + getLatestFor(String) : PriceObservation
+    + getObservations() : List<PriceObservation>
+  }
+
+  class PriceObservation {
+    - price : double
+    - observedAt : String
+    - storeId : String
+    - storeName : String
+    + getPrice() : double
+    + getObservedAt() : String
+    + getStoreId() : String
+    + getStoreName() : String
+  }
+}
+
+package util {
+  interface StoreSource {
+    + fetchStores(int) : List<StoreData>
+  }
+
+  class SallingAPI {
+    - {static} API_URL : String
+    - token : String
+    - client : HttpClient
+    - mapper : ObjectMapper
+    - fetch(String) : String
+    - errorMessage(int) : String
+    - toClearanceData(JsonNode) : ClearanceData
+    + fetchStores(int) : List<StoreData>
+  }
+
+  class FakeSource {
+    - {static} API_URL : String
+    - client : HttpClient
+    - mapper : ObjectMapper
+    - fetch(String) : String
+    - toClearanceData(JsonNode) : ClearanceData
+    + fetchStores(int) : List<StoreData>
+  }
+
+  interface DataRepository {
+    + saveProduct(Product) : void
+    + saveShoppingList(ShoppingList) : void
+    + savePriceObservation(String, PriceObservation) : void
+    + loadProducts() : Map<String, Product>
+    + loadShoppingList(Map<String, Product>) : ShoppingList
+  }
+
+  class SQLRepository {
+    + {static} DATABASE_URL : String
+    + saveProduct(Product) : void
+    + saveShoppingList(ShoppingList) : void
+    + savePriceObservation(String, PriceObservation) : void
+    + loadProducts() : Map<String, Product>
+    + loadShoppingList(Map<String, Product>) : ShoppingList
+  }
+
+  class DBConnector {
+    - conn : Connection
+    + connect(String) : void
+    + getConnection() : Connection
+    + close() : void
+  }
+
+  class StoreData <<record>> {
+    id : String
+    name : String
+    city : String
+    street : String
+    zip : int
+    offers : List<ClearanceData>
+  }
+
+  class ClearanceData <<record>> {
+    offerEan : String
+    productEan : String
+    description : String
+    price : double
+    originalPrice : double
+    stock : int
+    endTime : String
+    imageUrl : String
+  }
+}
+
+package gui {
+  class App {
+    - {static} APPLICATION_TITLE : String
+    + {static} stage : Stage
+    + {static} wasteRadar : WasteRadar
+    + {static} user : User
+    + {static} DEFAULT_IMAGE : Image
+    + {static} NULL_IMAGE_URL : String
+    + {static} imageCache : Map<String, Image>
+    + start(Stage) : void
+    + stop() : void
+    + {static} main(String[]) : void
+    - {static} glistenStylesheet() : String
+  }
+
+  class SceneManager {
+    - {static} screens : Map<String, LoadedScreen>
+    + {static} switchTo(String) : T
+    + {static} switchTo(String, Consumer<T>) : T
+    - {static} load(String) : LoadedScreen
+    + {static} showMessage(String) : void
+  }
+
+  interface Updatable {
+    + update() : void
+  }
+
+  class StartScreenController {
+    - textField : ComboBox
+    + onContinueButtonClick() : void
+    + setUserZip() : boolean
+  }
+
+  class StoreScreenController {
+    - storeList : VBox
+    + initialize() : void
+    - createRow(Store) : Parent
+    - onHomeButtonClick() : void
+    - onShoppingListButtonClick() : void
+    - onSettingsButtonClick() : void
+  }
+
+  class StoreRowController {
+    - store : Store
+    ~ storeNameLabel : Label
+    ~ addressLabel : Label
+    ~ infoTooltip : Tooltip
+    + setStore(Store) : void
+    ~ onInfoEnter() : void
+    ~ onInfoExit() : void
+    - onStoreInfoClick() : void
+    - onStoreOffersClick() : void
+  }
+
+  class StoreOffersController {
+    - offerFlowPane : FlowPane
+    - storeName : Label
+    - store : Store
+    - cardsByStore : Map<String, List<Node>>
+    + setStore(Store) : void
+    + createCards(Store) : List<Node>
+    + createCard(Offer) : Parent
+    - onBackButtonClick() : void
+    - onExitButtonClick() : void
+  }
+
+  class OfferButtonController {
+    - clickCount : int
+    - offerAdd : Icon
+    - cartTooltip : Tooltip
+    + setOffer(Offer) : void
+    + onOfferViewClick() : void
+    + onOfferAddClick(MouseEvent) : void
+    + onCartExit() : void
+  }
+
+  class OfferScreenController {
+    - clickCount : int
+    - addButton : Icon
+    - removeButton : Icon
+    - cartTooltip : Tooltip
+    - removeTooltip : Tooltip
+    - priceHistoryList : ListView<PriceObservation>
+    - offerImage : ImageView
+    - offerDescriptionLabel : Label
+    - offerPriceLabel : Label
+    - originalPriceLabel : Label
+    - offerStockLabel : Label
+    - offerEndTime : Label
+    - inCartLabel : Label
+    + setOffer(Offer) : void
+    - updateCart() : void
+    + showPriceHistory(List<PriceObservation>) : void
+    + onAddButtonClick(MouseEvent) : void
+    + onRemoveButtonClick(MouseEvent) : void
+    + onBackButtonClick() : void
+    + onCartExit() : void
+    + onRemoveExit() : void
+  }
+
+  class ShoppingListController {
+    ~ productList : ListView<Node>
+    - emptyLabel : Label
+    + setShoppingList(ShoppingList) : void
+    - createRow(ShoppingListEntry) : Row
+    - removeRow(String) : void
+    - checkIfEmpty() : void
+    - onBackButtonClick() : void
+  }
+
+  class ShoppingListRowController {
+    ~ productImage : ImageView
+    ~ productNameLabel : Label
+    ~ inCartLabel : Label
+    - onEmpty : Runnable
+    + setEntry(ShoppingListEntry) : void
+    + setOnEmpty(Runnable) : void
+    + update() : void
+    + updateLabel() : void
+    + addClicked(MouseEvent) : void
+    + removeClicked(MouseEvent) : void
+  }
+
+  class SettingsController {
+    + settingsTextField : ComboBox
+    + onHomeButtonClick() : void
+    + onSaveButtonClick() : void
+    + setUserZip() : void
+  }
+}
+
+
+WasteRadar *-- "1" User
+WasteRadar *-- "1" ProductCatalog
+WasteRadar o- "*" Store
+WasteRadar --> "1" StoreSource
+WasteRadar --> "1" DataRepository
+User *-- "1" ShoppingList
+ShoppingList *- "*" ShoppingListEntry
+ShoppingListEntry --> "1" Product
+Store *-- "*" Offer
+Offer --> "1" Product
+Offer --> "1" Store
+ProductCatalog o- "*" Product
+Product *-- "1" PriceHistory
+PriceHistory *-- "*" PriceObservation
+
+' ===== Util =====
+StoreSource <|.. SallingAPI
+StoreSource <|. FakeSource
+DataRepository <|.. SQLRepository
+SQLRepository ..> DBConnector
+StoreSource ..> StoreData
+StoreData *-- "*" ClearanceData
+
+' ===== GUI =====
+App --> "1" WasteRadar
+App .> SceneManager
+ShoppingListRowController .|> Updatable
+StartScreenController ..> SceneManager
+StoreScreenController --> StoreRowController
+StoreRowController --> Store
+StoreOffersController --> Store
+StoreOffersController --> OfferButtonController
+OfferButtonController ..> Offer
+OfferScreenController ..> Offer
+OfferScreenController ..> PriceObservation
+ShoppingListController --> ShoppingListRowController
+ShoppingListController ..> ShoppingList
+ShoppingListRowController ..> ShoppingListEntry
+SettingsController .> User
+@enduml

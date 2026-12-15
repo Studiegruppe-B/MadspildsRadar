@@ -42,10 +42,4 @@ public class SceneManager {
             throw new UncheckedIOException("Couldn't load file " + FXMLFile, e);
         }
     }
-
-    public static void showMessage(String text) {
-        Alert alert = new Alert(Alert.AlertType.INFORMATION, text);
-        alert.setHeaderText(null);
-        alert.showAndWait();
-    }
 }
