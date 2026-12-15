@@ -47,19 +47,21 @@ public class OfferButtonController {
         });
     }
 
+    private int clickCount = 0;
+
     public void onOfferAddClick(MouseEvent event) {
         Product product = offer.getProduct();
         System.out.println("Added " + product.getDescription() + " to the shopping list.");
         App.user.saveProduct(product);
 
-        int quantity = App.user.getShoppingList().count(product.getEan());
-        cartTooltip.setText("Added to cart x" + quantity);
+        clickCount++;
+        cartTooltip.setText("Added to cart x" + clickCount);
         cartTooltip.show(offerAdd,
                 event.getScreenX() + 10, event.getScreenY() + 10);
     }
 
-
     public void onCartExit() {
+        clickCount = 0;
         cartTooltip.hide();
         cartTooltip.setText("Add to cart");
     }
