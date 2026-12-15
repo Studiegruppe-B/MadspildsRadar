@@ -53,6 +53,7 @@ public class App extends Application {
         if (App.user.getShoppingList() != null) {
             wasteRadar.getDataRepository().saveShoppingList(App.user.getShoppingList());
         }
+        wasteRadar.getDataRepository().saveWatchList(App.user.getWatchList());
     }
 
     public static void main(String[] args) {

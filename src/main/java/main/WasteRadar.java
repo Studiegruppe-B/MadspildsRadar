@@ -23,6 +23,9 @@ public class WasteRadar  {
         Map<String, Product> products = productCatalog.asMap();
         ShoppingList shoppingList = dataRepository.loadShoppingList(products);
         user.setShoppingList(shoppingList);
+
+        WatchList watchList = dataRepository.loadWatchList(products);
+        user.setWatchList(watchList);
     }
 
     private void loadProducts() {

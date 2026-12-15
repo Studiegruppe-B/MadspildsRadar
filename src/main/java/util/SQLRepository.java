@@ -1,9 +1,6 @@
 package util;
 
-import main.PriceObservation;
-import main.Product;
-import main.ShoppingList;
-import main.ShoppingListEntry;
+import main.*;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -148,6 +145,63 @@ public class SQLRepository implements DataRepository {
         return shoppingList;
     }
 
+    @Override
+    public void saveWatchList(WatchList watchList) {
+        String insert = "INSERT INTO WatchList (product_ean) VALUES (?)";
+        String remove = "DELETE FROM WatchList";
+
+        try (DBConnector connector = new DBConnector()) {
+            connector.connect(DATABASE_URL);
+            Connection connection = connector.getConnection();
+            connection.setAutoCommit(false);
+
+            try (PreparedStatement delete = connection.prepareStatement(remove);
+                 PreparedStatement save = connection.prepareStatement(insert)) {
+
+                delete.executeUpdate();
+
+                for (String ean : watchList.getEntries().keySet()) {
+                    save.setString(1, ean);
+                    save.executeUpdate();
+                }
+
+                connection.commit();
+
+            } catch (SQLException | RuntimeException e) {
+                connection.rollback();
+                throw e;
+            }
+
+        } catch (SQLException e) {
+            throw new RuntimeException("Could not save watchlist", e);
+        }
+    }
+    @Override
+    public WatchList loadWatchList(Map<String, Product> products) {
+        WatchList watchList = new WatchList();
+
+        String statement = "SELECT product_ean FROM WatchList";
+
+        try (DBConnector connector = new DBConnector()) {
+            connector.connect(DATABASE_URL);
+
+            try (PreparedStatement ps = connector.getConnection().prepareStatement(statement);
+                 ResultSet rs = ps.executeQuery()) {
+
+                while (rs.next()) {
+                    String ean = rs.getString("product_ean");
+                    Product product = products.get(ean);
+
+                    watchList.add(product);
+                }
+            }
+
+        } catch (SQLException e) {
+            throw new RuntimeException("Could not load watchlist", e);
+        }
+
+        return watchList;
+    }
 
 
 }
