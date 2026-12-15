@@ -10,9 +10,11 @@ import javafx.scene.image.ImageView;
 import javafx.scene.text.Text;
 import main.Offer;
 import main.Product;
-import main.ShoppingListEntry;
 
 public class OfferButtonController {
+
+    private int clickCount = 0;
+
     @FXML private Icon offerAdd;
     @FXML private Tooltip cartTooltip;
     Offer offer;
@@ -46,8 +48,6 @@ public class OfferButtonController {
             controller.setOffer(this.offer);
         });
     }
-
-    private int clickCount = 0;
 
     public void onOfferAddClick(MouseEvent event) {
         Product product = offer.getProduct();
