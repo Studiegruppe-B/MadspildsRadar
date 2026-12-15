@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import com.gluonhq.charm.glisten.control.Icon?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.Region?>
 <?import javafx.scene.layout.VBox?>
 
-<?import com.gluonhq.charm.glisten.control.Icon?>
-<HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="offer-card, watch-row"
-      onMouseClicked="#onProductViewClick"
-      xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="org.example.madspildsradar.WatchlistRowController">
-
-    <ImageView fx:id="productImage" fitWidth="56.0" fitHeight="56.0" preserveRatio="true"/>
+<HBox alignment="CENTER_LEFT" onMouseClicked="#onProductViewClick" spacing="12.0" styleClass="offer-card, watch-row" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.WatchlistRowController">
+   <HBox alignment="CENTER" minHeight="55.0" minWidth="55.0">
+      <children>
+      
+          <ImageView fx:id="productImage" fitHeight="56.0" fitWidth="56.0" preserveRatio="true" />
+      </children>
+   </HBox>
 
     <VBox spacing="2.0" HBox.hgrow="ALWAYS">
         <HBox alignment="CENTER_LEFT" spacing="6.0">
-            <Label fx:id="productNameLabel" styleClass="row-title" maxWidth="190.0" text="{description}"/>
-            <Region HBox.hgrow="ALWAYS"/>
-            <Label fx:id="onOfferChip" styleClass="chip-offer" text="ON OFFER"
-                   visible="false" managed="false"/>
+            <Label fx:id="productNameLabel" maxWidth="190.0" styleClass="row-title" text="{description}" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="onOfferChip" managed="false" styleClass="chip-offer" text="ON OFFER" visible="false" />
         </HBox>
         <HBox alignment="BASELINE_LEFT" spacing="8.0">
-            <Label fx:id="productLatestPrice" styleClass="row-price" text="{price}"/>
-            <Label fx:id="priceChangeLabel" styleClass="price-change" text="{change}"/>
+            <Label fx:id="productLatestPrice" styleClass="row-price" text="{price}" />
+            <Label fx:id="priceChangeLabel" styleClass="price-change" text="{change}" />
         </HBox>
-        <Label fx:id="lastSeenLabel" styleClass="row-meta" text="{store} · {date}"/>
+        <Label fx:id="lastSeenLabel" styleClass="row-meta" text="{store} · {date}" wrapText="true" />
     </VBox>
 
-    <Icon fx:id="unwatchButton" content="BOOKMARK" onMouseClicked="#onRemoveClick"/>
+    <Icon fx:id="unwatchButton" content="BOOKMARK" onMouseClicked="#onRemoveClick" />
 </HBox>
