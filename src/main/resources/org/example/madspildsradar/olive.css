@@ -150,6 +150,11 @@
 .html-editor, .html-editor .tool-bar, .scroll-bar, .scroll-bar .track {
     -fx-background-color: #3C3D37;
 }
+
+.tooltip {
+    -fx-font-size: 14px;
+}
+
 .tab-pane > .tab-header-area .tab, .titled-pane > .title,
 .list-view .list-cell, .tree-view .tree-cell, .table-row-cell,
 .tree-table-row-cell, .date-picker-popup .day-cell {
