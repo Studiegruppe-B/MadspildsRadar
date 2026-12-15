@@ -17,7 +17,7 @@
 
     <VBox spacing="2.0" HBox.hgrow="ALWAYS">
         <HBox alignment="CENTER_LEFT" spacing="6.0">
-            <Label fx:id="productNameLabel" maxWidth="190.0" styleClass="row-title" text="{description}" />
+            <Label fx:id="productNameLabel" maxWidth="168.0" styleClass="row-title" text="{description}" />
             <Region HBox.hgrow="ALWAYS" />
             <Label fx:id="onOfferChip" managed="false" styleClass="chip-offer" text="ON OFFER" visible="false" />
         </HBox>
@@ -25,8 +25,8 @@
             <Label fx:id="productLatestPrice" styleClass="row-price" text="{price}" />
             <Label fx:id="priceChangeLabel" styleClass="price-change" text="{change}" />
         </HBox>
-        <Label fx:id="lastSeenLabel" styleClass="row-meta" text="{store} · {date}" wrapText="true" />
+        <Label fx:id="lastSeenLabel" maxHeight="5.0" styleClass="row-meta" text="{store} · {date}" wrapText="true" />
     </VBox>
 
-    <Icon fx:id="unwatchButton" content="BOOKMARK" onMouseClicked="#onRemoveClick" />
+          <Icon fx:id="unwatchButton" content="BOOKMARK" onMouseClicked="#onRemoveClick" />
 </HBox>
