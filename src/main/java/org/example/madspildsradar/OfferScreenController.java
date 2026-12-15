@@ -19,6 +19,8 @@ public class OfferScreenController {
 
     @FXML private Icon addButton;
     @FXML private Tooltip cartTooltip;
+    @FXML private Icon removeButton;
+    @FXML private Tooltip removeTooltip;
     Offer offer;
 
     Image image;
@@ -69,11 +71,16 @@ public class OfferScreenController {
         SceneManager.switchTo("StoreOffers.fxml");
     }
 
-    public void onRemoveButtonClick(){
+    public void onRemoveButtonClick(MouseEvent event) {
         Product product = offer.getProduct();
         System.out.println("Removed " + product.getDescription() + " from the shopping list.");
         App.user.unsaveProduct(product);
         updateCart();
+
+        int quantity = App.user.getShoppingList().count(product.getEan());
+        removeTooltip.setText("Removed from cart x" + quantity);
+        removeTooltip.show(removeButton,
+                event.getScreenX() + 10, event.getScreenY() + 10);
     }
 
     public void onAddButtonClick(MouseEvent event) {
@@ -97,5 +104,10 @@ public class OfferScreenController {
     public void onCartExit() {
         cartTooltip.hide();
         cartTooltip.setText("Add to cart");
+    }
+
+    public void onRemoveExit() {
+        removeTooltip.hide();
+        removeTooltip.setText("Remove from cart");
     }
 }
