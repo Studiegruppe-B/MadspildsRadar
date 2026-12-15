@@ -8,10 +8,7 @@ import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
-import main.Offer;
-import main.PriceObservation;
-import main.Product;
-import main.WasteRadar;
+import main.*;
 
 import java.util.List;
 
@@ -75,7 +72,7 @@ public class OfferScreenController {
 
     public void onRemoveButtonClick(MouseEvent event) {
         Product product = offer.getProduct();
-        App.user.unsaveProduct(product);
+        App.user.getShoppingList().remove(new ShoppingListEntry(product));
         updateCart();
 
         clickCount++;
@@ -85,7 +82,7 @@ public class OfferScreenController {
 
     public void onAddButtonClick(MouseEvent event) {
         Product product = offer.getProduct();
-        App.user.saveProduct(product);
+        App.user.getShoppingList().add(new ShoppingListEntry(product));
         updateCart();
 
         clickCount++;

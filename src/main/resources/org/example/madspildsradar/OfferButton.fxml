@@ -48,8 +48,20 @@
                                 </Icon>
                             </graphic>
                             <tooltip>
-                                <Tooltip fx:id="cartTooltip" text="Add to cart" showDelay="100ms" hideDelay="0ms" />
+                                <Tooltip fx:id="cartTooltip" hideDelay="0ms" showDelay="100ms" text="Add to cart" />
                             </tooltip>
+                        </Label>
+                        <Label onMouseExited="#onWatchListExit">
+                           <graphic>
+                              <Icon fx:id="watchlistAdd" content="BOOKMARK_BORDER" onMouseClicked="#onWatchListAddClick" opacity="0.9">
+                                 <padding>
+                                    <Insets right="6.0" />
+                                 </padding>
+                              </Icon>
+                           </graphic>
+                           <tooltip>
+                              <Tooltip fx:id="watichlistTooltip" hideDelay="0ms" showDelay="100ms" text="Add to watchlist" />
+                           </tooltip>
                         </Label>
                      </children>
                   </HBox>
