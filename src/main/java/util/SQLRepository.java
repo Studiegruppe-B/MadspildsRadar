@@ -3,6 +3,8 @@ package util;
 import main.PriceObservation;
 import main.Product;
 import main.ShoppingList;
+import main.ShoppingListEntry;
+
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;

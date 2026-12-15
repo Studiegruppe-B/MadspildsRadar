@@ -36,10 +36,9 @@ public class App extends Application {
     public void start(Stage stage) throws IOException {
         App.stage = stage;
         App.wasteRadar = new WasteRadar();
-        App.wasteRadar.load(); //skal stå her, så shoppinglisten indlæses før den tildeles
-        App.user = wasteRadar.getUser();
-        App.shoppingList = user.getShoppingList(); //skal så stå efter load()
-        /*App.wasteRadar.getUser().getShoppingList().add(new ShoppingListEntry(wasteRadar.getProductCatalog().getByEan("5712878608664")));*/
+        App.user = App.wasteRadar.getUser();
+        App.shoppingList = user.getShoppingList();
+
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 
