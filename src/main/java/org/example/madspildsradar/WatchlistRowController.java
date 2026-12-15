@@ -8,56 +8,46 @@ import javafx.scene.input.MouseEvent;
 import main.Product;
 import main.Product;
 
-public class WatchlistRowController {
+public class WatchlistRowController implements Updatable {
 
 
-    private Runnable onEmpty = () -> {}; // Runs when the product doesn't exist in the ShoppingList anymore.
+    private Runnable onRemove = () -> {}; // Runs when the product doesn't exist in the ShoppingList anymore.
 
     Product product;
 
-    @FXML
-    ImageView productImage;
-    @FXML
-    Label inCartLabel;
+    @FXML ImageView productImage;
     @FXML Label productNameLabel;
+    @FXML Label productLatestPrice;
+    Image image;
 
     @Override
     public void update() {
-        updateLabel();
+
     }
 
-    public void setOnEmpty(Runnable onEmpty) {
-        this.onEmpty = onEmpty;
+    public void setOnRemove(Runnable onEmpty) {
+        this.onRemove = onEmpty;
     }
 
     public void setProduct(Product product) {
         this.product = product;
-        String imageUrl = Product.getImageUrl();
-        Image image;
+        String imageUrl = product.getImageUrl();
 
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
             image = App.DEFAULT_IMAGE;
         } else {
-            image = new Image(imageUrl, 50, 50, true, true, true);
+            image = new Image(imageUrl, 120, 120, true, true, true);
         }
 
         this.productImage.setImage(image);
         this.productNameLabel.setText(product.getDescription());
-    }
-
-    public void removeClicked(MouseEvent mouseEvent) {
-        boolean isInShoppingList = App.user.getShoppingList().remove(this.product);
-
-        if (isInShoppingList) {
-            updateLabel();
-        } else {
-            this.onEmpty.run();
-        }
-    }
-
-    public void updateLabel() {
-        this.inCartLabel.setText(Integer.toString(App.user.getShoppingList().count(product.getEan())));
+        this.productLatestPrice.setText(Double.toString(product.getPriceHistory().getLastet().getPrice()));
     }
 
 
+    public void onProductViewClick(MouseEvent mouseEvent) {
+        SceneManager.<ProductScreenController>switchTo("ProductScreen.fxml", controller -> {
+            controller.setProduct(this.product);
+        });
+    }
 }

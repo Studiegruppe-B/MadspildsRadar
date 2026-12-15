@@ -18,8 +18,6 @@ import javafx.scene.control.Label;
 
 public class ShoppingListController {
 
-    private record Row(Node node, Updatable updater) {} // Create a row record to store both the node and the controller from createRow
-
     @FXML
     ListView<Node> productList;
     Map<String, Row> entries = new HashMap<>();
@@ -90,8 +88,5 @@ public class ShoppingListController {
             emptyLabel.setVisible(false);
         }
     }
-
-
-
 
 }

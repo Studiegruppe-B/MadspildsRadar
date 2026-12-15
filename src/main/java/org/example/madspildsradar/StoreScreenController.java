@@ -3,6 +3,8 @@ package org.example.madspildsradar;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.VBox;
 import main.Store;
 
@@ -57,5 +59,11 @@ public class StoreScreenController {
     @FXML
     private void onSettingsButtonClick() {
         SceneManager.switchTo("SettingsScreen.fxml");
+    }
+
+    public void onWatchListButtonClick(MouseEvent mouseEvent) {
+        SceneManager.<WatchlistController>switchTo("WatchListScreen.fxml", controller -> {
+            controller.setWatchList(App.user.getWatchList());
+        });
     }
 }

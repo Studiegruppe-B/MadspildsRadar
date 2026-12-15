@@ -8,22 +8,14 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<View stylesheets = "@olive.css"
-      maxHeight="-Infinity"
-      maxWidth="-Infinity"
-      minHeight="-Infinity"
-      minWidth="-Infinity"
-      prefHeight="700.0"
-      prefWidth="390.0"
-      xmlns="http://javafx.com/javafx/27.0.1.1"
-      xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="org.example.madspildsradar.StoreScreenController">
+<View maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="390.0" stylesheets="@olive.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.StoreScreenController">
 
     <!-- Top bar: same 50px bar as the other screens, fixed above the scrolling store list -->
     <top>
         <HBox alignment="CENTER" minHeight="50.0" prefHeight="50.0" spacing="120.0">
             <children>
                 <Icon fx:id="shoppingListButton" content="SHOPPING_CART" onMouseClicked="#onShoppingListButtonClick" />
+            <Icon fx:id="watchListButton" content="BOOKMARK" onMouseClicked="#onWatchListButtonClick" />
                 <Icon fx:id="settingsButton" content="SETTINGS" onMouseClicked="#onSettingsButtonClick" />
             </children>
         </HBox>
@@ -34,7 +26,7 @@
             <content>
                 <VBox fx:id="storeList" spacing="12">
                     <padding>
-                        <Insets top="10" right="16" bottom="16" left="16"/>
+                        <Insets bottom="16" left="16" right="16" top="10" />
                     </padding>
                 </VBox>
             </content>
