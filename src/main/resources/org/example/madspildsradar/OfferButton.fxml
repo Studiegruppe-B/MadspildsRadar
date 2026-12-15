@@ -15,7 +15,7 @@
 
 <BorderPane styleClass="offer-card" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.madspildsradar.OfferButtonController">
     <center>
-        <StackPane onMouseClicked="#onOfferViewClick" prefHeight="95.0" prefWidth="95.0" BorderPane.alignment="CENTER">
+        <StackPane onMouseClicked="#onOfferViewClick" prefHeight="120.0" prefWidth="95.0" BorderPane.alignment="CENTER">
             <children>
                 <ImageView fx:id="offerView" fitHeight="95.0" fitWidth="95.0" layoutX="1.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true" />
             </children>
