@@ -1,28 +1,61 @@
 package org.example.madspildsradar;
 
+import com.gluonhq.charm.glisten.control.Icon;
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
+import main.PriceHistory;
+import main.PriceObservation;
 import main.Product;
-import main.Product;
+
+import java.util.List;
 
 public class WatchlistRowController implements Updatable {
 
 
-    private Runnable onRemove = () -> {}; // Runs when the product doesn't exist in the ShoppingList anymore.
-
-    Product product;
 
     @FXML ImageView productImage;
     @FXML Label productNameLabel;
     @FXML Label productLatestPrice;
-    Image image;
+    @FXML public Label onOfferChip;
+    @FXML public Label priceChangeLabel;
+    @FXML public Label lastSeenLabel;
+    @FXML public Icon unwatchButton;
+
+    public Runnable onRemove = () -> {}; // Runs when the product doesn't exist in the ShoppingList anymore.
+    private Product product;
 
     @Override
     public void update() {
+        showPrices();
+    }
 
+    private void showPrices() {
+        PriceHistory history = product.getPriceHistory();
+        PriceObservation latest = history.getLatest();
+        PriceObservation previous = history.getPrevious();
+
+        priceChangeLabel.getStyleClass().removeAll("up", "down");
+        priceChangeLabel.setText("");
+
+        if (latest == null) {
+            productLatestPrice.setText("No price yet");
+            lastSeenLabel.setText("");
+            return;
+        }
+
+        productLatestPrice.setText(Double.toString(latest.getPrice()));
+        lastSeenLabel.setText(latest.getStoreName() + " . " + latest.getObservedAt());
+
+        if(previous == null || previous.getPrice() == latest.getPrice()) {
+            return;
+        }
+
+        double difference = latest.getPrice() - previous.getPrice();
+        priceChangeLabel.setText(difference < 0 ? "▼" : "▲" + " " + Math.abs(difference));
+        priceChangeLabel.getStyleClass().add(difference < 0 ? "down" : "up");
     }
 
     public void setOnRemove(Runnable onEmpty) {
@@ -33,6 +66,7 @@ public class WatchlistRowController implements Updatable {
         this.product = product;
         String imageUrl = product.getImageUrl();
 
+        Image image;
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
             image = App.DEFAULT_IMAGE;
         } else {
@@ -41,7 +75,6 @@ public class WatchlistRowController implements Updatable {
 
         this.productImage.setImage(image);
         this.productNameLabel.setText(product.getDescription());
-        this.productLatestPrice.setText(Double.toString(product.getPriceHistory().getLastet().getPrice()));
     }
 
 
@@ -49,5 +82,9 @@ public class WatchlistRowController implements Updatable {
         SceneManager.<ProductScreenController>switchTo("ProductScreen.fxml", controller -> {
             controller.setProduct(this.product);
         });
+    }
+
+    public void onRemoveClick(MouseEvent event) {
+
     }
 }

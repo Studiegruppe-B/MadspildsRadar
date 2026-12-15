@@ -27,7 +27,14 @@ public class PriceHistory {
         return Collections.unmodifiableList(history);
     }
 
-    public PriceObservation getLastet() {
-        return history.getLast();
+    public PriceObservation getLatest() {
+        return history.isEmpty() ? null : history.getLast();
+    }
+
+    public PriceObservation getPrevious() {
+        if (history.size() < 2) {
+            return null;
+        }
+        return history.get(history.size() - 2);
     }
 }

@@ -8,7 +8,6 @@ import javafx.scene.control.Tooltip;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.MouseEvent;
-import main.Offer;
 import main.PriceObservation;
 import main.Product;
 import main.ShoppingListEntry;
@@ -40,7 +39,7 @@ public class ProductScreenController {
         String productDescription = product.getDescription();
         String inCart = Integer.toString(App.user.getShoppingList().count(product.getEan()));
         String imageUrl = product.getImageUrl();
-        String latestPrice = Double.toString(product.getPriceHistory().getLastet().getPrice());
+        String latestPrice = Double.toString(product.getPriceHistory().getLatest().getPrice());
 
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
             image = App.DEFAULT_IMAGE;

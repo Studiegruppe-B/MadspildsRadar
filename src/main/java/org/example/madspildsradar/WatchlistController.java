@@ -1,5 +1,6 @@
 package org.example.madspildsradar;
 
+import com.gluonhq.charm.glisten.control.Icon;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
@@ -22,12 +23,12 @@ import java.util.Set;
 public class WatchlistController {
 
 
-    @FXML
-    ListView<Node> productList;
-    Map<String, Row> entries = new HashMap<>();
+    @FXML public Icon backButton;
+    @FXML public Label titleLabel;
+    @FXML ListView<Node> productList;
+    @FXML private Label emptyLabel;
 
-    @FXML
-    private Label emptyLabel;
+    private final Map<String, Row> entries = new HashMap<>();
 
     // Runs every time the shopping list opens
     public void setWatchList(WatchList list) {
