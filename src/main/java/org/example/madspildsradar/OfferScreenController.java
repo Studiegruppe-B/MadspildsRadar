@@ -1,6 +1,9 @@
 package org.example.madspildsradar;
 
 import javafx.fxml.FXML;
+import com.gluonhq.charm.glisten.control.Icon;
+import javafx.scene.control.Tooltip;
+import javafx.scene.input.MouseEvent;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.image.Image;
@@ -14,6 +17,12 @@ import java.util.List;
 
 public class OfferScreenController {
 
+    private int clickCount = 0;
+
+    @FXML private Icon addButton;
+    @FXML private Tooltip cartTooltip;
+    @FXML private Icon removeButton;
+    @FXML private Tooltip removeTooltip;
     Offer offer;
 
     Image image;
@@ -64,22 +73,41 @@ public class OfferScreenController {
         SceneManager.switchTo("StoreOffers.fxml");
     }
 
-    public void onRemoveButtonClick(){
+    public void onRemoveButtonClick(MouseEvent event) {
         Product product = offer.getProduct();
-        System.out.println("Removed " + product.getDescription() + " from the shopping list.");
         App.user.unsaveProduct(product);
         updateCart();
+
+        clickCount++;
+        removeTooltip.setText("Removed from cart x" + clickCount);
+        removeTooltip.show(removeButton, event.getScreenX() + 10, event.getScreenY() + 10);
     }
 
-    public void onAddButtonClick(){
+    public void onAddButtonClick(MouseEvent event) {
         Product product = offer.getProduct();
-        System.out.println("Added " + product.getDescription() + " to the shopping list.");
         App.user.saveProduct(product);
         updateCart();
+
+        clickCount++;
+        cartTooltip.setText("Added to cart x" + clickCount);
+        cartTooltip.show(addButton, event.getScreenX() + 10, event.getScreenY() + 10);
     }
 
     public void showPriceHistory(List<PriceObservation> observations){
         priceHistoryList.getItems().setAll(observations);
     }
 
+
+
+    public void onCartExit() {
+        clickCount = 0;
+        cartTooltip.hide();
+        cartTooltip.setText("Add to cart");
+    }
+
+    public void onRemoveExit() {
+        clickCount = 0;
+        removeTooltip.hide();
+        removeTooltip.setText("Remove from cart");
+    }
 }
