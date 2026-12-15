@@ -10,7 +10,6 @@ public class StartScreenController {
     public void onContinueButtonClick(){
         if (setUserZip()){
             App.wasteRadar.load();
-            App.wasteRadar.getUser().getWatchList().add(App.wasteRadar.getProductCatalog().getByEan("5704000519252"));
             SceneManager.switchTo("StoresScreen.fxml");
         }
     }
