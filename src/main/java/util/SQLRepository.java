@@ -84,7 +84,7 @@ public class SQLRepository implements DataRepository {
               SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id, o.store_name
               FROM Products p
               LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean
-              ORDER BY p.product_ean, o.observed_at
+              ORDER BY o.id
              """;
 
         try (DBConnector connector = new DBConnector()) {

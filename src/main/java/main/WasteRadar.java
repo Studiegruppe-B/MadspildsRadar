@@ -2,6 +2,7 @@ package main;
 
 import util.*;
 
+import java.time.Instant;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -44,7 +45,7 @@ public class WasteRadar  {
                 Offer offer = new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), product, store);
 
                 store.addOffer(offer);
-                recordPrice(product, offer, oData.endTime());
+                recordPrice(product, offer, Instant.now().toString());
             }
         }
     }
