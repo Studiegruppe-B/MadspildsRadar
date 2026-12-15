@@ -10,7 +10,7 @@ public class PriceObservation {
 
     public PriceObservation(double price, String observedAt, String storeId, String storeName){
         this.price = price;
-        this.observedAt = observedAt.replaceAll("T|.000Z", "   ");
+        this.observedAt = observedAt.replaceAll("\\.\\d*Z$", "").replace("T", " ");
         this.storeId = storeId;
         this.storeName = storeName;
     }

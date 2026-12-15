@@ -30,6 +30,7 @@ public class WatchlistRowController implements Updatable {
     @Override
     public void update() {
         showPrices();
+        showOnOffer();
     }
 
     private void showPrices() {
@@ -58,6 +59,12 @@ public class WatchlistRowController implements Updatable {
         priceChangeLabel.getStyleClass().add(difference < 0 ? "down" : "up");
     }
 
+    private void showOnOffer() {
+        boolean onOffer = App.wasteRadar.isOnOffer(product);
+        onOfferChip.setVisible(onOffer);
+        onOfferChip.setManaged(onOffer);
+    }
+
     public void setOnRemove(Runnable onEmpty) {
         this.onRemove = onEmpty;
     }
@@ -70,7 +77,7 @@ public class WatchlistRowController implements Updatable {
         if (imageUrl.equals("null") || imageUrl.equals(App.NULL_IMAGE_URL)){
             image = App.DEFAULT_IMAGE;
         } else {
-            image = new Image(imageUrl, 120, 120, true, true, true);
+            image = new Image(imageUrl, 50, 50, true, true, true);
         }
 
         this.productImage.setImage(image);

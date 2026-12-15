@@ -3,9 +3,7 @@ package main;
 import util.*;
 
 import java.time.Instant;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 
 public class WasteRadar  {
     private final User user = new User(3400);
@@ -14,6 +12,7 @@ public class WasteRadar  {
     private final ProductCatalog productCatalog = new ProductCatalog();
 
     public static Map<String, Store> stores = new HashMap<>();
+    private final Set<String> onOfferEans = new HashSet<>();
 
 
     public void load() {
@@ -45,10 +44,13 @@ public class WasteRadar  {
                 Offer offer = new Offer(oData.offerEan(), oData.price(), oData.originalPrice(), oData.stock(), oData.endTime(), product, store);
 
                 store.addOffer(offer);
+                onOfferEans.add(product.getEan());
                 recordPrice(product, offer, Instant.now().toString());
             }
         }
     }
+
+
 
     private void recordPrice(Product product, Offer offer, String observedAt) {
         PriceObservation observation = new PriceObservation(offer.getPrice(), observedAt, offer.getStore().getId(), offer.getStore().getName());
@@ -57,6 +59,9 @@ public class WasteRadar  {
         }
     }
 
+    public boolean isOnOffer(Product product) {
+        return onOfferEans.contains(product.getEan());
+    }
 
     public User getUser() {
         return user;
