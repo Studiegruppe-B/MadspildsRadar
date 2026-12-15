@@ -8,7 +8,6 @@ import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
 import main.ShoppingList;
-import main.ShoppingListEntry;
 import main.User;
 import main.WasteRadar;
 
@@ -36,10 +35,10 @@ public class App extends Application {
     public void start(Stage stage) throws IOException {
         App.stage = stage;
         App.wasteRadar = new WasteRadar();
+        App.wasteRadar.load(); //skal stå her, så shoppinglisten indlæses før den tildeles
         App.user = wasteRadar.getUser();
-        App.shoppingList = user.getShoppingList();
-        App.wasteRadar.load();
-        App.wasteRadar.getUser().getShoppingList().add(new ShoppingListEntry(wasteRadar.getProductCatalog().getByEan("5712878608664")));
+        App.shoppingList = user.getShoppingList(); //skal så stå efter load()
+        /*App.wasteRadar.getUser().getShoppingList().add(new ShoppingListEntry(wasteRadar.getProductCatalog().getByEan("5712878608664")));*/
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
 
@@ -50,6 +49,14 @@ public class App extends Application {
         stage.setScene(scene);
         stage.setResizable(false);
         stage.show();
+    }
+
+    //JavaFX kalder automatisk stop når appen lukkes
+    @Override
+    public void stop() {
+        if (shoppingList != null) {
+            wasteRadar.getDataRepository().saveShoppingList(shoppingList);
+        }
     }
 
     public static void main(String[] args) {

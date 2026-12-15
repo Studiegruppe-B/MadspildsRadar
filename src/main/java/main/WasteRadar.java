@@ -19,6 +19,10 @@ public class WasteRadar  {
         // Order is very important! Otherwise, offers don't get a product reference
         loadProducts();
         loadStores();
+
+        Map<String, Product> products = productCatalog.asMap();
+        ShoppingList shoppingList = dataRepository.loadShoppingList(products);
+        user.setShoppingList(shoppingList);
     }
 
     private void loadProducts() {

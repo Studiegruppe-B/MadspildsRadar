@@ -12,5 +12,7 @@ public interface DataRepository {
     void savePriceObservation(String productEan, PriceObservation observation);
 
     Map<String, Product> loadProducts();
-    ShoppingList loadShoppingList();
+    /*ShoppingList loadShoppingList();*/
+
+    ShoppingList loadShoppingList(Map<String, Product> products);
 }
