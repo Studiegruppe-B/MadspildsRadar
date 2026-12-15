@@ -1,7 +1,5 @@
 package main;
 
-import java.util.List;
-
 public class User {
     private int zip;
     private ShoppingList shoppingList;
@@ -9,12 +7,6 @@ public class User {
     public User(int zip){
         this.zip = zip;
         this.shoppingList = new ShoppingList();
-    }
-
-    public User(int zip, List<Product> products){
-        for (Product p : products){
-            this.saveProduct(p);
-        }
     }
 
     public void saveProduct(Product product){

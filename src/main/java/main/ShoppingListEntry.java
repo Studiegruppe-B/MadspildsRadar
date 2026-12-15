@@ -19,8 +19,6 @@ public class ShoppingListEntry {
         return this.date;
     }
 
-
-
     @Override
     public boolean equals(Object o) {
         return o instanceof ShoppingListEntry other && product.equals(other.product);

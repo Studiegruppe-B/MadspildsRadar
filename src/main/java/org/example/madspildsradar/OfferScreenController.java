@@ -19,13 +19,13 @@ public class OfferScreenController {
 
     private int clickCount = 0;
 
+    Offer offer;
+    Image image;
+
     @FXML private Icon addButton;
     @FXML private Tooltip cartTooltip;
     @FXML private Icon removeButton;
     @FXML private Tooltip removeTooltip;
-    Offer offer;
-
-    Image image;
 
     @FXML private ListView<PriceObservation> priceHistoryList;
     @FXML private ImageView offerImage;
@@ -66,7 +66,7 @@ public class OfferScreenController {
     }
 
     private void updateCart() {
-        inCartLabel.setText(Integer.toString(App.shoppingList.count(offer.getProduct().getEan())));
+        inCartLabel.setText(Integer.toString(App.user.getShoppingList().count(offer.getProduct().getEan())));
     }
 
     public void onBackButtonClick(){

@@ -7,8 +7,6 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
-import main.ShoppingList;
-import main.ShoppingListEntry;
 import main.User;
 import main.WasteRadar;
 
@@ -25,7 +23,6 @@ public class App extends Application {
 
     public static WasteRadar wasteRadar;
     public static User user;
-    public static ShoppingList shoppingList;
     public static Image DEFAULT_IMAGE = new Image("https://github.com/Studiegruppe-B/MadspildsRadar/blob/development/data/No_Image.png?raw=true", 80, 80, true, true ,true);
     public static String NULL_IMAGE_URL = "https://digitalassets.sallinggroup.com/image/upload/e_trim/c_limit,e_sharpen:80,f_auto,q_auto,w_400,h_400/image";
 
@@ -37,7 +34,6 @@ public class App extends Application {
         App.stage = stage;
         App.wasteRadar = new WasteRadar();
         App.user = App.wasteRadar.getUser();
-        App.shoppingList = user.getShoppingList();
 
         FXMLLoader loader = new FXMLLoader(App.class.getResource("StartScreen.fxml"));
         Scene scene = new Scene(loader.load());
@@ -54,8 +50,8 @@ public class App extends Application {
     //JavaFX kalder automatisk stop når appen lukkes
     @Override
     public void stop() {
-        if (shoppingList != null) {
-            wasteRadar.getDataRepository().saveShoppingList(shoppingList);
+        if (App.user.getShoppingList() != null) {
+            wasteRadar.getDataRepository().saveShoppingList(App.user.getShoppingList());
         }
     }
 
