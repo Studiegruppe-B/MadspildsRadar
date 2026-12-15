@@ -12,7 +12,6 @@ public class User {
     }
 
     public User(int zip, List<Product> products){
-        this(zip);
         for (Product p : products){
             this.saveProduct(p);
         }

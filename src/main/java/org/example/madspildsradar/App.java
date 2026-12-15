@@ -8,6 +8,7 @@ import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
 import main.ShoppingList;
+import main.ShoppingListEntry;
 import main.User;
 import main.WasteRadar;
 

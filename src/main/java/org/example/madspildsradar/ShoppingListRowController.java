@@ -43,7 +43,7 @@ public class ShoppingListRowController implements Updatable {
     }
 
     public void removeClicked(MouseEvent mouseEvent) {
-        boolean isInShoppingList = App.shoppingList.remove(this.entry);
+        boolean isInShoppingList = App.user.getShoppingList().remove(this.entry);
 
         if (isInShoppingList) {
             updateLabel();
@@ -53,7 +53,7 @@ public class ShoppingListRowController implements Updatable {
     }
 
     public void addClicked(MouseEvent mouseEvent) {
-        App.shoppingList.add(this.entry);
+        App.user.getShoppingList().add(this.entry);
         updateLabel();
     }
 

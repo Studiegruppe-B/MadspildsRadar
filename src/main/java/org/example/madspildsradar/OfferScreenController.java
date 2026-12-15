@@ -35,7 +35,7 @@ public class OfferScreenController {
         String productDescription = offer.getProduct().getDescription();
         String offerStock = Integer.toString(offer.getStock());
         String originalPrice = Double.toString(offer.getOriginalPrice());
-        String inCart = Integer.toString(App.shoppingList.count(offer.getProduct().getEan()));
+        String inCart = Integer.toString(App.user.getShoppingList().count(offer.getProduct().getEan()));
         String imageUrl = offer.getProduct().getImageUrl();
         String endTime = offer.getEndTime();
 

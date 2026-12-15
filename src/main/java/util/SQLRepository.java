@@ -3,8 +3,6 @@ package util;
 import main.PriceObservation;
 import main.Product;
 import main.ShoppingList;
-import main.ShoppingListEntry;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -63,7 +61,7 @@ public class SQLRepository implements DataRepository {
     }
 
     public void savePriceObservation(String productEan, PriceObservation observation) {
-        String statement = "INSERT INTO PriceObservations (product_ean, price, observed_at, store_id) VALUES (?, ?, ?, ?)";
+        String statement = "INSERT INTO PriceObservations (product_ean, price, observed_at, store_id, store_name) VALUES (?, ?, ?, ?, ?)";
 
         try (DBConnector connector = new DBConnector()) {
             connector.connect(DATABASE_URL);
@@ -72,6 +70,7 @@ public class SQLRepository implements DataRepository {
                 ps.setDouble(2, observation.getPrice());
                 ps.setString(3, observation.getObservedAt());
                 ps.setString(4, observation.getStoreId());
+                ps.setString(5, observation.getStoreName());
                 ps.executeUpdate();
             }
         } catch (SQLException e) {
@@ -83,7 +82,7 @@ public class SQLRepository implements DataRepository {
     public Map<String, Product> loadProducts() {
         Map<String, Product> products = new HashMap<>();
         String statement = """
-              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id
+              SELECT p.product_ean, p.description, p.image_url, o.price, o.observed_at, o.store_id, o.store_name
               FROM Products p
               LEFT JOIN PriceObservations o ON o.product_ean = p.product_ean
               ORDER BY p.product_ean, o.observed_at
@@ -105,7 +104,7 @@ public class SQLRepository implements DataRepository {
 
                     double price = rs.getDouble("price");
                     if (!rs.wasNull()) {
-                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at"), rs.getString("store_id")));
+                        product.getPriceHistory().record(new PriceObservation(price, rs.getString("observed_at"), rs.getString("store_id"), rs.getString("store_name")));
                     }
                 }
             }
@@ -132,7 +131,7 @@ public class SQLRepository implements DataRepository {
                      if (product == null) {
                          throw new IllegalStateException("Product missing from Products: " + ean);
                      }
-                     
+
                      ShoppingListEntry entry = new ShoppingListEntry(product);
                      int quantity = rs.getInt("quantity");
 
@@ -146,9 +145,4 @@ public class SQLRepository implements DataRepository {
         }
         return shoppingList;
     }
-
 }
-
-
-
-
