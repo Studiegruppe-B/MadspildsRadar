@@ -55,7 +55,8 @@ public class WatchlistRowController implements Updatable {
         }
 
         double difference = latest.getPrice() - previous.getPrice();
-        priceChangeLabel.setText(difference < 0 ? "▼" : "▲" + " " + Math.abs(difference));
+        String arrow = difference < 0 ? "▼" : "▲";
+        priceChangeLabel.setText(arrow + " " + Math.abs(difference));
         priceChangeLabel.getStyleClass().add(difference < 0 ? "down" : "up");
     }
 
